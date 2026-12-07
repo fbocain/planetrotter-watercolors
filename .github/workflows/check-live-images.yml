@@ -1,0 +1,64 @@
+name: Check live gallery images
+
+on:
+  workflow_dispatch:
+
+jobs:
+  check-images:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Check all live image URLs
+        shell: bash
+        run: |
+          set -o pipefail
+
+          BASE="https://fbocain.github.io/planetrotter-watercolors"
+          TOTAL=0
+          FAILED=0
+
+          echo "Checking images at:"
+          echo "$BASE/images/"
+          echo
+
+          while IFS= read -r file; do
+            TOTAL=$((TOTAL + 1))
+            filename=$(basename "$file")
+            url="$BASE/images/$filename"
+
+            status=$(curl \
+              --silent \
+              --show-error \
+              --location \
+              --output /dev/null \
+              --write-out "%{http_code}" \
+              "$url")
+
+            if [ "$status" != "200" ]; then
+              echo "BROKEN: $filename -> HTTP $status"
+              FAILED=$((FAILED + 1))
+            fi
+
+          done < <(find images -type f -name '*.webp' | sort)
+
+          echo
+          echo "================================"
+          echo "Images checked: $TOTAL"
+          echo "Broken images: $FAILED"
+          echo "================================"
+
+          if [ "$TOTAL" -eq 0 ]; then
+            echo "ERROR: No WebP images were found in the repository."
+            exit 1
+          fi
+
+          if [ "$FAILED" -ne 0 ]; then
+            echo "ERROR: $FAILED image(s) failed the live-site check."
+            exit 1
+          fi
+
+          echo "SUCCESS: All $TOTAL images returned HTTP 200."
