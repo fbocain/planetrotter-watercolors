@@ -1,0 +1,5372 @@
+[
+  {
+    "file": "stockholm_se.webp",
+    "bytes": 161678,
+    "sha256": "75cf20c36a3d520ed0c09c7e18cb0cdc6de949e028544cd6aa8b7df28c0e6380"
+  },
+  {
+    "file": "copenhagen_dk.webp",
+    "bytes": 213936,
+    "sha256": "806210260d63a5cc570797cf8c304c48ac6d5e51304a4e7d14a994fa7d944364"
+  },
+  {
+    "file": "oslo_no.webp",
+    "bytes": 141786,
+    "sha256": "5a7d5698a3ecc4b8de5979b27ef1dfecd8ab3dc5f38e2e4722b44227a6758d3a"
+  },
+  {
+    "file": "helsinki_fi.webp",
+    "bytes": 169666,
+    "sha256": "e0275ebc670a814fbbae1adc866004969b64c4b0ef1dfed146f0e8e9a8f21ac5"
+  },
+  {
+    "file": "reykjavik_is.webp",
+    "bytes": 222404,
+    "sha256": "90e19bc27277415eb44be18e191d694675d1884e5230f95c99a270cc001217ba"
+  },
+  {
+    "file": "gothenburg_se.webp",
+    "bytes": 217106,
+    "sha256": "54d1963a842e5a12751348c34e8eae907dd71a0c80330cdd06145b4ccb63fddb"
+  },
+  {
+    "file": "tallinn_ee.webp",
+    "bytes": 226392,
+    "sha256": "13a74594f8b3b9f38abb6050a2e3bbc2ec4b979b5553617b094e19a1b5021084"
+  },
+  {
+    "file": "riga_lv.webp",
+    "bytes": 126780,
+    "sha256": "5b90cc8a8c2269fe794281e55b6f7cc21755b5897953e48c4cc07bacb38e898b"
+  },
+  {
+    "file": "vilnius_lt.webp",
+    "bytes": 273650,
+    "sha256": "0725fc556bd84202e1b755d710cdaf55bdd46f06f9197c59d7a3266e47ee740e"
+  },
+  {
+    "file": "malmo_se.webp",
+    "bytes": 164768,
+    "sha256": "8b0a7e8add3fb2d2e54b6df13bda400086677b8fba0380a3d578bc40077a8e09"
+  },
+  {
+    "file": "bergen_no.webp",
+    "bytes": 224862,
+    "sha256": "5b869b393a1380d8312ae0d6e3e6e15279bf7510c64e9a5f78c888be45faa39e"
+  },
+  {
+    "file": "aarhus_dk.webp",
+    "bytes": 156238,
+    "sha256": "c8cb607d2063b79998c0dc4ec05e29e422ad91e8e71672d2a2ea6adaf7a4d9a4"
+  },
+  {
+    "file": "umea_se.webp",
+    "bytes": 181936,
+    "sha256": "57614a2397f039d3e424399f8cd8cf3ca9913300c1cf70158bb13ab62fa5f64d"
+  },
+  {
+    "file": "rovaniemi_fi.webp",
+    "bytes": 170732,
+    "sha256": "06ee338c5d4cb0b85b281f615c3b7366cdbab13fa4b151a37babf54503ea0695"
+  },
+  {
+    "file": "tromso_no.webp",
+    "bytes": 152574,
+    "sha256": "4704198fb1f99180003c04a4d48c00ac9d7bf34791d0d80b7d2e5ef879423ce8"
+  },
+  {
+    "file": "kiruna_se.webp",
+    "bytes": 161732,
+    "sha256": "1ada45d3155569b3644473c1db895ae53a79824a2a8bf889ed36d49b0ea64c33"
+  },
+  {
+    "file": "uppsala_se.webp",
+    "bytes": 222140,
+    "sha256": "8dbb82285c02a82e71fa074e3d6ae7e430dcd42ec66fedb20fca4923eb091888"
+  },
+  {
+    "file": "trondheim_no.webp",
+    "bytes": 191756,
+    "sha256": "6702e63feef982666b012fd8995dbf2e1cd5c54216a4a2fd94dc8de93fb3ac4c"
+  },
+  {
+    "file": "turku_fi.webp",
+    "bytes": 208268,
+    "sha256": "2e1bab291fe48736a42d48ee838ce703b2e5582e3d407e1967aedfcdbcfcb693"
+  },
+  {
+    "file": "tampere_fi.webp",
+    "bytes": 178382,
+    "sha256": "6a9bd56e90e05e2fdff8deb3341591c68ac02586a84fa4bc90c2434a02dc75e7"
+  },
+  {
+    "file": "odense_dk.webp",
+    "bytes": 190842,
+    "sha256": "d27f06f4bff81504948676663b8345e86c1a37163bb547b2eb7f442e1ef98341"
+  },
+  {
+    "file": "linkoping_se.webp",
+    "bytes": 178878,
+    "sha256": "55ae8a09e714ab28c7bfd58259d9708c3ac35f368360a7dd1d7d097890408c02"
+  },
+  {
+    "file": "stavanger_no.webp",
+    "bytes": 249028,
+    "sha256": "1393c4148503fabb0dc3b64c90bc368209316177fc500de1520fd18f4c88dfdd"
+  },
+  {
+    "file": "kaunas_lt.webp",
+    "bytes": 190982,
+    "sha256": "63983cd4330e3bdcbdab5f349cac1110805a5845056c5227fe3c932d7e9e535d"
+  },
+  {
+    "file": "lund_se.webp",
+    "bytes": 236026,
+    "sha256": "29cbbd5e95a763b9ee42528e37e370f20224f57d7aed6d9de4daf872a752cd88"
+  },
+  {
+    "file": "tartu_ee.webp",
+    "bytes": 184882,
+    "sha256": "b15e0139ba0ea9d614de54061f7d724d3728fab48ac109ad578f50a49995bb39"
+  },
+  {
+    "file": "aalborg_dk.webp",
+    "bytes": 117746,
+    "sha256": "8616e9de29907ce37f47a5e543ee1927731e2a67b5e9ee0546a22ce135cf003a"
+  },
+  {
+    "file": "oulu_fi.webp",
+    "bytes": 113590,
+    "sha256": "bbf9f1e13984a115b2ec69fc251c25742aecc79af44a4415fa1b569d1ee6a49f"
+  },
+  {
+    "file": "vasteras_se.webp",
+    "bytes": 197366,
+    "sha256": "b6c688e2c44623ba86b7495919b7bd98b1c503173551591fe31339851b0844dc"
+  },
+  {
+    "file": "orebro_se.webp",
+    "bytes": 153406,
+    "sha256": "0d5e49c665e0e9bcf1fd2fff35ae2ed03ace22f29d980ce33d8e0c6f15ae42bb"
+  },
+  {
+    "file": "visby_se.webp",
+    "bytes": 178434,
+    "sha256": "ea9f3aec8140b47a0cc2e7bc6dabea2b220cb5839624ab07c3b997527df62136"
+  },
+  {
+    "file": "akureyri_is.webp",
+    "bytes": 200498,
+    "sha256": "6145e3f494d548905c034111875b9954040811290f7c96e1325a0a251df833ea"
+  },
+  {
+    "file": "daugavpils_lv.webp",
+    "bytes": 186600,
+    "sha256": "2941359a42e2ad90c9f87c8bca22107a16f937a1c4b2d20370f29b1da38a9de3"
+  },
+  {
+    "file": "jonkoping_se.webp",
+    "bytes": 148334,
+    "sha256": "b0260889965f74a511d347c0a47450bf65ac83a5dc28e34c3279e6cf123ab43c"
+  },
+  {
+    "file": "helsingborg_se.webp",
+    "bytes": 231718,
+    "sha256": "9ca994efbd5147e42f1f529635070d3bbba9a7e04891cba8b19df700d024387e"
+  },
+  {
+    "file": "norrkoping_se.webp",
+    "bytes": 229020,
+    "sha256": "cf2e4b78c5a9a5cee4411cda6ecc8569f657118edc4e9a1b6b87c1cb2b60f1a8"
+  },
+  {
+    "file": "jyvaskyla_fi.webp",
+    "bytes": 215390,
+    "sha256": "a5f6e933c8e82a4377d8d4efe221b8c2655fef719618f9993ffa2ecb2ad81ac4"
+  },
+  {
+    "file": "klaipeda_lt.webp",
+    "bytes": 214938,
+    "sha256": "63bac8edb7e6c360768375f35e20daac01cab097b9089c9b924371903a8994e2"
+  },
+  {
+    "file": "kristiansand_no.webp",
+    "bytes": 171702,
+    "sha256": "e2af56d8ccf637d2c00df1243209ffca40d594127cdd09c2299cdd080948d835"
+  },
+  {
+    "file": "kuopio_fi.webp",
+    "bytes": 228176,
+    "sha256": "10cd3b0fb2de7908fbf5ae4aef41875805727e399de85cf849e1ef051645765b"
+  },
+  {
+    "file": "liepaja_lv.webp",
+    "bytes": 163138,
+    "sha256": "4e9ad2df6682758d5059dcb25b3c4ed6dded9ef3d790e58715dc9d1f87416afe"
+  },
+  {
+    "file": "bodo_no.webp",
+    "bytes": 195090,
+    "sha256": "6ef28c0c020441997a9b0205bca79c19d5920d3c0180a8c9913f3e977ed61929"
+  },
+  {
+    "file": "gavle_se.webp",
+    "bytes": 206294,
+    "sha256": "cafea05a511ef6861b45b7d216cc0b3110c46684ec52c3afb3168032c1c9349e"
+  },
+  {
+    "file": "esbjerg_dk.webp",
+    "bytes": 96532,
+    "sha256": "705f13830a17b107aeae48da524c87e94f608e603b37d95c3261a5c55df32e8d"
+  },
+  {
+    "file": "lahti_fi.webp",
+    "bytes": 170070,
+    "sha256": "07e723cdeb2b096bd1a36b4494ddafc7b1dd722062ea2589446d564d33fb9b62"
+  },
+  {
+    "file": "siauliai_lt.webp",
+    "bytes": 216758,
+    "sha256": "4238ba00b8fcccbe90d597107d97e980c4ed0a1b65929ef2b031aa5952d82a26"
+  },
+  {
+    "file": "karlstad_se.webp",
+    "bytes": 178074,
+    "sha256": "7993719a75432ee32b60550cb7e25dd9398b65c53862392c033c327a94a6cafb"
+  },
+  {
+    "file": "alesund_no.webp",
+    "bytes": 226288,
+    "sha256": "dfc1261efd59d93b759265b10626922673bdf9ce6762cae3d60abeb7ba77d97b"
+  },
+  {
+    "file": "jurmala_lv.webp",
+    "bytes": 166158,
+    "sha256": "7505d47de7097c6951458f21aec539a770c65594947ed0ebae1017b8c99daa94"
+  },
+  {
+    "file": "parnu_ee.webp",
+    "bytes": 117560,
+    "sha256": "2b58b4966cc31d12ef380c8cd34c419a51e74d0d49a6773dbeb0eb5915caf595"
+  },
+  {
+    "file": "kolding_dk.webp",
+    "bytes": 151992,
+    "sha256": "8bba73f261e1a5ccd63d7107387023e741d760ea116df5662bf8ca8cc0eeecaa"
+  },
+  {
+    "file": "lulea_se.webp",
+    "bytes": 182186,
+    "sha256": "03a79c8e7ee028568d4a21c651f649e77ef9e2709d634b1acf5fd11907a9e0e8"
+  },
+  {
+    "file": "vaasa_fi.webp",
+    "bytes": 201862,
+    "sha256": "ae7b6ef2f6cfa234999592c2e26134aeee98f9b1ef2148b8329a7de843ee95ed"
+  },
+  {
+    "file": "halmstad_se.webp",
+    "bytes": 181360,
+    "sha256": "640de01b0f84142884e2edc57ef0cbe34f742974bfd41a526205786654d84c38"
+  },
+  {
+    "file": "vaxjo_se.webp",
+    "bytes": 140868,
+    "sha256": "0c7181e55ab6ca4df059ca8ee38a3b755842346a0d328d5180bd9795aee052af"
+  },
+  {
+    "file": "roskilde_dk.webp",
+    "bytes": 175244,
+    "sha256": "7215f84c8c66976c4a336ad08a6bc444639ae874dd66f5ed83ad20fe673a59ca"
+  },
+  {
+    "file": "ostersund_se.webp",
+    "bytes": 124824,
+    "sha256": "777b20f883d7fe0a5a4000d5a7a73c653033a1cdd28998f399c51cf8bf500406"
+  },
+  {
+    "file": "fredrikstad_no.webp",
+    "bytes": 229986,
+    "sha256": "b71da0774e6e98ec11290a53f46069598867d9d4528587948a06f7ba160316cb"
+  },
+  {
+    "file": "lappeenranta_fi.webp",
+    "bytes": 206110,
+    "sha256": "d948c3789b2cd4b7e921e879aee7ee7bd47e26c7c2832f282c598ab2fb8d07e3"
+  },
+  {
+    "file": "narva_ee.webp",
+    "bytes": 152982,
+    "sha256": "c48cf19e9d7fb9526a2d686ee00e1c1cdcdf282f5e52b39922fed58cdb60c6d6"
+  },
+  {
+    "file": "ventspils_lv.webp",
+    "bytes": 220012,
+    "sha256": "68cd8f0e12cf93197166acf0dc4349cf2102b1a95f6fac04442d0e2ed440df30"
+  },
+  {
+    "file": "panevezys_lt.webp",
+    "bytes": 230086,
+    "sha256": "b0c5851bc3dae055327a9d93e06643309ccf98299d3a40a257bb1e55e8f8a40d"
+  },
+  {
+    "file": "hammerfest_no.webp",
+    "bytes": 184164,
+    "sha256": "5f281bd3a53b98828d706d6631231bda5d94c898c7af41f432444baf0bbe566f"
+  },
+  {
+    "file": "billund_dk.webp",
+    "bytes": 186360,
+    "sha256": "9f5002efaad844a1db84aa0efa43f02abbe4667ceee4807d20cbbf356a7e9dee"
+  },
+  {
+    "file": "torshavn_fo.webp",
+    "bytes": 206056,
+    "sha256": "f8611c0cfb1447332b25e68ecf7937f941fe46967592cac1524f45c7b375ed1c"
+  },
+  {
+    "file": "vik-i-myrdal_is.webp",
+    "bytes": 133942,
+    "sha256": "2bfc7020cac16577e70ffcf2150999334daa0dda7d40ae15b4eea092a8a89dce"
+  },
+  {
+    "file": "london_gb.webp",
+    "bytes": 178922,
+    "sha256": "9147c89f32003a4e0052f6b14241e67fdc41543690de07cece9ec73fc42f33b3"
+  },
+  {
+    "file": "paris_fr.webp",
+    "bytes": 231346,
+    "sha256": "5d36bc81e2943f4d995a3f42fa1e62a9c06c5855462fd94a704f95587659f4ef"
+  },
+  {
+    "file": "berlin_de.webp",
+    "bytes": 156558,
+    "sha256": "11e5cd7477a86ed57bc877117417470c67a4cc70c00ef697a14c3e892d98ece4"
+  },
+  {
+    "file": "amsterdam_nl.webp",
+    "bytes": 258024,
+    "sha256": "4e1be5d445df34c447170a3b55ac8aeb87831a764c94537e622c596c4a330648"
+  },
+  {
+    "file": "brussels_be.webp",
+    "bytes": 201436,
+    "sha256": "1db4fab70682740fcc3ec0d50f19ff13d1fc8afe7f47daf190227bb992477d1e"
+  },
+  {
+    "file": "dublin_ie.webp",
+    "bytes": 179654,
+    "sha256": "b2ca828e805dcd92b359e7fe981bc423ed7f87b23c1626d5a75507d5a4a32ead"
+  },
+  {
+    "file": "hamburg_de.webp",
+    "bytes": 203028,
+    "sha256": "4619065f4aa81428a7206fb74b178b58d5d4ab54840095c9ec5a8a3ce9dcf06e"
+  },
+  {
+    "file": "munich_de.webp",
+    "bytes": 177272,
+    "sha256": "d30988a7847053e65fcc8d0c42f297f718ff517adf82111c5310917e6401634e"
+  },
+  {
+    "file": "marseille_fr.webp",
+    "bytes": 211894,
+    "sha256": "849afda53ff861da4c437342b02e9125e15f54fccade4cd4fd7cad325769b673"
+  },
+  {
+    "file": "lyon_fr.webp",
+    "bytes": 217648,
+    "sha256": "4fb72c36d901b82067bfbb72e0b96e1674315fe93cb2d243b41cc2867e4ecddc"
+  },
+  {
+    "file": "manchester_gb.webp",
+    "bytes": 176092,
+    "sha256": "e95bf01e82f56da98849ec77fd0a450aadc25ad7bfe809ae69bf4372d2f185be"
+  },
+  {
+    "file": "edinburgh_gb.webp",
+    "bytes": 174400,
+    "sha256": "745fb4121ee64baa833271664d6af8b7ef3c502506751294e414491e2f3edf9f"
+  },
+  {
+    "file": "rotterdam_nl.webp",
+    "bytes": 148994,
+    "sha256": "3721b126015b2b071724256a09ee56f8c13e48934d25b46bd429fb3c0285c45f"
+  },
+  {
+    "file": "frankfurt_de.webp",
+    "bytes": 148674,
+    "sha256": "ec2341e4f0e86b60636f8001aa2a7560f3947f99afdc0c92c92dfb35854c5286"
+  },
+  {
+    "file": "cologne_de.webp",
+    "bytes": 188422,
+    "sha256": "b563f523effb7b063551aab59d472db8040950a65b144692f1861d68ae142547"
+  },
+  {
+    "file": "nice_fr.webp",
+    "bytes": 185522,
+    "sha256": "480a35b40e37fa2209a144e3d5ed55edc251974781565a5222b7f8d60b426883"
+  },
+  {
+    "file": "the-hague_nl.webp",
+    "bytes": 181440,
+    "sha256": "28447b1d219602b755214de53312fd71f1268bfc4cdca5229a39fd96580fedc1"
+  },
+  {
+    "file": "bruges_be.webp",
+    "bytes": 203638,
+    "sha256": "d1c6f759f7f46bb5bb47b2b15e4b2c446a2fa16c7822789aa6bbcbbd1e75d512"
+  },
+  {
+    "file": "zurich_ch.webp",
+    "bytes": 141938,
+    "sha256": "e647124489304bf84fd17a87ec8cd1b66505890a5ca4b0b8a543488b03401c3d"
+  },
+  {
+    "file": "geneva_ch.webp",
+    "bytes": 152570,
+    "sha256": "335c2606a5e60a98ff86454aa1155df4b732c259cd992244f8e48649ef81b47e"
+  },
+  {
+    "file": "birmingham_gb.webp",
+    "bytes": 200616,
+    "sha256": "268b548679e7aa7e0647c309966e62ce23d9dfa5fdfe89cd3ab0375c22fcca81"
+  },
+  {
+    "file": "glasgow_gb.webp",
+    "bytes": 162404,
+    "sha256": "9b9b7888ab3bdb8606655c0d4993f010f7a6c0081613f126e5bd26684f42bfb3"
+  },
+  {
+    "file": "antwerp_be.webp",
+    "bytes": 194234,
+    "sha256": "e1d32cd6eb4a22f753f3c16d1f1dae0b9a04b3285dec7bd511b78e2806fb3099"
+  },
+  {
+    "file": "stuttgart_de.webp",
+    "bytes": 198874,
+    "sha256": "8b3df8308f8c1fcc55caded153b7a89a7182acfb1cfe6540a47808084f6171eb"
+  },
+  {
+    "file": "bordeaux_fr.webp",
+    "bytes": 205314,
+    "sha256": "5e082eb45d036c23c59c91a0b7392fb02ca85729a77d201b4b5744843182f7b8"
+  },
+  {
+    "file": "dusseldorf_de.webp",
+    "bytes": 148964,
+    "sha256": "2ad3b28bd1185234a5817c3b9f6ce6cb1052b3a1b61a87ab580b9b8fb809eb3a"
+  },
+  {
+    "file": "leipzig_de.webp",
+    "bytes": 177358,
+    "sha256": "80d6db195b55982741f92f7dfdfc74caa2b0ecfbc2542964044d44e3a9b2d111"
+  },
+  {
+    "file": "liverpool_gb.webp",
+    "bytes": 157814,
+    "sha256": "1c87265a028dcfb7792e664c66c307eec0157c5bf6139a51af3084cd2fa5a736"
+  },
+  {
+    "file": "lille_fr.webp",
+    "bytes": 180616,
+    "sha256": "837e5640b6af2654b6897e696f910010275f19915da36ccd15d9710b86acba4e"
+  },
+  {
+    "file": "strasbourg_fr.webp",
+    "bytes": 247686,
+    "sha256": "14ed7edb0356745cccaaa8b7d3cd08bb868fc3a21a8ef28fd77d3ed2f4f6bc66"
+  },
+  {
+    "file": "ghent_be.webp",
+    "bytes": 197958,
+    "sha256": "1af6a6ff25826a039c80ab4b49834b0b795ed44cd44b55258b3dc8bc4eab1636"
+  },
+  {
+    "file": "utrecht_nl.webp",
+    "bytes": 244652,
+    "sha256": "626709131bbf7e49da0092fd68ba8e08eb8a7c756c3fde7df22d8adfc77ac705"
+  },
+  {
+    "file": "toulouse_fr.webp",
+    "bytes": 137154,
+    "sha256": "e925e0bf7293bd52a270819cc28dff22678ff1ab02082e0ca8a2274d145ce5ab"
+  },
+  {
+    "file": "dresden_de.webp",
+    "bytes": 170080,
+    "sha256": "f16baec1d92b874a700b33c026b32be28809efae6b2b0bd0bf7eb16a6dd7dcf2"
+  },
+  {
+    "file": "bristol_gb.webp",
+    "bytes": 197146,
+    "sha256": "051a7288fdfdb27a38c1efffb08d4df4f39e87dd13545bd2f723e0d1156d8903"
+  },
+  {
+    "file": "bremen_de.webp",
+    "bytes": 209022,
+    "sha256": "92888f5c1f4f9d7383fcda05d6aec94997d66078f7f3af217da3fcad2ab8c9f8"
+  },
+  {
+    "file": "montpellier_fr.webp",
+    "bytes": 228916,
+    "sha256": "c6649723d1d9328397d575e25eeb9095787443c5a24b5d8810ae031271da0b19"
+  },
+  {
+    "file": "vienna_at.webp",
+    "bytes": 235142,
+    "sha256": "68ab6558a8152661e8dceb3ac78757dd5a51e8a1228ac97e3a283d6f53382ad5"
+  },
+  {
+    "file": "luxembourg_lu.webp",
+    "bytes": 216730,
+    "sha256": "40e2a2be11ff7f76b827db31eb6acd49612f5f8ac2f8682f4b8595471391fd99"
+  },
+  {
+    "file": "bern_ch.webp",
+    "bytes": 232830,
+    "sha256": "943dccba9ff4b7e8b031e63776af5b0be0069e317171906155388ca0eb4725d8"
+  },
+  {
+    "file": "belfast_gb.webp",
+    "bytes": 193698,
+    "sha256": "7c67e390207d2c38e0dd406ecdbd8b7b52b3f49d3640462fc5ae77c399933b0e"
+  },
+  {
+    "file": "salzburg_at.webp",
+    "bytes": 223710,
+    "sha256": "5bdb6e8625103ffe35fc159e4713548489ab0e72317f7ecff6166741800d0c09"
+  },
+  {
+    "file": "basel_ch.webp",
+    "bytes": 180744,
+    "sha256": "c28dad72ccca8af69938fa342b0ae2d83859373bd53fa11c042bb9ead6e05ca4"
+  },
+  {
+    "file": "hannover_de.webp",
+    "bytes": 167036,
+    "sha256": "208a0f72b565be0cb571be89fdad852b0b0b8acb2649f57be9cd5b6ef8c8e31f"
+  },
+  {
+    "file": "nuremberg_de.webp",
+    "bytes": 198218,
+    "sha256": "0cc9ac2be5815bc99479fcec0333c8ef583d7ba7fde1afff9b6736885213ff7f"
+  },
+  {
+    "file": "nantes_fr.webp",
+    "bytes": 187784,
+    "sha256": "6a97000bf94daf03c5b53561c66920be9ca208a2a7cc85f62b41490813b4c512"
+  },
+  {
+    "file": "leeds_gb.webp",
+    "bytes": 206252,
+    "sha256": "5deace6425b18e88135330584b3fdae89706beeb440e5458d431f3f97d816b22"
+  },
+  {
+    "file": "sheffield_gb.webp",
+    "bytes": 196658,
+    "sha256": "efd2d40efc457541f520fec65aed55632e3b9a1f5c8a4fdcf9e319be91bce273"
+  },
+  {
+    "file": "innsbruck_at.webp",
+    "bytes": 231034,
+    "sha256": "a6a3e41542aff805f2b3410d47679dfdd8d69d32902e5ff50e87c485f052be4f"
+  },
+  {
+    "file": "bonn_de.webp",
+    "bytes": 300266,
+    "sha256": "0eb78a2a88eb5bd00d9ad1e98ae3787bb7440a31ffdf89d98b233c996a8f77aa"
+  },
+  {
+    "file": "rennes_fr.webp",
+    "bytes": 232686,
+    "sha256": "2cca905257ce4d63134264b544bdd7358e26ee06fdb0d2114c849e3dac49b715"
+  },
+  {
+    "file": "graz_at.webp",
+    "bytes": 206186,
+    "sha256": "7b38bee4ac6a7038b049104d89b9ccd90fedd1b6f78b905afcf23247c0d2a303"
+  },
+  {
+    "file": "duisburg_de.webp",
+    "bytes": 159980,
+    "sha256": "c39ac116cb2d5a65d6447daab3bf9ad09ebeec92dfa64d7a4d1c2cec778997c3"
+  },
+  {
+    "file": "newcastle-upon-tyne_gb.webp",
+    "bytes": 164128,
+    "sha256": "ceab538708d326306c308fd5c94a6a642c833217e7f4a9608d132a21966e7b24"
+  },
+  {
+    "file": "grenoble_fr.webp",
+    "bytes": 207882,
+    "sha256": "3b88d38398a298cd7a52eddd8a8cb4c91b7285e49e60e9818d341e9bb5e85dd2"
+  },
+  {
+    "file": "reims_fr.webp",
+    "bytes": 172090,
+    "sha256": "81f6e9e2e0801d5e78cc92505433216a94b3eb2f31dc08dbeba318502519ab50"
+  },
+  {
+    "file": "cardiff_gb.webp",
+    "bytes": 173508,
+    "sha256": "3c8d84ea7d54814cb0fb9eda950c42300b0dd595ec03b33b43a17a150bb9db13"
+  },
+  {
+    "file": "dortmund_de.webp",
+    "bytes": 183536,
+    "sha256": "9dfbebc57855a28d98d3afb0647417156d943c8799249be895434f4923eb8d01"
+  },
+  {
+    "file": "essen_de.webp",
+    "bytes": 138194,
+    "sha256": "9ac704bd5661f7f94d8364c45d555a27b00d40e4b20eb7c144aa77f8b95de217"
+  },
+  {
+    "file": "nottingham_gb.webp",
+    "bytes": 156044,
+    "sha256": "8fc398c82c15a9c27836150e3f297990eb88d65967441db63e05295ca7a3408e"
+  },
+  {
+    "file": "leicester_gb.webp",
+    "bytes": 129882,
+    "sha256": "442a8b1d33ef56fc3c985a8c2125f83385ac27a27383781ac8640740fde74ef4"
+  },
+  {
+    "file": "eindhoven_nl.webp",
+    "bytes": 166826,
+    "sha256": "839b0d32a9cd6732313bb750f24a14b124e31f4b702069a005055f8003aac3db"
+  },
+  {
+    "file": "liege_be.webp",
+    "bytes": 265696,
+    "sha256": "0752cc4a06c25a24ff56a2394083083f75345ef060508216c0fad8860e10eafa"
+  },
+  {
+    "file": "saint-etienne_fr.webp",
+    "bytes": 181766,
+    "sha256": "9c8b17db16941968067b84db28cad95fa390ff54f5248f4085ce56ff215aa978"
+  },
+  {
+    "file": "le-havre_fr.webp",
+    "bytes": 154398,
+    "sha256": "cadacd7fb7c63ad78f0061faf2e3b8a3312bb0f021b6332c17ce92ebfdeed25b"
+  },
+  {
+    "file": "southampton_gb.webp",
+    "bytes": 146368,
+    "sha256": "15f9d4b7f5b51316f354c51d3755d14ade339740e6a0f609f8583de60604e047"
+  },
+  {
+    "file": "toulon_fr.webp",
+    "bytes": 218532,
+    "sha256": "c53531125aeb1a8d360b9c6d864d7bba54629f0dae9997b7bc15a85f966e3671"
+  },
+  {
+    "file": "maastricht_nl.webp",
+    "bytes": 150004,
+    "sha256": "c572136fdf8921d635210af3940438019a347614cf86ac3e96e52c4c1f80584d"
+  },
+  {
+    "file": "augsburg_de.webp",
+    "bytes": 220552,
+    "sha256": "55a7989cbbcf0dfce6288c49714ffb286f7a00292d83d6647a2fc6fc8f2ab7dd"
+  },
+  {
+    "file": "aberdeen_gb.webp",
+    "bytes": 161148,
+    "sha256": "2b00ea5ef5d6e3fc41e26938232ba384e5207d57828805f2fc95b6febb42fef0"
+  },
+  {
+    "file": "angers_fr.webp",
+    "bytes": 186354,
+    "sha256": "c39a5cbfe76736e4d8952dbc471d8bce37e4328bb6ac28bd6aec7a72b1955fcf"
+  },
+  {
+    "file": "karlsruhe_de.webp",
+    "bytes": 244656,
+    "sha256": "1a7f4201c0e58cd5fd2ecbacaa082d27298f92fc0d710ae613c1db17d498c876"
+  },
+  {
+    "file": "munster_de.webp",
+    "bytes": 229376,
+    "sha256": "66cdd7a16345657ced32ba7aabfce62268e9e4c338bc92b4d9aca52d34e43172"
+  },
+  {
+    "file": "bochum_de.webp",
+    "bytes": 160714,
+    "sha256": "e67fb8dfd3d45fd5ff1e7ac7c77f291e6186350e2cd997275d5864e42db076a5"
+  },
+  {
+    "file": "charleroi_be.webp",
+    "bytes": 210840,
+    "sha256": "f37683fd3a3e22ebb30365949572fba75362ae81ef2a9396dab91a7678ef27b8"
+  },
+  {
+    "file": "dijon_fr.webp",
+    "bytes": 204304,
+    "sha256": "de6cbd7c9b48d9aa5879ebeade4b8d79862af6743dbea7e53538f2a2379fefe9"
+  },
+  {
+    "file": "linz_at.webp",
+    "bytes": 161444,
+    "sha256": "fe745a6a92c4614b22bb214c074bd79263b06f2c0f76ad737f9dd51c6743e035"
+  },
+  {
+    "file": "lausanne_ch.webp",
+    "bytes": 203450,
+    "sha256": "3a1da2041cd6dc811c0f65e4becfe4dffca79dfe81d4f5839bf05ced6ecdd82e"
+  },
+  {
+    "file": "coventry_gb.webp",
+    "bytes": 161804,
+    "sha256": "7eb63b00df8783e5c42e1229fa33faf5f63583f5cc1126716bf83882f9d43350"
+  },
+  {
+    "file": "reading_gb.webp",
+    "bytes": 185298,
+    "sha256": "d5c85b19d7fb27cd933f2c9f0f05683d53b5c5a21091142cdb9ff2b2acf67cf6"
+  },
+  {
+    "file": "wiesbaden_de.webp",
+    "bytes": 170188,
+    "sha256": "360378bd4bc8e87f4c51fabfd0c15e671f54f839e937bcb264b9f65b2105dcd0"
+  },
+  {
+    "file": "mannheim_de.webp",
+    "bytes": 244274,
+    "sha256": "09d541972c4ea9943590e8052f35d3fe92e9842c5d0302cd2b34fbbe9b11b2d3"
+  },
+  {
+    "file": "aachen_de.webp",
+    "bytes": 187846,
+    "sha256": "55e5aefb8fbdef4f56615cf71e267073c44edc12c0c27797726614662e521fb0"
+  },
+  {
+    "file": "rouen_fr.webp",
+    "bytes": 269626,
+    "sha256": "af2aa589f071fe9b9c69bdf50a44098b39aba0d9d5f686d42101aa722977afaf"
+  },
+  {
+    "file": "groningen_nl.webp",
+    "bytes": 194180,
+    "sha256": "9a5d14f1ff7321edeb187c76a530410010f6b34cf34042edc0b0d83d6f5349c8"
+  },
+  {
+    "file": "tilburg_nl.webp",
+    "bytes": 184266,
+    "sha256": "6c5ba9493d58559512adef0a94549211fe1fb7ce692a4208ee254d3899fb7206"
+  },
+  {
+    "file": "cambridge_gb.webp",
+    "bytes": 188408,
+    "sha256": "a0f4ed4d9d63ea9d22ccb92699e5cf2ccd5dbd0b54b5823df7eccca883b41d08"
+  },
+  {
+    "file": "oxford_gb.webp",
+    "bytes": 159026,
+    "sha256": "d6a4820968f74a2f214ea2dcefbe80faf8cd9e1b2494f0692f3a42fa6ada3993"
+  },
+  {
+    "file": "wuppertal_de.webp",
+    "bytes": 229358,
+    "sha256": "86ef09b0bf98545b8ce6cef7dc81a8a6447827c49287d66d30c4acf5c54ab364"
+  },
+  {
+    "file": "bielefeld_de.webp",
+    "bytes": 185596,
+    "sha256": "efcf3558b549ff88df7648818589b6fba246530934c87332945fe4706db3489c"
+  },
+  {
+    "file": "le-mans_fr.webp",
+    "bytes": 206946,
+    "sha256": "def0a81a529515e200e37bfd5d1b02a64ae0753dbf7fe6497d9da29ed33c14fd"
+  },
+  {
+    "file": "tours_fr.webp",
+    "bytes": 235462,
+    "sha256": "ec375a6d3a031e8022f2b42fd8efc976b1b41d57583ce19e71906e00152e9385"
+  },
+  {
+    "file": "amiens_fr.webp",
+    "bytes": 183106,
+    "sha256": "7989bda3e50d998c936ca8e1e05587395e850ca15d2a33111f1eb0c6027cdd92"
+  },
+  {
+    "file": "cork_ie.webp",
+    "bytes": 185904,
+    "sha256": "94742b3075f5721eb191807e7f85fb9f9ff22aade1740a3f6154532f226a5e36"
+  },
+  {
+    "file": "swansea_gb.webp",
+    "bytes": 128638,
+    "sha256": "5d03c2320de09518eaa0155aa6444c692941a33d0c84f42625448eeb07e092df"
+  },
+  {
+    "file": "york_gb.webp",
+    "bytes": 281314,
+    "sha256": "cb3f46dc4f71646bf0da3fa63b92ee010039dccf5c4a5425fed90cbe2f8290b9"
+  },
+  {
+    "file": "bath_gb.webp",
+    "bytes": 133760,
+    "sha256": "70c60351bbdb1d11cd8f18e9c3da2ef3273ac73d67ba6cdda2a1a2a6fcf4c395"
+  },
+  {
+    "file": "freiburg_de.webp",
+    "bytes": 231212,
+    "sha256": "e9aa20f42a31d5d1d4511f0bf0e9e99ae50b9b74721bb27213b2518930d41de4"
+  },
+  {
+    "file": "lubeck_de.webp",
+    "bytes": 188448,
+    "sha256": "536dc8f00609400d6ef42e0e07d6d7203b5a91981810c89b3174924eed02bab1"
+  },
+  {
+    "file": "mainz_de.webp",
+    "bytes": 197680,
+    "sha256": "44c6fdcb33acb365197254b9b756e4ec8da642a11973da0bdf509b3589f4f603"
+  },
+  {
+    "file": "leiden_nl.webp",
+    "bytes": 228192,
+    "sha256": "cc0eb11a9e9d279d0d049f59a343248ac64c088355ccf18d07c9926be15fe93f"
+  },
+  {
+    "file": "kiel_de.webp",
+    "bytes": 202180,
+    "sha256": "dae3f611e5004665646fa94064e982bbcc677df7f7bd119eef9471f922107f15"
+  },
+  {
+    "file": "orleans_fr.webp",
+    "bytes": 160792,
+    "sha256": "653e9c86c8ef5b906a830b4a482dd8c1e380cc93025cefcb718f2801b678afe6"
+  },
+  {
+    "file": "plymouth_gb.webp",
+    "bytes": 197082,
+    "sha256": "f1abac710b91bbf0bdfa5f7364fe6fb07ebc4fdbfe89c5f746f3b3b94504dbcf"
+  },
+  {
+    "file": "magdeburg_de.webp",
+    "bytes": 205078,
+    "sha256": "a4ebc8ab6305afe6aca4426adffc92c792b88342e7b3fd6af396844b1104cb54"
+  },
+  {
+    "file": "halle_de.webp",
+    "bytes": 148452,
+    "sha256": "65d811ac24017c06cdfd82fae19a1aa384941981c08393c2e86c3d62cfe44ec4"
+  },
+  {
+    "file": "rostock_de.webp",
+    "bytes": 171366,
+    "sha256": "a5a9d589fc79dbc9d735ae84aa140a745fdd168247c8023606e11769c71b50a1"
+  },
+  {
+    "file": "erfurt_de.webp",
+    "bytes": 201996,
+    "sha256": "a2c66b317a6a1ccf756fd5a41260acb909d43a622ebf7f000a7619930ec48327"
+  },
+  {
+    "file": "besancon_fr.webp",
+    "bytes": 215646,
+    "sha256": "4ea65b30170fb99f9e505df9fada0f92de13c5d62834c1e92539cc63a7c5cbb2"
+  },
+  {
+    "file": "brest_fr.webp",
+    "bytes": 165930,
+    "sha256": "27dd2f18d4981766a853c1b39ff2581132158d8dc4813cc1e6a7619121b31cc5"
+  },
+  {
+    "file": "exeter_gb.webp",
+    "bytes": 180846,
+    "sha256": "7976de07c7adf2d168dbc3862972bb359ff470bf1ac91e3cdf0febacdde429c6"
+  },
+  {
+    "file": "dundee_gb.webp",
+    "bytes": 152188,
+    "sha256": "f79556f680fd09f01b7ac4b8685e37edf33b7a0ba19ff08edc7ffef285e4760c"
+  },
+  {
+    "file": "haarlem_nl.webp",
+    "bytes": 163470,
+    "sha256": "d293f36f6ccf14c8b970d2e0e2245c620a9d4f46b96555cbed937397ec4af68e"
+  },
+  {
+    "file": "clermont-ferrand_fr.webp",
+    "bytes": 183180,
+    "sha256": "9e127adc1aec37bf501511ccd61efb0eb5025768af7085b7fd99273b1569a373"
+  },
+  {
+    "file": "metz_fr.webp",
+    "bytes": 258420,
+    "sha256": "c7961503710afebf1be4200ea47441fc4a927fff9b72fe3e056263820964aefd"
+  },
+  {
+    "file": "nancy_fr.webp",
+    "bytes": 210092,
+    "sha256": "5ba8cd33cdb8e0a59e00322dbb9cfa735e62737b7feab947f6d8d6733163ad77"
+  },
+  {
+    "file": "saarbrucken_de.webp",
+    "bytes": 192420,
+    "sha256": "8b585c1c1dd905e97bf1d2638083d168d1606efe7d878289330e4fb32609e669"
+  },
+  {
+    "file": "inverness_gb.webp",
+    "bytes": 179268,
+    "sha256": "9fb787d23dbb5d6796f5ee05c96270b758046dfadafdc50e6c62ed4aafb80beb"
+  },
+  {
+    "file": "nijmegen_nl.webp",
+    "bytes": 185198,
+    "sha256": "a6af18d4ec027cea70b024c0a50a540276c7c7335b89c41fceae6a307b6c0970"
+  },
+  {
+    "file": "namur_be.webp",
+    "bytes": 226304,
+    "sha256": "b7beaac3c5cf0007ba02c12eaa462ecac5edc654d820a6fb6030ae2fe0dc0131"
+  },
+  {
+    "file": "bregenz_at.webp",
+    "bytes": 159538,
+    "sha256": "6b1c78236b9247c31d44f416183d45bd608e27ebb7ee9bfa9ba22ba79472f757"
+  },
+  {
+    "file": "angouleme_fr.webp",
+    "bytes": 215546,
+    "sha256": "ef4771195762da9389e1b893ec8c5754bae0a4f5eb31f44609f2651c256ff55f"
+  },
+  {
+    "file": "rome_it.webp",
+    "bytes": 184380,
+    "sha256": "2e1af5c164ccf1db023f9aa1d8a5d0b08085de86692a4b7fffcaa8dc3ce6f169"
+  },
+  {
+    "file": "madrid_es.webp",
+    "bytes": 190294,
+    "sha256": "dda64f1a706d9ef65313ba112be99787b52430d6e2c74cbdd5d5a95da3120cdc"
+  },
+  {
+    "file": "barcelona_es.webp",
+    "bytes": 178860,
+    "sha256": "a8caa3d511d8a4d012bd260dd431c2d3569efaf5367107b17d3e856e6165e62f"
+  },
+  {
+    "file": "lisbon_pt.webp",
+    "bytes": 237824,
+    "sha256": "1790182ca59d33f1caf125319ece308816c82bab9c3c8b3208af7b58eb2107b2"
+  },
+  {
+    "file": "athens_gr.webp",
+    "bytes": 193152,
+    "sha256": "20857abfd110adfafc5c206fc6fbbee4fb8bbc2e7bfd09223dd53e8cb2466f0d"
+  },
+  {
+    "file": "milan_it.webp",
+    "bytes": 201402,
+    "sha256": "f264ed531347239e478d6b21a9de66ecf3d4b158ee3d600ed53af5a657962659"
+  },
+  {
+    "file": "venice_it.webp",
+    "bytes": 221460,
+    "sha256": "920e1a3e3568bc580ae9221d1ceddd9ae00f4a3681bc4766f8365357ad66fe21"
+  },
+  {
+    "file": "florence_it.webp",
+    "bytes": 206076,
+    "sha256": "f7b3349fd1feff5cce166f44f3321b1bc51752b9ce89976509df523fa3d7c181"
+  },
+  {
+    "file": "porto_pt.webp",
+    "bytes": 209390,
+    "sha256": "0177ba24b22267109ba31e99eba34c2461d23a0ef23523be3ea5b5f434236a49"
+  },
+  {
+    "file": "seville_es.webp",
+    "bytes": 233384,
+    "sha256": "07859fc9c51a980f56d2afef50350c52625608a666f6bff7fcab3d55f74e08bb"
+  },
+  {
+    "file": "naples_it.webp",
+    "bytes": 153588,
+    "sha256": "33c0d7fc3b3de5f425b071d6f27d0f38546039898b2d7bf41b8098c3e352d21e"
+  },
+  {
+    "file": "valencia_es.webp",
+    "bytes": 233484,
+    "sha256": "58d4cf6b1c0abaf126c2a6c959f10e6d05860658b83d306ec0c83e0d76264953"
+  },
+  {
+    "file": "thessaloniki_gr.webp",
+    "bytes": 99800,
+    "sha256": "f7ddd6156df9a4b9f1db8e159fdbd4fe0e68700608f99e56e085a8c035860cd7"
+  },
+  {
+    "file": "palma-de-mallorca_es.webp",
+    "bytes": 208168,
+    "sha256": "48ceec73a13ce80c51c8b743ec2c8e41217f0dafc7be300c6196cb21077840a8"
+  },
+  {
+    "file": "belgrade_rs.webp",
+    "bytes": 183262,
+    "sha256": "6f8d12498fd1308e61600061d77615bc0135d9046d0459e2fdaccd62719a1a37"
+  },
+  {
+    "file": "zagreb_hr.webp",
+    "bytes": 197128,
+    "sha256": "cb9a64272200d5aa2333d587f1c01ced21c46d81495576ba528fc906ad368ff8"
+  },
+  {
+    "file": "malaga_es.webp",
+    "bytes": 172152,
+    "sha256": "2fdfe829f5ee130f7e9bb9d3387c969748ddd1d23910faf31f964c20c7646b58"
+  },
+  {
+    "file": "turin_it.webp",
+    "bytes": 199840,
+    "sha256": "53aa846b357bdeb29c9675d4f3286f5510d535c88c6653b419e7286e79ba768a"
+  },
+  {
+    "file": "ljubljana_si.webp",
+    "bytes": 204344,
+    "sha256": "d50fd3d0b6cb93f8ac4ca7baccfa3e277b04259992cbccd5f5a612c4948037c4"
+  },
+  {
+    "file": "sarajevo_ba.webp",
+    "bytes": 204348,
+    "sha256": "5fa2e0fce80489e6324a0b52803b941de84e2dbb5dca4f88e894fb93b19f615e"
+  },
+  {
+    "file": "sofia_bg.webp",
+    "bytes": 141326,
+    "sha256": "bc0d9897fac006fa8c6d2fc578994ba67cea6e827069722885c4e84a6921509d"
+  },
+  {
+    "file": "bologna_it.webp",
+    "bytes": 231538,
+    "sha256": "d6f0239b80e4b87809d27bce0e9e477cc12f67e50736470b7c8142be7b8430a7"
+  },
+  {
+    "file": "genoa_it.webp",
+    "bytes": 247380,
+    "sha256": "0e57f1a453a2edd95cbd0f57861d7b97204a530946a948a750471c2c35a0746a"
+  },
+  {
+    "file": "bilbao_es.webp",
+    "bytes": 185576,
+    "sha256": "a5bc9c4ac7c096550c49872324e2c28a023f746cae57b1dc017a2f6b059a6e43"
+  },
+  {
+    "file": "granada_es.webp",
+    "bytes": 204640,
+    "sha256": "6c8c15acf3416734defa9977e4a207730999bdd30f2e301f329d0555c95fbdf2"
+  },
+  {
+    "file": "dubrovnik_hr.webp",
+    "bytes": 221104,
+    "sha256": "70711fd19e282538e437dad1d532211dfd6ad544fe677bf69b9b78c3438c461e"
+  },
+  {
+    "file": "palermo_it.webp",
+    "bytes": 233858,
+    "sha256": "2b2bb50b2087ecc377b23ffb5a5ea291742fe82bc93355f6dff7f7762db50a8c"
+  },
+  {
+    "file": "pisa_it.webp",
+    "bytes": 153822,
+    "sha256": "af52647945874ba54c3024c259c5e7182807c8f1c5a16b0dd600b33adb80438a"
+  },
+  {
+    "file": "ibiza_es.webp",
+    "bytes": 216314,
+    "sha256": "3455f1f15ddafe3dc15f45e5400106fb336c56a21e491bca87729a38ca4b4884"
+  },
+  {
+    "file": "verona_it.webp",
+    "bytes": 209688,
+    "sha256": "4d6ffdc862de28571af401eae410b0a6ba5c660f4430457237a76a0fa110daef"
+  },
+  {
+    "file": "zaragoza_es.webp",
+    "bytes": 143618,
+    "sha256": "5290f16318cb74b291ae6ec77077b65bbb6693b554aa08626c51d930a4751b68"
+  },
+  {
+    "file": "cordoba_es.webp",
+    "bytes": 232396,
+    "sha256": "6a2cc2a0601530ef33d627167c09262a36ca0022cf0b20c12d01d5aad000f8d4"
+  },
+  {
+    "file": "heraklion_gr.webp",
+    "bytes": 199342,
+    "sha256": "ba56d4084613405b095006e43feae27fda386d17d23ec87a3ca7d886ab60ca62"
+  },
+  {
+    "file": "faro_pt.webp",
+    "bytes": 182958,
+    "sha256": "16a50885500693ed61e0a2841c9bd55a61327473c9f48ba1ee2e9edc9f7e27ce"
+  },
+  {
+    "file": "corfu-city_gr.webp",
+    "bytes": 185798,
+    "sha256": "12fbfb22985f418045e26858d08aeec5be301b0d7ad91f2d50ff2dd2fc277db6"
+  },
+  {
+    "file": "funchal_pt.webp",
+    "bytes": 258332,
+    "sha256": "7f94094d547b463f2e4fecbe6835e9130c7e3a4e4bd047910ddfec1a8163e7f4"
+  },
+  {
+    "file": "valletta_mt.webp",
+    "bytes": 174692,
+    "sha256": "92fcc84ca8e1e9095f881cc9cbd67fab02940befd49ede3b27afebd9b3645467"
+  },
+  {
+    "file": "nicosia_cy.webp",
+    "bytes": 226770,
+    "sha256": "f1fa761cbf07f3a09a9b80aa9413ab4f3f68b7dd4856084315c209389c8ebee9"
+  },
+  {
+    "file": "skopje_mk.webp",
+    "bytes": 186090,
+    "sha256": "0f531afe081e3df867d9470dad0795f81ca096be6ba1bb7c823bc063c5ca2f6a"
+  },
+  {
+    "file": "tirana_al.webp",
+    "bytes": 177652,
+    "sha256": "6446a0ed81d2dd6e5e98425ea1cddd51b423e3b478f1276cdc1cbf53f807a8f9"
+  },
+  {
+    "file": "split_hr.webp",
+    "bytes": 217644,
+    "sha256": "0064ae087e29801bfad4d81c606fb3eccbc99479a1365835edaab04b9cf99d21"
+  },
+  {
+    "file": "podgorica_me.webp",
+    "bytes": 184014,
+    "sha256": "487e963630aeac43430cb3dc6b57c77d8c336343edb4297fc9108f82aeaffb70"
+  },
+  {
+    "file": "catania_it.webp",
+    "bytes": 207568,
+    "sha256": "b7c5608e1c0c479ff8de5ed81aa1481c771e38119d8c92f7e26778bea39831cb"
+  },
+  {
+    "file": "bari_it.webp",
+    "bytes": 220188,
+    "sha256": "f59aed5d3f831e57d3c2ee1fe369a257da55cf0c99c3f926f32e9f32d15277aa"
+  },
+  {
+    "file": "alicante_es.webp",
+    "bytes": 225222,
+    "sha256": "70864d62dc215a206d4bb8e91266e422180b8bd49de67b7ab61bdabb1b3e01e5"
+  },
+  {
+    "file": "siena_it.webp",
+    "bytes": 201810,
+    "sha256": "14e4884c2996b8d4cfaf26bcb6b44050ddd1ebb751aa4cf81a00146d56e1f29b"
+  },
+  {
+    "file": "pristina_xk.webp",
+    "bytes": 204370,
+    "sha256": "7b2adc96dad720341d681b0f8d5197cb7208c2387bccc1c8c0d76b48bc57c994"
+  },
+  {
+    "file": "san-marino-city_sm.webp",
+    "bytes": 235412,
+    "sha256": "f738b533abec982df58e1b04c398734b3aff1ff11cc29285ce962cbbf7d7aa91"
+  },
+  {
+    "file": "patras_gr.webp",
+    "bytes": 140794,
+    "sha256": "003ea87a3335f8c7212e030377906f439fc3fd90aac7d30eb14003c2085c37c8"
+  },
+  {
+    "file": "murcia_es.webp",
+    "bytes": 206056,
+    "sha256": "6b8bde6e9bd0a8c2a65a65a345cf8f70d3d5b37ec2b795fd55f5227c073150c1"
+  },
+  {
+    "file": "cagliari_it.webp",
+    "bytes": 212926,
+    "sha256": "a54cd975debcdc8c3618831daa2bbbddfcf4ec23c527eef1d993027242b102f7"
+  },
+  {
+    "file": "las-palmas_es.webp",
+    "bytes": 127362,
+    "sha256": "8c375a31c485f3da515ed413ad4e786c88aab6f159872495e76ca36eca456844"
+  },
+  {
+    "file": "coimbra_pt.webp",
+    "bytes": 190628,
+    "sha256": "c076cb86f10bdc03537a39ed6f132f2c4b73a99380f1f4cc45ad2f1f07490293"
+  },
+  {
+    "file": "pula_hr.webp",
+    "bytes": 209474,
+    "sha256": "7214ad99d1d29204980db1edbfabecb2c191d4ad8ef78fbb42ac5733acaf95bb"
+  },
+  {
+    "file": "gibraltar_gi.webp",
+    "bytes": 168348,
+    "sha256": "8339aed230af4863c947e53d2ec2ca57fbded2571fddb29e68e0f31ec32d9ff5"
+  },
+  {
+    "file": "andorra-la-vella_ad.webp",
+    "bytes": 230958,
+    "sha256": "e2d44a033e09899b35528bad14ff0934623fb85446ad548a289fc8442f822494"
+  },
+  {
+    "file": "padua_it.webp",
+    "bytes": 166100,
+    "sha256": "82022170cbb375afa08767c85f8775c8e3dc26623f8b4df03638ffcef6e998ea"
+  },
+  {
+    "file": "trieste_it.webp",
+    "bytes": 170168,
+    "sha256": "0bb6f02c6002e468b62caab99fd7c275369e7721e5f48c3fe4216ef077f3a4a9"
+  },
+  {
+    "file": "parma_it.webp",
+    "bytes": 185786,
+    "sha256": "fd962530ceb529bbb9fe136feeb59c22a88ce2f6f27684068110667923af375a"
+  },
+  {
+    "file": "braga_pt.webp",
+    "bytes": 232220,
+    "sha256": "fbd5f88d4ec90d16a6adf724e229cbec1d022be1af630af9f597a7b404f9bcaf"
+  },
+  {
+    "file": "santander_es.webp",
+    "bytes": 156578,
+    "sha256": "eaeeaf05e47bebe9aacfb7ee970c14cc856c5ca89adaf3a21314ee4b3d89b5c5"
+  },
+  {
+    "file": "valladolid_es.webp",
+    "bytes": 201320,
+    "sha256": "e99d6a78d38812d87c9f54627805accb9bc187000b12534a811e326a04d56c91"
+  },
+  {
+    "file": "piraeus_gr.webp",
+    "bytes": 191272,
+    "sha256": "26c7dba7b143e27581b1892c0f1d05aa81c195be743676c2242b1c78db1fcbd5"
+  },
+  {
+    "file": "mostar_ba.webp",
+    "bytes": 200452,
+    "sha256": "1a6828b6a4ff7772bd79b13223c8a0e4864b7707875e04b8ef46cbb33f6c1a6a"
+  },
+  {
+    "file": "chania_gr.webp",
+    "bytes": 145858,
+    "sha256": "dae2d722ac91cbf57b67361c4289513305b3fd7be038c86588c27717dafce05a"
+  },
+  {
+    "file": "rijeka_hr.webp",
+    "bytes": 203216,
+    "sha256": "14f9f480bc29add6cdd244856e294d029c11a7dbd96dcf4e5ede6e2b6020eae3"
+  },
+  {
+    "file": "marbella_es.webp",
+    "bytes": 220918,
+    "sha256": "e91905c95b5b8ca37350cb9e099c4ef3eab4beeea54de8105b005eccb5a0d246"
+  },
+  {
+    "file": "messina_it.webp",
+    "bytes": 144768,
+    "sha256": "df0eba2fdcd7804eb58c607971c924cca11f75aea013172740974842b91a83e4"
+  },
+  {
+    "file": "modena_it.webp",
+    "bytes": 172846,
+    "sha256": "7b72df2c616802eb1a507996cc88905a91ea71cda792e8d8effdd9c89704041a"
+  },
+  {
+    "file": "brescia_it.webp",
+    "bytes": 189800,
+    "sha256": "d447b19e736163e89babf71b381861bb33f0b713fb3e12cc8e2d9765a302a8ef"
+  },
+  {
+    "file": "rhodes-town_gr.webp",
+    "bytes": 191018,
+    "sha256": "49c422acade544ad9a3852855f6f8c671e42e379908b825f7e090d13684b9148"
+  },
+  {
+    "file": "plovdiv_bg.webp",
+    "bytes": 253040,
+    "sha256": "4c9373ec791949be41c951858009008ca03e5a288d41022b5f8f753b540063d2"
+  },
+  {
+    "file": "novi-sad_rs.webp",
+    "bytes": 148350,
+    "sha256": "201388f2ac34dfb9d9880a860557cd334e07bd35166266eca04d0b1d4678c927"
+  },
+  {
+    "file": "pamplona_es.webp",
+    "bytes": 233276,
+    "sha256": "187539ea035bfde36e27c52c20ae9716775d96606dbfe625c1b3deb5f028f082"
+  },
+  {
+    "file": "perugia_it.webp",
+    "bytes": 241368,
+    "sha256": "7fc970b6d3bd51ddc3d9ad20549d2539cbd6ef069ed430548e10c179a9aca77d"
+  },
+  {
+    "file": "rimini_it.webp",
+    "bytes": 196410,
+    "sha256": "fa1b2177fe5ce683f4d872f4a69f10e6d428e39a84d7ba2ad8bb7faad7337f7e"
+  },
+  {
+    "file": "vigo_es.webp",
+    "bytes": 195596,
+    "sha256": "f5ffb0e91f536dfe5ba60c192745f7b7c9e721124485d257a7ca5b60788dda48"
+  },
+  {
+    "file": "a-coruna_es.webp",
+    "bytes": 150970,
+    "sha256": "8b301463957fd58af9e7b48de777029def34f1e37c6ad99ffc91364c616676df"
+  },
+  {
+    "file": "gijon_es.webp",
+    "bytes": 127720,
+    "sha256": "29a9035ae2d08806da506c127da7fb4d70f46658dec580508050f9d2531290fb"
+  },
+  {
+    "file": "ravenna_it.webp",
+    "bytes": 317372,
+    "sha256": "f23200ef4e15851480edcacf9082570bd576d167a16ab739b887cceabae4db74"
+  },
+  {
+    "file": "nis_rs.webp",
+    "bytes": 209578,
+    "sha256": "4ed6b2317e76c075f9f0c86b6fb560bdae5fd70d1f7637ba461444c5a507ef91"
+  },
+  {
+    "file": "varna_bg.webp",
+    "bytes": 204084,
+    "sha256": "963d65491fa8d22b8a1ba3405254b197a6013760b7c18a6a49ecc4e6a067d1de"
+  },
+  {
+    "file": "siracusa_it.webp",
+    "bytes": 219956,
+    "sha256": "13354dd264f2a7077abf8dac9e6cf3538ff739727bb0ae0947c686ee2b59b311"
+  },
+  {
+    "file": "banja-luka_ba.webp",
+    "bytes": 184638,
+    "sha256": "9f2941aae275bf98d6ad91a0aa7e91ac4adf7ecb406e66f9ab07a9466bf37b21"
+  },
+  {
+    "file": "salerno_it.webp",
+    "bytes": 205252,
+    "sha256": "d6e50b1d71e4905259d69dff658e04c6fa1793fd19ceeccfc1b6e448c6bd8227"
+  },
+  {
+    "file": "durres_al.webp",
+    "bytes": 228198,
+    "sha256": "804926f5e51c3a0b6087ba8cfb7afb98ff6fa24c75cafc3273c6bfb30f9af869"
+  },
+  {
+    "file": "cadiz_es.webp",
+    "bytes": 166122,
+    "sha256": "adfbc490e81f961e83e6165ee32639cac97a4801cae0710826b07185ebf27f2a"
+  },
+  {
+    "file": "volos_gr.webp",
+    "bytes": 203706,
+    "sha256": "41e83b4953486dbc4b40769fc7aaebad2e8c358b55f35de9a80b84103f95301c"
+  },
+  {
+    "file": "larissa_gr.webp",
+    "bytes": 235472,
+    "sha256": "3ffef57b07a022296582d70516f35bc6b885344e404ddda422991ba012d23d33"
+  },
+  {
+    "file": "evora_pt.webp",
+    "bytes": 272242,
+    "sha256": "9f383abc193ceafaa4f6e7cb6480cb6c7900f3b7da4cd84bff4825a5ed18899d"
+  },
+  {
+    "file": "setubal_pt.webp",
+    "bytes": 191768,
+    "sha256": "b5e7b5ba7e2634a7e73d30ed91d6f90e2da2315390f0172e708f83ffab977982"
+  },
+  {
+    "file": "moscow_ru.webp",
+    "bytes": 156074,
+    "sha256": "7150908c9af9ed26026d34be7ebcb2357c42d4033afd8b6d736dbba965f53116"
+  },
+  {
+    "file": "prague_cz.webp",
+    "bytes": 180412,
+    "sha256": "8bd7f1489569e48b23d5607ff43ae1a19abfdfada921f5a5c2c2a836980f7ac8"
+  },
+  {
+    "file": "budapest_hu.webp",
+    "bytes": 167480,
+    "sha256": "d0ae84f717d1c7a6fdc63e10c3eca1223e361bacdf1b41aedc0561c98b067051"
+  },
+  {
+    "file": "saint-petersburg_ru.webp",
+    "bytes": 151328,
+    "sha256": "6258c2d839c79090c07b06ce4cd9779116aea7ac288c55be4372836bb2072707"
+  },
+  {
+    "file": "warsaw_pl.webp",
+    "bytes": 230508,
+    "sha256": "0496f0d57ce78e1d247882064e6e8d156214e23b501e60258b6785ff61303d37"
+  },
+  {
+    "file": "krakow_pl.webp",
+    "bytes": 193210,
+    "sha256": "ea6a4b21df27095e740abb5c2f3fd9c4321b1a75bbb6626177a07c89b040d263"
+  },
+  {
+    "file": "kyiv_ua.webp",
+    "bytes": 174320,
+    "sha256": "a3cae8055c37905bd81414e8b1ddc3cd68ac02ac25c290c7392e1afb541fb063"
+  },
+  {
+    "file": "bucharest_ro.webp",
+    "bytes": 170938,
+    "sha256": "85db9ecd888a220198fa9e805ad14cd0701b2f0e824c4cca44ad946df8266b0e"
+  },
+  {
+    "file": "bratislava_sk.webp",
+    "bytes": 177692,
+    "sha256": "d4c8b9051e2cc5e104646523d466139a0ef2033d609e5ed633006544fc8346a8"
+  },
+  {
+    "file": "minsk_by.webp",
+    "bytes": 171748,
+    "sha256": "e08dbf29658a2a65732baaa602afeebb91763e393415e8ed277e67bd89a4ba4f"
+  },
+  {
+    "file": "gdansk_pl.webp",
+    "bytes": 227154,
+    "sha256": "bc405ccab03c5d2826bfadd6e88925e48e505688898cd40587e6eca6d1ed40b1"
+  },
+  {
+    "file": "lviv_ua.webp",
+    "bytes": 220882,
+    "sha256": "66727d873922db0e2cf61d9ea79441948c4dcbe36a0b18315c9fa1bc37d42930"
+  },
+  {
+    "file": "brno_cz.webp",
+    "bytes": 198744,
+    "sha256": "58b7fb1460dfd33977064d75169f0bf24d26d2079354425feeff0c418afb214d"
+  },
+  {
+    "file": "kazan_ru.webp",
+    "bytes": 175676,
+    "sha256": "27ee1fe5c311e9696781aedf7710f8d4d190cabe743b52e126930a7c576d13b6"
+  },
+  {
+    "file": "sochi_ru.webp",
+    "bytes": 185450,
+    "sha256": "a9909f9235c532cd5a7b8c061fc009726188611ed34cdcbc88d5a6bbbbc1e6cb"
+  },
+  {
+    "file": "chisinau_md.webp",
+    "bytes": 178418,
+    "sha256": "bb9214e86bf063e6bb19ecef617923416aa32cd0f5fe172c437bdd776830ab70"
+  },
+  {
+    "file": "wroclaw_pl.webp",
+    "bytes": 167438,
+    "sha256": "58a69a3fa01f04f614937664ed35ba306d355cde38578e9529b81525ce99b67e"
+  },
+  {
+    "file": "poznan_pl.webp",
+    "bytes": 179412,
+    "sha256": "033c99dbe92a983b0a2769f84bdc965f24f1dd936e64b580e2e40f6e9156a334"
+  },
+  {
+    "file": "kharkiv_ua.webp",
+    "bytes": 144538,
+    "sha256": "451415082afa1c8a9eb0c195ae24e6a34c2264af0995fbaa1a652f5c56e868a3"
+  },
+  {
+    "file": "odesa_ua.webp",
+    "bytes": 176122,
+    "sha256": "b4e06f1685f8c350e89440f59e8308614ae94704d933903b2b922a9396b2fd6c"
+  },
+  {
+    "file": "nizhny-novgorod_ru.webp",
+    "bytes": 178900,
+    "sha256": "0951ae3e8b55db55472eac18ef36048a1e2b9b22ee61c8aaf67b31246787abfb"
+  },
+  {
+    "file": "yekaterinburg_ru.webp",
+    "bytes": 143640,
+    "sha256": "c1449b92a4058359e7f41d4b5503ed16b9ee91940faedad4be765527e1d5f269"
+  },
+  {
+    "file": "cluj-napoca_ro.webp",
+    "bytes": 178912,
+    "sha256": "44d973f6adef1620ef0c1ee3d2a14261b8dbc3adfe2ec27cd6b818fdd4508cb1"
+  },
+  {
+    "file": "timisoara_ro.webp",
+    "bytes": 221514,
+    "sha256": "53a3e8f8062cddc48418cd7df5695a42b7e57af9d618d824c9a50158bc524961"
+  },
+  {
+    "file": "pilsen_cz.webp",
+    "bytes": 146838,
+    "sha256": "e553a8af867e16a577d04d4349c8c3779e8e8143a5b0c2e43d11e6a85f2ecf47"
+  },
+  {
+    "file": "dnipro_ua.webp",
+    "bytes": 114892,
+    "sha256": "67d75b03787a5103845c33408d7377394814fb7a214b16c58ddd983580299926"
+  },
+  {
+    "file": "novosibirsk_ru.webp",
+    "bytes": 125048,
+    "sha256": "2151273027ffeca6f76f256f81f62d5e09d999383c4b14c886d377cd86d0626a"
+  },
+  {
+    "file": "lodz_pl.webp",
+    "bytes": 211916,
+    "sha256": "50402a64fb43b3b4cc9a8a019bfc6e728a1682b6b8269ebc034b36c06b7ed4f7"
+  },
+  {
+    "file": "szczecin_pl.webp",
+    "bytes": 175440,
+    "sha256": "8faebd788cbb52bb6b359b06e8fc3ea833e6a541a5187231601fa00167f017a1"
+  },
+  {
+    "file": "samara_ru.webp",
+    "bytes": 134200,
+    "sha256": "758e5184d74fe7772ae2d5773b43474f9c59d930089b0cfdf4ad4519a9eb61f5"
+  },
+  {
+    "file": "omsk_ru.webp",
+    "bytes": 168996,
+    "sha256": "217b59ef076abe5e24c1c13c358018c407e572371e39523e039f6f03bac9b8c3"
+  },
+  {
+    "file": "iasi_ro.webp",
+    "bytes": 195080,
+    "sha256": "f1357b23c15c39045748ca369a5659cf8280b36f38fa5c34f07c394f6aad1588"
+  },
+  {
+    "file": "debrecen_hu.webp",
+    "bytes": 171222,
+    "sha256": "2ad2bbe78daad6157692f6067e8c087e799fc510f1a9c8238959656bacfeb489"
+  },
+  {
+    "file": "szeged_hu.webp",
+    "bytes": 175562,
+    "sha256": "b4a2efe4a9636595a465b9fadb12937037bfbeac6d6b7711ebf69803b1e4c3cc"
+  },
+  {
+    "file": "ostrava_cz.webp",
+    "bytes": 223200,
+    "sha256": "c8fa20521fb85353f23c0aa28c748c6799f827420360988e456412e8c6b33e08"
+  },
+  {
+    "file": "volgograd_ru.webp",
+    "bytes": 150832,
+    "sha256": "c0ad966690475522ed5561dc2aa41b248228b16645eac16d8ae709e35fce7cac"
+  },
+  {
+    "file": "katowice_pl.webp",
+    "bytes": 156792,
+    "sha256": "1e55145c908598b7ff4606c5b4dd0fcd5f9ac17403478605e3da6ea40c2f13af"
+  },
+  {
+    "file": "rostov-on-don_ru.webp",
+    "bytes": 175264,
+    "sha256": "d5f4822a4bdc49e95844fcd0ea1a546b7bb224acacdd98ec820f9061d6d02938"
+  },
+  {
+    "file": "constanta_ro.webp",
+    "bytes": 148712,
+    "sha256": "37e2f1f072ab042d5dc2da342c5bbaae386458f84e8e8f53105df8fef9a19de6"
+  },
+  {
+    "file": "brasov_ro.webp",
+    "bytes": 178298,
+    "sha256": "460f46d6c4f4d071a76113439a57712f234e95baf925ae8b4faf11401e682c02"
+  },
+  {
+    "file": "kosice_sk.webp",
+    "bytes": 198098,
+    "sha256": "423f5dbb1a10b9977e9f886b978b6758407db6d71d0ae5019654aedfbed49c14"
+  },
+  {
+    "file": "yalta_ua.webp",
+    "bytes": 142010,
+    "sha256": "7a69571c11cec657d58e3af772b52bdb0fc14e0275013ac1c3c83a522603ad17"
+  },
+  {
+    "file": "karlovy-vary_cz.webp",
+    "bytes": 246756,
+    "sha256": "dd6762c1a26b1e6e46d82a187f7f74a4d9409f3aa5f84a2f559552849aa06a21"
+  },
+  {
+    "file": "cesky-krumlov_cz.webp",
+    "bytes": 259262,
+    "sha256": "05e4b0ec233fd58293f8d67c541cced23bb8b1c911f324447976fa71522a773e"
+  },
+  {
+    "file": "lublin_pl.webp",
+    "bytes": 224250,
+    "sha256": "cfb64e69ef830758122ce831fe6b92e88b1fd56ec1b51b1610246dd807a77116"
+  },
+  {
+    "file": "bialystok_pl.webp",
+    "bytes": 260848,
+    "sha256": "7222d19ab185e059ac4fc4668f6457bd29a54c0ecb87dcf8f71b4a01a66fae28"
+  },
+  {
+    "file": "chelyabinsk_ru.webp",
+    "bytes": 205290,
+    "sha256": "f921a50675a9f6662ab03e05507a2fd38f95caa790620204cd9f4e725dcfbe82"
+  },
+  {
+    "file": "perm_ru.webp",
+    "bytes": 178136,
+    "sha256": "42e1612f195a63b8e077fee900dd679ad16b94af2be64800e209b8aa4a4a7d05"
+  },
+  {
+    "file": "zaporizhzhia_ua.webp",
+    "bytes": 232710,
+    "sha256": "566425357cb0be46ab22b56ad39e949fbbcd75546c977fca0d3b62862fbecd9e"
+  },
+  {
+    "file": "kryvyi-rih_ua.webp",
+    "bytes": 219938,
+    "sha256": "fde8ff5296cede0333c7b14c28e62361e439089bd296d19508f5c628adc51f0c"
+  },
+  {
+    "file": "zakopane_pl.webp",
+    "bytes": 231136,
+    "sha256": "ea9fb7eaa4963ea1c139592b0ccf7e764e9d3850372609bdc00605b5c97307c8"
+  },
+  {
+    "file": "miskolc_hu.webp",
+    "bytes": 175424,
+    "sha256": "fa7200a84ea0e3673480e1d5499c6c885b3527318041352a9bc32834a95641b6"
+  },
+  {
+    "file": "pecs_hu.webp",
+    "bytes": 192572,
+    "sha256": "cb73655109247d05bccede1710486821125aaef20b899093bfe905767ae06843"
+  },
+  {
+    "file": "brest_by.webp",
+    "bytes": 161522,
+    "sha256": "a701d3be03f8d9da59696adad76be103193739843ffd761fed72c2b609ea1046"
+  },
+  {
+    "file": "grodno_by.webp",
+    "bytes": 187294,
+    "sha256": "a28615002af07105c0d06775f3e26461f4c11b074d212be7f67fa5c1b1359913"
+  },
+  {
+    "file": "kaliningrad_ru.webp",
+    "bytes": 175822,
+    "sha256": "93613355010ff47c0259eee6eebf15659bb66221314acad67da419a466e875fd"
+  },
+  {
+    "file": "vladivostok_ru.webp",
+    "bytes": 196760,
+    "sha256": "769aaf05f94d29da5874be1e4d77e85cc729072db143c79a7bdd1e08a0aeb28b"
+  },
+  {
+    "file": "torun_pl.webp",
+    "bytes": 157594,
+    "sha256": "b2c2543b82c93895710f3a8bc52fea2ea4a9f991e1a0ba07b3c93e21c5628afb"
+  },
+  {
+    "file": "murmansk_ru.webp",
+    "bytes": 174988,
+    "sha256": "d38cbfb7fbae21b88ce8fcd397769b5684bfc36d8e6052cec95a0883dd6fed6f"
+  },
+  {
+    "file": "arkhangelsk_ru.webp",
+    "bytes": 142216,
+    "sha256": "6620c358b8ed8c99ceae90921dffabfd450032a937d2672133dbe5e39aa45bc8"
+  },
+  {
+    "file": "rzeszow_pl.webp",
+    "bytes": 165534,
+    "sha256": "7484201b9b0578c773689307868ce84e1684b7c699f7c2fc08eeb0b31046687f"
+  },
+  {
+    "file": "kielce_pl.webp",
+    "bytes": 193372,
+    "sha256": "878dd346f4eb7a03febc0cd7c9dae619a47b6e38051914344e8ea6588abd9f84"
+  },
+  {
+    "file": "mykolaiv_ua.webp",
+    "bytes": 210034,
+    "sha256": "91dfc3e19ada20a067e41b5b673bc4205b03d9c7d7900c217b8c7fd9afb0b8b1"
+  },
+  {
+    "file": "mariupol_ua.webp",
+    "bytes": 214678,
+    "sha256": "9feac0a7e8b37f283cfe4369a836c567090c678594391aedcf26170c5f9a5e10"
+  },
+  {
+    "file": "chernihiv_ua.webp",
+    "bytes": 165434,
+    "sha256": "eb2743de5302f38455a3ca0cfc669c2219096851d110ddc77257dab09cf7a85b"
+  },
+  {
+    "file": "craiova_ro.webp",
+    "bytes": 228926,
+    "sha256": "04537218559a41343efdac54dc95cfc44a02c0d2b279a003706b5850113288c1"
+  },
+  {
+    "file": "galati_ro.webp",
+    "bytes": 181854,
+    "sha256": "6f56c8817af39f34455fcb980cd8cc58c1901c322b93918c537c70742d5c2fc0"
+  },
+  {
+    "file": "liberec_cz.webp",
+    "bytes": 202508,
+    "sha256": "5a3fb65fa2a8f760f8e3ba764e631fc7120b107c8bd3fe9d312a1651ceca09b0"
+  },
+  {
+    "file": "olomouc_cz.webp",
+    "bytes": 209370,
+    "sha256": "abff637a69cb298c4051ef0467fd5eeaac28291e94412f588e478390e68fb4c3"
+  },
+  {
+    "file": "presov_sk.webp",
+    "bytes": 145856,
+    "sha256": "304f94005abbe2fffcad7a0f3f0a4a64c89a0c06cde1763aa6bd8064669c2148"
+  },
+  {
+    "file": "tiraspol_md.webp",
+    "bytes": 108858,
+    "sha256": "a87deba1153a453034cdf15a8e6f864a6e55e00b0b6f9893fca9c29a6e88ad6b"
+  },
+  {
+    "file": "new-york_us.webp",
+    "bytes": 211138,
+    "sha256": "07da4aad3050bcc9a40b1610badfd95e55443f473847147bb9373efec5bc03d8"
+  },
+  {
+    "file": "los-angeles_us.webp",
+    "bytes": 184328,
+    "sha256": "2814bb2a7a2fb5bbc74aec89a1d4e96893740d07f7b0bd51531c13380c43344e"
+  },
+  {
+    "file": "toronto_ca.webp",
+    "bytes": 139736,
+    "sha256": "06b1f29fa510d130d25b1e80a7dfaa1dc47215fd5e4b1b1c26c28267412d1586"
+  },
+  {
+    "file": "mexico-city_mx.webp",
+    "bytes": 146944,
+    "sha256": "e29544ab153c8b1df374d0a4e033e69c414fca5039956303beac69e8ae079c0c"
+  },
+  {
+    "file": "chicago_us.webp",
+    "bytes": 146048,
+    "sha256": "3da9d02d4362d489ac68fba0f42b8cdb56930a8748e9284a8db6bb57559c9baa"
+  },
+  {
+    "file": "washington-dc_us.webp",
+    "bytes": 134894,
+    "sha256": "7b2f9746a3c50908e13319854dadf1f5dcb9a13acb955604dc9747fbb26d12d5"
+  },
+  {
+    "file": "vancouver_ca.webp",
+    "bytes": 204860,
+    "sha256": "c84bf8ed130736208cb7407b2d644f074450f03c238fff55f22988a2dbe1115a"
+  },
+  {
+    "file": "montreal_ca.webp",
+    "bytes": 208776,
+    "sha256": "e9f74f796755862ed44e35dfd8043126518c469e6954680882f41a915fe62cd7"
+  },
+  {
+    "file": "san-francisco_us.webp",
+    "bytes": 110914,
+    "sha256": "af8df20d0253a2ab8c9d6a422beb4d5f48469d4b76c064c30345a80afb4c9026"
+  },
+  {
+    "file": "las-vegas_us.webp",
+    "bytes": 142750,
+    "sha256": "d1cf53cc47a729e377f989e6b8be02120a7f824d84c363ab18a89b585b145463"
+  },
+  {
+    "file": "miami_us.webp",
+    "bytes": 116034,
+    "sha256": "ad2326a2abd4c99591b2e7812aae6b63bdebadd64a0e8f9723e3ab3376b630d5"
+  },
+  {
+    "file": "boston_us.webp",
+    "bytes": 290660,
+    "sha256": "05c0a27681e4cc6c067e680ddc7532ba7ebe24451da467e9022bd8229dd01ad4"
+  },
+  {
+    "file": "houston_us.webp",
+    "bytes": 159778,
+    "sha256": "fed63069c633c0f877c95727bdcff0a99014d87c8a71b81ab742dadcd5b5693d"
+  },
+  {
+    "file": "ottawa_ca.webp",
+    "bytes": 206422,
+    "sha256": "9b870905d41d925eb4245f757c93fb1cb6eb6a9bdc94a729aee6f706f54a510c"
+  },
+  {
+    "file": "havana_cu.webp",
+    "bytes": 183682,
+    "sha256": "d67717da3941cdef5e51c2749fd77d185fe058f97c8403b34d1368e7ebfbce94"
+  },
+  {
+    "file": "cancun_mx.webp",
+    "bytes": 183648,
+    "sha256": "7a7b577fabed80f3fdcfe318fb4a274a9aa1f4d2a0dbdd31aa2272e042daf94d"
+  },
+  {
+    "file": "philadelphia_us.webp",
+    "bytes": 200918,
+    "sha256": "9b8b5254e9b031b30334f59c166d0d6bfeab38703bbd3394a30d5cdf96a92797"
+  },
+  {
+    "file": "dallas_us.webp",
+    "bytes": 128044,
+    "sha256": "9cb46f82c7102c05be5f32138d82d3875f96503ba49e86c64034575ccc8f1090"
+  },
+  {
+    "file": "calgary_ca.webp",
+    "bytes": 194378,
+    "sha256": "a7b20a04394bbae2f4976cdb917089a44efd5256fa7c09a30364b8e78b82f070"
+  },
+  {
+    "file": "seattle_us.webp",
+    "bytes": 190144,
+    "sha256": "602340a40a8030d6e96d113dbdce5dbfb24124a46b07eb58d89aff97f9c0a8f2"
+  },
+  {
+    "file": "atlanta_us.webp",
+    "bytes": 153842,
+    "sha256": "aaf83fa9196a29173d303ce11b1a69d7cd219403f5f0ca0cfc698542a3660d0b"
+  },
+  {
+    "file": "new-orleans_us.webp",
+    "bytes": 280166,
+    "sha256": "5ade3f4fab21a6c19f0f65d80b4f5e6889409663f014bca36b732a696776b5e4"
+  },
+  {
+    "file": "orlando_us.webp",
+    "bytes": 187338,
+    "sha256": "e13f44c25032a11efcee9ae4fcec2e9b570916cad12738e366fb88a564dba97e"
+  },
+  {
+    "file": "quebec-city_ca.webp",
+    "bytes": 207822,
+    "sha256": "f09acda2dd8d6fabe9d8f7814c865da832797f4ac2775d3be0ab48b496e1e997"
+  },
+  {
+    "file": "panama-city_pa.webp",
+    "bytes": 133438,
+    "sha256": "0fac570d10cc422660f7a80bf866b4f448ba23c88175b6bdcdf81b987cefd51b"
+  },
+  {
+    "file": "phoenix_us.webp",
+    "bytes": 199024,
+    "sha256": "0b0af7a9dece30d2bbdc652eeab7ecbfc80705c1e0e2289803015b272b1a81bd"
+  },
+  {
+    "file": "san-diego_us.webp",
+    "bytes": 208060,
+    "sha256": "c99af952978461e9e8ec59384b8f68ac111c4db39f8439e6c212bcefc0fe0c1a"
+  },
+  {
+    "file": "denver_us.webp",
+    "bytes": 157968,
+    "sha256": "9b9e624e905c24f0d24cfd0e4c4d0dffbabef16c0b9a987042e4e5f87e3b972b"
+  },
+  {
+    "file": "austin_us.webp",
+    "bytes": 202382,
+    "sha256": "46d5be3d5c42a4e2dd29305f190303be97adb6776c23fb5d0a29a3c43a0783e5"
+  },
+  {
+    "file": "nashville_us.webp",
+    "bytes": 155658,
+    "sha256": "cc3bbecd3192ae42fa845ea65e1bab21ded533dbe96550a205acbdf7d504ffc0"
+  },
+  {
+    "file": "edmonton_ca.webp",
+    "bytes": 210718,
+    "sha256": "9ca507e38856b2c9282c7a3ee9805d9a34e1651c9677fb84aa427688c3bcef46"
+  },
+  {
+    "file": "guadalajara_mx.webp",
+    "bytes": 216936,
+    "sha256": "490714a1e28f8ca499986b5669277f2393624a45430d928af59e761644e47b7f"
+  },
+  {
+    "file": "monterrey_mx.webp",
+    "bytes": 182340,
+    "sha256": "d517d5cab502e81738a56cc0d0bf47189b3956250a3b6724bb6be833160a4de7"
+  },
+  {
+    "file": "san-jose_cr.webp",
+    "bytes": 242586,
+    "sha256": "4357d3aa69f06c6c60e083cc28723ecea6cb5536508323ce707ec81c67041c71"
+  },
+  {
+    "file": "kingston_jm.webp",
+    "bytes": 210352,
+    "sha256": "998bbe53133c13419dfede4e2a55d7d8986a31d17ac19cf0da4b528f492df4b2"
+  },
+  {
+    "file": "tijuana_mx.webp",
+    "bytes": 139000,
+    "sha256": "5711197c25666fa79701428f9464d903ccb987d479d1dcfcf4672fe45a4198c6"
+  },
+  {
+    "file": "honolulu_us.webp",
+    "bytes": 203320,
+    "sha256": "06eec98f71aa41fc0244476a3070091629b1d5efbaaf122300f9ce1ccea74bef"
+  },
+  {
+    "file": "san-antonio_us.webp",
+    "bytes": 306858,
+    "sha256": "d2f390ac9c73ad90ea38eca8ce3c8d93adbc44508c2dab6734f8e223bb779652"
+  },
+  {
+    "file": "detroit_us.webp",
+    "bytes": 119752,
+    "sha256": "8b70f206e03ae943772efb04f468e8b1c3722810b1fa92e45b917f81c56783d2"
+  },
+  {
+    "file": "portland_us.webp",
+    "bytes": 168928,
+    "sha256": "f332ac02d0602e8963657453e231f1c09dec76a82c9fe3e2d6384ece8357115b"
+  },
+  {
+    "file": "salt-lake-city_us.webp",
+    "bytes": 213182,
+    "sha256": "3ac19699715ec932524db216367058943b413a535e42ca58db4d9756e3577980"
+  },
+  {
+    "file": "charlotte_us.webp",
+    "bytes": 162360,
+    "sha256": "2075f26a54986b397703579a42c6011e4fbce6181fd963374bc9d1cacddf3a38"
+  },
+  {
+    "file": "indianapolis_us.webp",
+    "bytes": 182656,
+    "sha256": "264da7c12a7a25b0dab63d6a3346bebf2d0808b22802615ac6e6a126a192efa7"
+  },
+  {
+    "file": "columbus_us.webp",
+    "bytes": 164798,
+    "sha256": "c610d597fe4fbd062bc7484ab37c6eb7dcd3757a12b3ac059f8ed07d46064c57"
+  },
+  {
+    "file": "kansas-city_us.webp",
+    "bytes": 190456,
+    "sha256": "5f0cca72e8f919b0cf7a7161ceea0292df4b6e3a9c57710ad0ff1928d802249c"
+  },
+  {
+    "file": "winnipeg_ca.webp",
+    "bytes": 200152,
+    "sha256": "cf1c98227e248254dad66ac445d97cd09f88411af430047c57992d602a76c4cc"
+  },
+  {
+    "file": "hamilton_ca.webp",
+    "bytes": 249988,
+    "sha256": "47d117d8adbae7356cd2a930ea96b46dba1123d669d2e088b1f0195b761f9ab6"
+  },
+  {
+    "file": "sacramento_us.webp",
+    "bytes": 174404,
+    "sha256": "817441bbf8c05a6b12ea583a96031c5312c299a830dd32dd47afee266dd4d0aa"
+  },
+  {
+    "file": "tampa_us.webp",
+    "bytes": 172952,
+    "sha256": "df017ef707c36d81a0833b6e1fa5adc2a621db9b0cdc4854b2ab66fbf81733a3"
+  },
+  {
+    "file": "baltimore_us.webp",
+    "bytes": 197008,
+    "sha256": "5b0a3337b54f32ef9a976c73f9bdab230911caf14880fbf51be3c8e2253da2c2"
+  },
+  {
+    "file": "st-louis_us.webp",
+    "bytes": 124912,
+    "sha256": "d8e10ba7dc03400f8711a98ff5bf9f76b23df9ac82e4834521a9232203762671"
+  },
+  {
+    "file": "pittsburgh_us.webp",
+    "bytes": 187052,
+    "sha256": "c57b556fc07c0d04f56b75bd160fbd8b866a063cdc5889977bc24e5b4510b45e"
+  },
+  {
+    "file": "cincinnati_us.webp",
+    "bytes": 185804,
+    "sha256": "d25518cbd1c383c2cf842712fcadb2042fa8e92412a8a8462c22b92a4366be8a"
+  },
+  {
+    "file": "cleveland_us.webp",
+    "bytes": 142144,
+    "sha256": "746728fcc73f54989c8666651dd8d9a85786f7c11bfa9ead0724767641b2c07e"
+  },
+  {
+    "file": "minneapolis_us.webp",
+    "bytes": 189336,
+    "sha256": "59ad90f8725268065c56efb460ad1f390f48c9a342ae18fe8c49f2eddb8817a0"
+  },
+  {
+    "file": "san-juan_pr.webp",
+    "bytes": 220980,
+    "sha256": "a23cc40efb597a660b4b6d348efe6214db648168bb2eb861ceca64b68febc3e3"
+  },
+  {
+    "file": "nassau_bs.webp",
+    "bytes": 174290,
+    "sha256": "9f1fb3c50a6161071be23736396fd91495a62d6aaab60c87cdf52a0521477203"
+  },
+  {
+    "file": "san-jose_us.webp",
+    "bytes": 182858,
+    "sha256": "0d51230133f0c529690ceb73da29cd8d8c90dc119526b200bee313d542a29c04"
+  },
+  {
+    "file": "jacksonville_us.webp",
+    "bytes": 195018,
+    "sha256": "ca554dd10193345bde02c3cd02bb4a7351fa7114e99ef3749b0e16443aba6a8d"
+  },
+  {
+    "file": "fort-worth_us.webp",
+    "bytes": 196016,
+    "sha256": "f9192330ccec53463db5d01a77323e3df89eb4dabd4ea8061a356acd6a0a90f9"
+  },
+  {
+    "file": "memphis_us.webp",
+    "bytes": 127400,
+    "sha256": "2afe0bd97407e5b5b2ffadc11fceb481ce17e6a3890c1380966b7b251fec5cc8"
+  },
+  {
+    "file": "milwaukee_us.webp",
+    "bytes": 164342,
+    "sha256": "d3dfb2e6446414888f1c081336de48b3033898c38fcaa0afb90e37c9f5e3db46"
+  },
+  {
+    "file": "oklahoma-city_us.webp",
+    "bytes": 195328,
+    "sha256": "254a3396d86768b10df5ae40a8f832ff338e2d5745da2088b007ebd1c5453a07"
+  },
+  {
+    "file": "albuquerque_us.webp",
+    "bytes": 178560,
+    "sha256": "49194710a43368e1f0407d5a30a305b1609ba5d4117573e310bfa75ffeb35c19"
+  },
+  {
+    "file": "victoria_ca.webp",
+    "bytes": 203992,
+    "sha256": "134bffd6e40ce8f016ea05b31d5e744129ac5fd247952a9f04782ab50189d0ff"
+  },
+  {
+    "file": "halifax_ca.webp",
+    "bytes": 199694,
+    "sha256": "484f9df8e496c216a79195cfcdaf77a41ac502c6cf88b0fa779738992a6a1b0f"
+  },
+  {
+    "file": "santo-domingo_do.webp",
+    "bytes": 210970,
+    "sha256": "29056576b6c22af82aa579390c0bddf8012a252a0ee0ae0a489e08894f3418e1"
+  },
+  {
+    "file": "puebla_mx.webp",
+    "bytes": 227656,
+    "sha256": "04860fae33a04233af380a00cad207c14d856857c8a18e5d693d301c0cce9668"
+  },
+  {
+    "file": "louisville_us.webp",
+    "bytes": 154504,
+    "sha256": "a1f6da8c7dbd35514e8b3951ffc7ca95151f3d1703ccbcb9305f64e9f11c6623"
+  },
+  {
+    "file": "el-paso_us.webp",
+    "bytes": 211006,
+    "sha256": "7cccce697e4d99b09e60798a9ab44cda3031e34cbf3cbc0e03a31c4a9df77cf1"
+  },
+  {
+    "file": "omaha_us.webp",
+    "bytes": 164216,
+    "sha256": "9320e00d4250de4e314e1fdb2edb4ca16e1c2b07863537e990970d78fede0aed"
+  },
+  {
+    "file": "tulsa_us.webp",
+    "bytes": 142018,
+    "sha256": "313d2f7fab37a6189848b2c662cf117beaba388ed40492cf6b3c4dafcab60506"
+  },
+  {
+    "file": "wichita_us.webp",
+    "bytes": 135814,
+    "sha256": "db69ee779b3f4125f34b68dba37e1d7b41af89f90b92a6909adc761af3cc3d46"
+  },
+  {
+    "file": "anaheim_us.webp",
+    "bytes": 198098,
+    "sha256": "c1f1783d372a7108355c6419669b6856254f54b84c6fe9646112e8aaa8884b87"
+  },
+  {
+    "file": "long-beach_us.webp",
+    "bytes": 174562,
+    "sha256": "d0bf6212eb76cdc0fd8f0f1bbbe34ca80fc3f7e885eec4f4a675750d895b6124"
+  },
+  {
+    "file": "oakland_us.webp",
+    "bytes": 183440,
+    "sha256": "03d769869f47642b2456131f12c5e14eecc580ad78060c5d5c81d670aa990d1f"
+  },
+  {
+    "file": "boise_us.webp",
+    "bytes": 207682,
+    "sha256": "d644db89ddb4713c60bcc85278f13c0cf37f88ba69afbba320f03556eb59c214"
+  },
+  {
+    "file": "mississauga_ca.webp",
+    "bytes": 175714,
+    "sha256": "2a90486a489fc5d4e4aad60769726f070e696661c395386bbecdee4a2ce71425"
+  },
+  {
+    "file": "ciudad-juarez_mx.webp",
+    "bytes": 147900,
+    "sha256": "597d0cb76e41ab9f23a0a98df7fc389107cb3b80501b1a17d3bad776e964a027"
+  },
+  {
+    "file": "merida_mx.webp",
+    "bytes": 253676,
+    "sha256": "a9a575039ef69f61305de15bb11b5b6252bda1fff31214a016dbf4a95a3764f9"
+  },
+  {
+    "file": "guatemala-city_gt.webp",
+    "bytes": 157740,
+    "sha256": "84120ad0b5e923a59df1699c1956f022c54ee7a72eee3cc918dc93c7a5981265"
+  },
+  {
+    "file": "san-salvador_sv.webp",
+    "bytes": 236678,
+    "sha256": "4c6e14dceb8e11cfb64996e22a58898fe394bbbf338f021a2d37cf49c6d82494"
+  },
+  {
+    "file": "fresno_us.webp",
+    "bytes": 164426,
+    "sha256": "933583c7215603e2aa1a6516a6c2d37dc0172f4e6e50f3f3f2b59a6cac0ff548"
+  },
+  {
+    "file": "virginia-beach_us.webp",
+    "bytes": 165006,
+    "sha256": "2f3d59a8f170479b632cb5a5ee17693699317e19e5496af49091e1f1fef41646"
+  },
+  {
+    "file": "colorado-springs_us.webp",
+    "bytes": 199648,
+    "sha256": "4ffdc8171780c03c424c548bfa10907a0caffea113ad958429f22ec9286cd7d0"
+  },
+  {
+    "file": "mesa_us.webp",
+    "bytes": 205238,
+    "sha256": "8d687ed8462a84c8de0a89f8eddf8196f3b0202702ee249d8b390adccce9c704"
+  },
+  {
+    "file": "brampton_ca.webp",
+    "bytes": 152450,
+    "sha256": "1f3e26ed770c434bcd8b74ade2f40d86fc04531334024c196c024b22404330ae"
+  },
+  {
+    "file": "tegucigalpa_hn.webp",
+    "bytes": 252102,
+    "sha256": "e874bcbf710a45f48a342f8c0c17dc23ed802869ac59a8e112baf6738ef97f44"
+  },
+  {
+    "file": "surrey_ca.webp",
+    "bytes": 159088,
+    "sha256": "816c45ca83d111a78419d53a7a51d0ea993faa0b0786168d10544dacf8c2410d"
+  },
+  {
+    "file": "saint-paul_us.webp",
+    "bytes": 154410,
+    "sha256": "37f3594d6c7cbde3462f91da2dfed304d684b40474c431f4a76c60821e3bdff8"
+  },
+  {
+    "file": "juneau_us.webp",
+    "bytes": 202742,
+    "sha256": "d4360d0369173ce00155ba8867041788430d9fcd4a3d03fcebbd92ef4e834a0e"
+  },
+  {
+    "file": "richmond_us.webp",
+    "bytes": 160076,
+    "sha256": "bd618149248c10e75f7559987f3d147a9884a1e86db728c37f133ad64408f2cb"
+  },
+  {
+    "file": "raleigh_us.webp",
+    "bytes": 235922,
+    "sha256": "9abe74ece5e198c3ccf65a967f347d3316990a7dae2d8065116eecb0cf673e0b"
+  },
+  {
+    "file": "managua_ni.webp",
+    "bytes": 169260,
+    "sha256": "e0874c50c3d0511106aab11c0b2d57bf09f61b53b1118be4bae501ec5c1e05a5"
+  },
+  {
+    "file": "port-au-prince_ht.webp",
+    "bytes": 291274,
+    "sha256": "10986fb32aafedb0b386f04144100383165d6a05ad988bda64033e86bd7b4c16"
+  },
+  {
+    "file": "tucson_us.webp",
+    "bytes": 195120,
+    "sha256": "13f0066e98fad1aafda6f2f2586a02bb3b50b7a9f35dd58305bc40c2bed9c709"
+  },
+  {
+    "file": "arlington_us.webp",
+    "bytes": 224268,
+    "sha256": "c6f05e46d1e625bfb564ba76fecedd5804496578d52c7a0e6778624f4bdb55b8"
+  },
+  {
+    "file": "tallahassee_us.webp",
+    "bytes": 178634,
+    "sha256": "9513782c8241b34b3461ad1a7a0e4126bafae32419c60dcc2a3cafab1c05823f"
+  },
+  {
+    "file": "albany_us.webp",
+    "bytes": 153856,
+    "sha256": "1d276104a8c47b2fdddfbe8c1d44d45a9b1825a903b1804a040044e485ba1ccf"
+  },
+  {
+    "file": "lexington_us.webp",
+    "bytes": 194056,
+    "sha256": "fe27dd6c29618a58476ecfe3a14747a5a83936a23b4b2d2c9034be9c51b77680"
+  },
+  {
+    "file": "bakersfield_us.webp",
+    "bytes": 169138,
+    "sha256": "9eedd14d718247748bcfa89ae5aebb251a144ffe42cfabad141483e2f8a9988a"
+  },
+  {
+    "file": "laval_ca.webp",
+    "bytes": 124522,
+    "sha256": "6befe74c1869245b7b1f425e10b6fba12703351ff6831c5eb4b39288ba933280"
+  },
+  {
+    "file": "gatineau_ca.webp",
+    "bytes": 146952,
+    "sha256": "78611850eea9735b7e0b0a25084b1c9f737843be2d7ae56962a67e041dd93c93"
+  },
+  {
+    "file": "london_ca.webp",
+    "bytes": 199430,
+    "sha256": "60779db13033e22a0a08f5f221c790aa9471f1d7305feb97a5467b2cfa5c8fdc"
+  },
+  {
+    "file": "toluca_mx.webp",
+    "bytes": 362758,
+    "sha256": "223f5070b4546c9960e48bff51d57e3a64d02ede246013d13b99a3344fecbeee"
+  },
+  {
+    "file": "belmopan_bz.webp",
+    "bytes": 223028,
+    "sha256": "9250732eece74783f25f31a48c5815d083450fddb408f6b647673b2f05a34916"
+  },
+  {
+    "file": "anchorage_us.webp",
+    "bytes": 206512,
+    "sha256": "462dd23a058b555c2e56bf71882a01d329f66e2181178fe70046694a69a623bf"
+  },
+  {
+    "file": "santa-fe_us.webp",
+    "bytes": 206750,
+    "sha256": "cc9f25885d491a1e17446c169ad31713034da7a507190b23e4622779cc355985"
+  },
+  {
+    "file": "madison_us.webp",
+    "bytes": 190300,
+    "sha256": "aa6e2862475a208a8cdf6299baabfc7004333843bcbe8f3a31793fe347cc5a9a"
+  },
+  {
+    "file": "providence_us.webp",
+    "bytes": 218614,
+    "sha256": "9fc1ed4875f9df5ec6648d6c6f17a2ac4c504df66830bf5d7a3c27282cc5eeec"
+  },
+  {
+    "file": "hartford_us.webp",
+    "bytes": 182470,
+    "sha256": "bc08dbfdeed80a9024768e38cd8fef14a82bad16824ccf0db5e27ded0593ac2d"
+  },
+  {
+    "file": "annapolis_us.webp",
+    "bytes": 210566,
+    "sha256": "8e920786d550cfeb2048162264dab7ada6aa20d01434ed17231e3b3328513d1e"
+  },
+  {
+    "file": "queretaro_mx.webp",
+    "bytes": 193102,
+    "sha256": "fcaf3efb57e1e092b30c9471dadcf8bf7f8a9e4499598d998d8abed26d5a2bfa"
+  },
+  {
+    "file": "bridgetown_bb.webp",
+    "bytes": 192426,
+    "sha256": "bb7508501ef13fd49acecc9e08968b614e159b680316ab4986fe372815aadce7"
+  },
+  {
+    "file": "port-of-spain_tt.webp",
+    "bytes": 223808,
+    "sha256": "31669de9435c3300535fe6537c63eba17ef6792b996212f00133ed895c2777ff"
+  },
+  {
+    "file": "baton-rouge_us.webp",
+    "bytes": 127242,
+    "sha256": "bd8f6f5dbdadf85926df0a9c6c0583bcd0c15af6a6ff5997497c564a3fd479c8"
+  },
+  {
+    "file": "montgomery_us.webp",
+    "bytes": 206796,
+    "sha256": "05fa54117c694dba4a60770baaa929dabec04d5809bdf058d556a90b8ab50e00"
+  },
+  {
+    "file": "jackson_us.webp",
+    "bytes": 166740,
+    "sha256": "0b2fb79ecaeeb34b947d0da3b24210caac06f374c86d243aab34f8e10f9c7767"
+  },
+  {
+    "file": "little-rock_us.webp",
+    "bytes": 197848,
+    "sha256": "47feff4b044e86ee2a592717e382c08ea3715417c9e22e5e897c08ddd59b0be6"
+  },
+  {
+    "file": "des-moines_us.webp",
+    "bytes": 183670,
+    "sha256": "59fc6c0af468f2be74cc4314c4f098ff4b103e455d7245f4a4033580c89702e4"
+  },
+  {
+    "file": "kitchener_ca.webp",
+    "bytes": 175264,
+    "sha256": "234382d6992b5d0fa79868f1cd50d153f1eb0b0a92fe2bbfc777160215aca792"
+  },
+  {
+    "file": "windsor_ca.webp",
+    "bytes": 180708,
+    "sha256": "7d0b7722245e09317c62e106b5e322c66c3d5f1fff400ff84d98cd8d218a48b0"
+  },
+  {
+    "file": "st-johns_ca.webp",
+    "bytes": 197214,
+    "sha256": "927cedaca87a1af03c409b90097d6ebd5b824f680c3665254d650d6c10516c76"
+  },
+  {
+    "file": "salem_us.webp",
+    "bytes": 180082,
+    "sha256": "b3dd27feac1a587d6a7b1555a8fea40024e0d902c37b8d501988ea0b8b6899c0"
+  },
+  {
+    "file": "olympia_us.webp",
+    "bytes": 161840,
+    "sha256": "d0d912f14c17abeec02de05ea127fee59b8f5df45c61163857fcac45896b48f5"
+  },
+  {
+    "file": "helena_us.webp",
+    "bytes": 169758,
+    "sha256": "f1861093974ef8fa8c4a0b0e25517797c3e9b647faea6e5fa765ba6bc08f1ad4"
+  },
+  {
+    "file": "cheyenne_us.webp",
+    "bytes": 145358,
+    "sha256": "68438b54f32a491863177b57fc15ba69abdb4e82bd7b7bba280445213db7f98e"
+  },
+  {
+    "file": "lincoln_us.webp",
+    "bytes": 114274,
+    "sha256": "a2f5814152be7959ba7e031e2056b9e6e49406edb40a4fe001b7e37f8fa25f47"
+  },
+  {
+    "file": "topeka_us.webp",
+    "bytes": 132640,
+    "sha256": "89a734e187f4c0df675b03ac2eca1035a00bee0320a74ff8ce221e2c899a7649"
+  },
+  {
+    "file": "springfield_us.webp",
+    "bytes": 143104,
+    "sha256": "a055c76f62d91aa1d0c7034aeaae44081ffdf8a6c628da6537eab0aff4da50ca"
+  },
+  {
+    "file": "frankfort_us.webp",
+    "bytes": 165740,
+    "sha256": "3e0c26a9ecf6ace27539694ad195a914b5959bd48863484abeb9a7e859f42265"
+  },
+  {
+    "file": "charleston_us.webp",
+    "bytes": 144028,
+    "sha256": "4615ac69f008c03a07b3a88e467f2000bd20e9cba7ddfe651b4e49af4fdc5266"
+  },
+  {
+    "file": "harrisburg_us.webp",
+    "bytes": 169230,
+    "sha256": "896f1f8e08bcb1a9c3a5a25a5ff84b8c6051a35faaf21ee2198e9e08721c4209"
+  },
+  {
+    "file": "trenton_us.webp",
+    "bytes": 171460,
+    "sha256": "c9a134f542f83c8db5fe1d130327e9a83e8337be388e81082b27623ba8e324bc"
+  },
+  {
+    "file": "dover_us.webp",
+    "bytes": 239844,
+    "sha256": "625c74caaebd8f2c05b4a6d4a41fa143c97d59639f19f1f42fa56e6edc04e67a"
+  },
+  {
+    "file": "concord_us.webp",
+    "bytes": 170510,
+    "sha256": "017ed63e4cb0f4b39ea1ff2a1a6008fedf8b8a469bebef6f91e2d6bd89537e36"
+  },
+  {
+    "file": "montpelier_us.webp",
+    "bytes": 210360,
+    "sha256": "15c73a65350dba6ea986779d86ff8ea20f2d2eb2df9d7eacadb80f013768ecbc"
+  },
+  {
+    "file": "charlottetown_ca.webp",
+    "bytes": 183976,
+    "sha256": "2d07c6af0d63eff38b45050369e0975a1bcb1cf828780e0e9c20f3f12304bc6d"
+  },
+  {
+    "file": "culiacan_mx.webp",
+    "bytes": 286916,
+    "sha256": "7b49f35cbf992d6b982b4cbe042a7db393d5f49ef9bc5d5b38b43a2d1bc4e12f"
+  },
+  {
+    "file": "aguascalientes_mx.webp",
+    "bytes": 143290,
+    "sha256": "af66827e0d769ac1af4682cc3ee622487263c6daddc32fb65631bdc253a212e3"
+  },
+  {
+    "file": "norfolk_us.webp",
+    "bytes": 193058,
+    "sha256": "586daf35589b12d403a4d237f2df9e9d06a568aedd760d4664a032c2b5a495e5"
+  },
+  {
+    "file": "buffalo_us.webp",
+    "bytes": 149768,
+    "sha256": "f82c566fcb43f6a34d558e1ea55e737f9ef4a974812c65e5574d06d149183f90"
+  },
+  {
+    "file": "fort-lauderdale_us.webp",
+    "bytes": 234526,
+    "sha256": "d842f6955beee58eaf1ae3c3885212ebd6c1dfa722b48adfd063f060e1807db1"
+  },
+  {
+    "file": "bismarck_us.webp",
+    "bytes": 100882,
+    "sha256": "e51b2c517878661d22d900fc191f21115b683fb40125dc2ed22d72da0a082acc"
+  },
+  {
+    "file": "pierre_us.webp",
+    "bytes": 163460,
+    "sha256": "36f0d873cececb98fd15ca49797e8ecdc85f5186cde4985d20847dd6a5d75f06"
+  },
+  {
+    "file": "jefferson-city_us.webp",
+    "bytes": 183174,
+    "sha256": "7e05485224e472ca2927fca3c3f9da974febcd595ba8160497f3013dd33f67af"
+  },
+  {
+    "file": "regina_ca.webp",
+    "bytes": 155360,
+    "sha256": "15812df7b29af51687181f22157fc353bfc43b1d45f294a47feb7d583f4e00fe"
+  },
+  {
+    "file": "fredericton_ca.webp",
+    "bytes": 174922,
+    "sha256": "ec64a0fa3aba18689dcf92c923979b35012f5ba7a7eb0a59fc9b806bc8381f3c"
+  },
+  {
+    "file": "whitehorse_ca.webp",
+    "bytes": 158766,
+    "sha256": "1a52e29146ecf54bc6e1c4b90c313857f9ba3ee93c655167870d13df752eaf4a"
+  },
+  {
+    "file": "veracruz_mx.webp",
+    "bytes": 164116,
+    "sha256": "420ce01c8152c732d49988be7b50af8dd936dc646b9fada24969c11793fedce0"
+  },
+  {
+    "file": "riverside_us.webp",
+    "bytes": 245804,
+    "sha256": "b5d7750e80a4df1c3a0f33fc7f6ba419ef09645dc3d5591f827763e254c1ebb0"
+  },
+  {
+    "file": "stockton_us.webp",
+    "bytes": 226126,
+    "sha256": "bbb78da96698f22d52f3ef19758b420715b04bcad6b59ad97fa9781419a7b408"
+  },
+  {
+    "file": "henderson_us.webp",
+    "bytes": 204104,
+    "sha256": "3d07a13ea9dd717e8c4a1177da6fda63bc4b8d621b9e7b2bf62dab275fcb8f63"
+  },
+  {
+    "file": "greensboro_us.webp",
+    "bytes": 211912,
+    "sha256": "3382eaf16861e3fab0972d12a7334f3393c29c40c1497dd4f6d8becad40a8ff5"
+  },
+  {
+    "file": "plano_us.webp",
+    "bytes": 206776,
+    "sha256": "c0581f81090ab89cb2a6bc5964d5cf5838321e9117f03ac2782b4aa6bbe6773d"
+  },
+  {
+    "file": "san-luis-potosi_mx.webp",
+    "bytes": 202478,
+    "sha256": "15ab6178245ef1bc4a5d9ac1ea20439ef89c93880ead61791a2fca685be7497b"
+  },
+  {
+    "file": "reno_us.webp",
+    "bytes": 191878,
+    "sha256": "9a5943cd8e233b6a1d511a9d8dcd3a63f1202385224927cce34a0a598e0ffd45"
+  },
+  {
+    "file": "scottsdale_us.webp",
+    "bytes": 136588,
+    "sha256": "fb8c13fa8686a9a6f71c5841101cd27df8427b6d65bc8f3b6dfd8e0dab118819"
+  },
+  {
+    "file": "saskatoon_ca.webp",
+    "bytes": 183806,
+    "sha256": "840ed421ffdfadbe1bc4708021bb9fedea4464a912c2d184509b54752ca4f7da"
+  },
+  {
+    "file": "durham_us.webp",
+    "bytes": 150394,
+    "sha256": "35803ce41d83d1a5d1423b5e0a705a3bc29d9ed681b3a3ceead4bcdef140039d"
+  },
+  {
+    "file": "laredo_us.webp",
+    "bytes": 199186,
+    "sha256": "198c0a8b6e7dfa4ba84d87dbc57602acd5b312ccb92cd4baedb6fc8ce7cd4509"
+  },
+  {
+    "file": "irvine_us.webp",
+    "bytes": 250630,
+    "sha256": "37d6313df0fb377069bebdc0e9859d00d300934ad6914fd565a557eaaa9c7848"
+  },
+  {
+    "file": "gilbert_us.webp",
+    "bytes": 153772,
+    "sha256": "423ac8a053bd8be0136c3cc922aa67b7d7daf14692674ff8fb936e6743e37a3f"
+  },
+  {
+    "file": "chandler_us.webp",
+    "bytes": 197384,
+    "sha256": "95516c07821cbf7ae584ecb6ab2e2640eb3ea5bcd1bfecabc8af4a95faecfc23"
+  },
+  {
+    "file": "chesapeake_us.webp",
+    "bytes": 252248,
+    "sha256": "ba59c1e525971d4db69fcb67330d6636440ed07938e0ab2a04d6f2af77a025a1"
+  },
+  {
+    "file": "fremont_us.webp",
+    "bytes": 177220,
+    "sha256": "e77a316479c39487df09208c1596750f04952744dc9741591b4b63f6cd4a22b7"
+  },
+  {
+    "file": "spokane_us.webp",
+    "bytes": 198410,
+    "sha256": "c6d608bfa04c72b682757b2e147fe867c9563e9248f5596be1e84464b31e896c"
+  },
+  {
+    "file": "st-catharines_ca.webp",
+    "bytes": 156832,
+    "sha256": "f99881c3313656a6832d6cbe0d76a38c3eb0491c5d6594676243305053167196"
+  },
+  {
+    "file": "kelowna_ca.webp",
+    "bytes": 273226,
+    "sha256": "1d3135a5e273c977ac0cf4c1e782e7f04b17e7ea7d8dc0a63b6f249626f7efad"
+  },
+  {
+    "file": "chihuahua_mx.webp",
+    "bytes": 206310,
+    "sha256": "daa2e2dfee8067c96dfbe8a3905ab6d27491ee3ba22cdc26059641e66ba69a07"
+  },
+  {
+    "file": "hermosillo_mx.webp",
+    "bytes": 230704,
+    "sha256": "b59c78c1867445c153059f9a292840fcf549efec320217a60493a3576284deb7"
+  },
+  {
+    "file": "saltillo_mx.webp",
+    "bytes": 191636,
+    "sha256": "490eb2df3c06b64cbec2bf36b45e8cfaf77d5f1559892beb98cd2b4df6d784b5"
+  },
+  {
+    "file": "st-georges_gd.webp",
+    "bytes": 229456,
+    "sha256": "fb626f6742b3953bd490c640c0cb6386a9e92921f06318ad09f13b91dd8074d8"
+  },
+  {
+    "file": "castries_lc.webp",
+    "bytes": 228730,
+    "sha256": "8c62a1fab80d6b6510adede8cd2ebf833f387e0bfa011dcf38ef75de10be7587"
+  },
+  {
+    "file": "kingstown_vc.webp",
+    "bytes": 217730,
+    "sha256": "e58b87dbc207b9735ab6cc2543d98f1bce06573852dd1f91de7011a740fb5c8d"
+  },
+  {
+    "file": "niagara-falls_us.webp",
+    "bytes": 175232,
+    "sha256": "a87dd020325b3be0b4cd44be75e060c0c6d10f28347d5e77990ffecec3972997"
+  },
+  {
+    "file": "acapulco_mx.webp",
+    "bytes": 188052,
+    "sha256": "1d119336274da4f1013dcf1f26dcae8686ae807bf7c836a0ccf6ef66ecea5d4e"
+  },
+  {
+    "file": "niagara-falls_ca.webp",
+    "bytes": 199958,
+    "sha256": "db3ac8ccc3fdcfe6dce916db500b42375e8224dde46646d4fc4974d7b069b4d6"
+  },
+  {
+    "file": "key-west_us.webp",
+    "bytes": 249142,
+    "sha256": "5be68d83fb166104092bd7d4299602af024ff986af2c19af72e95fc89437af0c"
+  },
+  {
+    "file": "palm-springs_us.webp",
+    "bytes": 213618,
+    "sha256": "eac764ee38c43c7369fcdb6cb14fad347476e87bafb7a932fed1af1e6e72e99e"
+  },
+  {
+    "file": "aspen_us.webp",
+    "bytes": 268088,
+    "sha256": "038a8e0998bf6b4af9863bd808e796c7f580cba7fd207ee2af1a21a584dd743d"
+  },
+  {
+    "file": "columbia_us.webp",
+    "bytes": 195432,
+    "sha256": "235bbe0fa4b07340aef263f2ef36bec194493e3c94d85ccc8f64c4f2aa59537b"
+  },
+  {
+    "file": "yellowknife_ca.webp",
+    "bytes": 186198,
+    "sha256": "e26355c01f7883ddb7d599942dbc3c68ee576985b40c39b23f637fe43b4edd2b"
+  },
+  {
+    "file": "puerto-vallarta_mx.webp",
+    "bytes": 211312,
+    "sha256": "ad747e3508e43cfb56294af247447d1648829a8e43a624e4979ea2e2eb92275d"
+  },
+  {
+    "file": "montego-bay_jm.webp",
+    "bytes": 192562,
+    "sha256": "5b73b900cbc0d3a4eb13bd2d7f2091a4d41ff534a4b2ef72e5fe7fe4727ca3cd"
+  },
+  {
+    "file": "belize-city_bz.webp",
+    "bytes": 248728,
+    "sha256": "5afa5dc5239aa6026e7ba83450b2c52bc4cc236d70475981d118cb3f32a6ddd7"
+  },
+  {
+    "file": "mobile_us.webp",
+    "bytes": 263398,
+    "sha256": "e68b99e504cdad2bdbac8d56a942d7ac0ac8286ee6e8b34fdaa9fc577298c128"
+  },
+  {
+    "file": "grand-rapids_us.webp",
+    "bytes": 156276,
+    "sha256": "719754e7ad1a0a66692c6c583107f4fdc0a01a772ef473eea9568d6de61c2d29"
+  },
+  {
+    "file": "shreveport_us.webp",
+    "bytes": 159204,
+    "sha256": "d78d725b20d113b09f1bd5d0badcbb2888d043875461c0b2b897f4b08effe219"
+  },
+  {
+    "file": "iqaluit_ca.webp",
+    "bytes": 145806,
+    "sha256": "da2d7951260e73592f4fbd423f6501741c967d7b7d4ff704c03859a68270a17e"
+  },
+  {
+    "file": "san-pedro-sula_hn.webp",
+    "bytes": 247970,
+    "sha256": "f37807ec1b630f228a09941e1f95eb72c67c5efcdc6f38688b208a8fe91b1655"
+  },
+  {
+    "file": "sao-paulo_br.webp",
+    "bytes": 267570,
+    "sha256": "d263a392720f3c9efd9c5956d04e60c8f016948f9272664b4b669348739bddea"
+  },
+  {
+    "file": "buenos-aires_ar.webp",
+    "bytes": 151900,
+    "sha256": "8beaf43a7d99c961f1d23ac7386fb7f05839619518fb7dc4e6d5a70211b8d685"
+  },
+  {
+    "file": "rio-de-janeiro_br.webp",
+    "bytes": 254710,
+    "sha256": "1b7538f6e581962071b8029233f36c0c4532eccf2d863dfdc822f8352e30cc06"
+  },
+  {
+    "file": "bogota_co.webp",
+    "bytes": 269236,
+    "sha256": "26766a0e810d9555f37733ca0fab6a3a0ae21d27c1063951766b8f40adc34c4f"
+  },
+  {
+    "file": "lima_pe.webp",
+    "bytes": 130810,
+    "sha256": "f423e893e60cb40e4ccd6f83f073b83d5f34790aba46488639c921687071ec61"
+  },
+  {
+    "file": "santiago_cl.webp",
+    "bytes": 212872,
+    "sha256": "f3c71f0cd904f3367c3518e35bcc3645f2387d6ab1db729762890ea40d0cb599"
+  },
+  {
+    "file": "caracas_ve.webp",
+    "bytes": 227224,
+    "sha256": "8aa1a6a6df4c805ce6d8717bffe31f29ddfc7533b64638bbc0d9e354d5f62aaa"
+  },
+  {
+    "file": "quito_ec.webp",
+    "bytes": 260786,
+    "sha256": "70310030349e193e16f8b1c20139361bb0ab2e604e9bf888bdd08fff8058a167"
+  },
+  {
+    "file": "montevideo_uy.webp",
+    "bytes": 166326,
+    "sha256": "0967cd9dc7416d513ec90f17a7352960b0d206df17ba485bf8528c566a1ec93e"
+  },
+  {
+    "file": "brasilia_br.webp",
+    "bytes": 161014,
+    "sha256": "264a2a00265d70ebba8b009743886e4653a78e6b89f3b13eb34fdec2a2ca6ff3"
+  },
+  {
+    "file": "la-paz_bo.webp",
+    "bytes": 254356,
+    "sha256": "cb599f2708bf4e67ab0bf296c9a75df3183da0845705b822d459bdf9a89c3c65"
+  },
+  {
+    "file": "medellin_co.webp",
+    "bytes": 243316,
+    "sha256": "0bd9c5e43ede920f89f881cbd894e666d232bffb87643ab5a018b9d7067563c1"
+  },
+  {
+    "file": "salvador_br.webp",
+    "bytes": 237018,
+    "sha256": "7d414a2ecfc2986e8ebda989ccd9bfae07a9cbfb8ea4aa04c13df4064111b915"
+  },
+  {
+    "file": "guayaquil_ec.webp",
+    "bytes": 211318,
+    "sha256": "667aa0471a9412e4bbda42ee941ad40b69654c9009150502a2f478cf46d3e1f9"
+  },
+  {
+    "file": "asuncion_py.webp",
+    "bytes": 150672,
+    "sha256": "550b7c96cae5a05d3debbd5c55f34114eb1c9b1c8716029e056c2cb40c944aa7"
+  },
+  {
+    "file": "cusco_pe.webp",
+    "bytes": 193008,
+    "sha256": "95124d87627b6a8d34d94e3329792aa10cee67e9c9dd5131a7691e01d5bab69b"
+  },
+  {
+    "file": "cordoba_ar.webp",
+    "bytes": 204112,
+    "sha256": "c976f89ca3d29a396498e664036c348baeb14eb34b50dea7ce8224ca3e0c0aab"
+  },
+  {
+    "file": "santa-cruz-de-la-sierra_bo.webp",
+    "bytes": 223054,
+    "sha256": "96489da507baea9324cf2f558159c90395c3499cc8625d9ddaec2d0571f10d97"
+  },
+  {
+    "file": "barranquilla_co.webp",
+    "bytes": 218384,
+    "sha256": "098c03c26910da5d7d0f779715ceeb9073f6e0263cc48b77f6b406ef959873ba"
+  },
+  {
+    "file": "cali_co.webp",
+    "bytes": 234264,
+    "sha256": "cd056728b997ccb0f82ecb327e64c6f9d09d5644d02816b2f3934c2cb5e19ac4"
+  },
+  {
+    "file": "maracaibo_ve.webp",
+    "bytes": 137082,
+    "sha256": "c0d8da5d57bb8bf96d91deb5b8aee307c2cd0fa2cbb2d70bcc094bf068a4bf1a"
+  },
+  {
+    "file": "recife_br.webp",
+    "bytes": 214226,
+    "sha256": "8ad4065be383fd358f15353c61bdcac4a8f58af501d304d5074161c7672eb523"
+  },
+  {
+    "file": "fortaleza_br.webp",
+    "bytes": 159330,
+    "sha256": "a40d27fb003f658160e1a3dc5f5871811da31325a1bbf1f5ad68b862fa90efc6"
+  },
+  {
+    "file": "belo-horizonte_br.webp",
+    "bytes": 135102,
+    "sha256": "109174b8763f05c96ce8859c4d87831cf02d5ad18e08d83709e152fc144d223b"
+  },
+  {
+    "file": "manaus_br.webp",
+    "bytes": 263416,
+    "sha256": "0970655031fe86f3d8474ff63c6ccd5f35a885e906e96850e5b8cf72eccdf7c5"
+  },
+  {
+    "file": "rosario_ar.webp",
+    "bytes": 218864,
+    "sha256": "36a4c30d831e241d1ff1593ee352400a5d3b62a8d2a99c24e8b69bedaae3d23d"
+  },
+  {
+    "file": "valparaiso_cl.webp",
+    "bytes": 286208,
+    "sha256": "16454a708480755ee7fde0350bb84f51c184c446adad5bee1b02ed2a18856061"
+  },
+  {
+    "file": "arequipa_pe.webp",
+    "bytes": 181256,
+    "sha256": "e7edd7a451ae5bed45fed7947e39f091965e8a878dc2136c255a08a482f3b802"
+  },
+  {
+    "file": "sucre_bo.webp",
+    "bytes": 201450,
+    "sha256": "6bec4c403455fc529e67099e2ca1089bbb47deaac017f875d056d365e951d58d"
+  },
+  {
+    "file": "georgetown_gy.webp",
+    "bytes": 233844,
+    "sha256": "dd02010dd2ff0280ac3a7c30088249bea8da0f7cb4041b95cdf80d7093cbdd0d"
+  },
+  {
+    "file": "paramaribo_sr.webp",
+    "bytes": 191832,
+    "sha256": "487d5391c2c884013434ba54c3031c91524fc7e051383aa77b1f691252b4db57"
+  },
+  {
+    "file": "cayenne_gf.webp",
+    "bytes": 226226,
+    "sha256": "2a5137271f63dc055a7ed686337f06029458599c94e03c33a2ebcbf95119b801"
+  },
+  {
+    "file": "curitiba_br.webp",
+    "bytes": 245250,
+    "sha256": "45c64ce4bd0deb584444b27a416f0558253fdd7fb0429099ddde84824e6e2478"
+  },
+  {
+    "file": "valencia_ve.webp",
+    "bytes": 204702,
+    "sha256": "6e1b0f6600d601baec34bb3b7a7deccad6ce2b144e9192d506cb652e04459b44"
+  },
+  {
+    "file": "cartagena_co.webp",
+    "bytes": 242456,
+    "sha256": "b8ab2d0259ff2342fae21fe3a831b5fce0cddafa5e6c409592fb0e9e9f16239c"
+  },
+  {
+    "file": "ushuaia_ar.webp",
+    "bytes": 251708,
+    "sha256": "bbe87934b28ab7c3a4cf52c9e86622e09373bcc94e0532668dafb84c83d8f2cf"
+  },
+  {
+    "file": "porto-alegre_br.webp",
+    "bytes": 137390,
+    "sha256": "a74a80785319aaff8c2674d1630a6c90d09c6a478d68cf76a1d88d9ed336d309"
+  },
+  {
+    "file": "mendoza_ar.webp",
+    "bytes": 190266,
+    "sha256": "076946c8c52baed84c695d1ad63f389c59cc609ffacdec4cb9cf9ad40380fdb2"
+  },
+  {
+    "file": "concepcion_cl.webp",
+    "bytes": 136184,
+    "sha256": "dd4c1d5c79bc3c092fcd3aab7cec039d0f4940c631ffdf17be0fd0f36247170a"
+  },
+  {
+    "file": "cuenca_ec.webp",
+    "bytes": 258332,
+    "sha256": "47d24f95d3de907f17c0ffb40cf8f7831aad8ab884aedda71825d1c24ea1b785"
+  },
+  {
+    "file": "belem_br.webp",
+    "bytes": 201350,
+    "sha256": "74ca61f550656ff3ec10c83ddd5aa75383bf4093012555bc877ffd95c690c367"
+  },
+  {
+    "file": "trujillo_pe.webp",
+    "bytes": 180292,
+    "sha256": "2715d99712e4f1b060c7c52c766ef0cbcbdcd84b7574d63b8760e8d45ab48ede"
+  },
+  {
+    "file": "goiania_br.webp",
+    "bytes": 180564,
+    "sha256": "5be39654093b261420a9b4b9d0b1ecb14a3f617f83c733ce996be30d5155ae1b"
+  },
+  {
+    "file": "barquisimeto_ve.webp",
+    "bytes": 218494,
+    "sha256": "702a8f7156a2cf243047b17826cad8eea4dddb9a9d8d9ed9fd37568740d81611"
+  },
+  {
+    "file": "sao-luis_br.webp",
+    "bytes": 274770,
+    "sha256": "91ff1307693752bb5a026d3946670f9a349730b1b328ff047681f5e4a1cd3f46"
+  },
+  {
+    "file": "iquitos_pe.webp",
+    "bytes": 260956,
+    "sha256": "189717b63aec4fe3b3d1728db9cf4c0e8323a62edc3005bd8ec053760dee064e"
+  },
+  {
+    "file": "ciudad-guayana_ve.webp",
+    "bytes": 216908,
+    "sha256": "ec3b0ad359097b82eb6b0094628c665541c1dfc18c996e912ed4d82d98be6591"
+  },
+  {
+    "file": "campinas_br.webp",
+    "bytes": 207978,
+    "sha256": "7ebf51766f4265b67e8476a44f5c97f87a71f48f5c6052c78021ca7378c00ab2"
+  },
+  {
+    "file": "antofagasta_cl.webp",
+    "bytes": 197466,
+    "sha256": "9d68006ea4c7ebe2b9d8186d7feab2daeca919da9d97f91b3cd89942bb5fb91e"
+  },
+  {
+    "file": "bucaramanga_co.webp",
+    "bytes": 239642,
+    "sha256": "764aaf17ae68097e816a1ae1f66a0615175a886001ac5da9c290ef35a8013e52"
+  },
+  {
+    "file": "salta_ar.webp",
+    "bytes": 214720,
+    "sha256": "6931259d1599ada9bd095854c2991175c49c7ecef1812ce8a45c803200c8d572"
+  },
+  {
+    "file": "ciudad-del-este_py.webp",
+    "bytes": 234172,
+    "sha256": "b48c9e4107f00c5a4bd8c76cb7737663ef5b079cf0f89c22fec20d4d8a39d849"
+  },
+  {
+    "file": "la-plata_ar.webp",
+    "bytes": 195660,
+    "sha256": "5c87b98f5c093e0ad4126aa8bc46921f1572a0802687f014b15d3faa7612e373"
+  },
+  {
+    "file": "mar-del-plata_ar.webp",
+    "bytes": 145034,
+    "sha256": "9af1123a67f8224a08da894d831d2fb1e8410cb80766e256c4d391409b336ae5"
+  },
+  {
+    "file": "vina-del-mar_cl.webp",
+    "bytes": 158314,
+    "sha256": "53c00888d99d54ff50d31ef01a891449b4522e1474fdfb3621d373e2a2af3f67"
+  },
+  {
+    "file": "cochabamba_bo.webp",
+    "bytes": 224954,
+    "sha256": "1929a2ff798cab4a9d5656cea3d0785723aab53734c47b605a8edc16f202af80"
+  },
+  {
+    "file": "punta-del-este_uy.webp",
+    "bytes": 84632,
+    "sha256": "764c512dab75dfa5e0eb6d7fd2278ffe73e9f908eb7f4beb3df263366442a1d2"
+  },
+  {
+    "file": "maceio_br.webp",
+    "bytes": 168406,
+    "sha256": "5a48a33d4332c5a42bdc6e6e65392773ce0603917ed1f290d2deb38e3dce1bab"
+  },
+  {
+    "file": "natal_br.webp",
+    "bytes": 121876,
+    "sha256": "7ebe7d7b820e956852ff3186d84bb2ca2f7b6df356f3d67e37b8e4bed9f6f366"
+  },
+  {
+    "file": "florianopolis_br.webp",
+    "bytes": 174520,
+    "sha256": "ea64731c3802b22ab3977459f39653fe2fd1c49e9ba1009eea4b202a494bb2ed"
+  },
+  {
+    "file": "santos_br.webp",
+    "bytes": 220258,
+    "sha256": "0e2987a1d3abe0d6be70d070c52a51bfe76d57e640e586af7f18dd2abb926b3d"
+  },
+  {
+    "file": "san-miguel-de-tucuman_ar.webp",
+    "bytes": 188952,
+    "sha256": "2bb5200501d8345a1d1a4bba56c482d6bc765569eb0a28379d7038949be5a75b"
+  },
+  {
+    "file": "joao-pessoa_br.webp",
+    "bytes": 135268,
+    "sha256": "704a313cf0d16e9f791f66d589176bfacddfce2e2d3c94bc0b8d76da68034f6f"
+  },
+  {
+    "file": "cucuta_co.webp",
+    "bytes": 202760,
+    "sha256": "c7caee0a6cc47f13e5eb530ee633449147917ce4b5901acdfc6c980e413b387b"
+  },
+  {
+    "file": "santa-marta_co.webp",
+    "bytes": 192580,
+    "sha256": "abec52debe3d3bcbaaeeeebae1e904abbd881597bf3fe326af2dbd4d95d4bdd5"
+  },
+  {
+    "file": "punta-arenas_cl.webp",
+    "bytes": 207586,
+    "sha256": "65df7973e6d22dd9d58376877efe430b2f80c75b03ef8c0498a356e9d96c50b0"
+  },
+  {
+    "file": "chiclayo_pe.webp",
+    "bytes": 184638,
+    "sha256": "53bf1a5ae9e6f94778678a1b02ff17f2df040a8b913ad6bc86a68d537291dc92"
+  },
+  {
+    "file": "teresina_br.webp",
+    "bytes": 169268,
+    "sha256": "00d5ca33ef2abdf340d67d1dd146bca7c7c459748a70967a7670461542681752"
+  },
+  {
+    "file": "manta_ec.webp",
+    "bytes": 188378,
+    "sha256": "d6d5568d866337e03080dd8f14f1f957bc7b8c15605df0fd81779810f7616020"
+  },
+  {
+    "file": "salto_uy.webp",
+    "bytes": 181804,
+    "sha256": "68a80b969f6f5bebc053b03d60023befd193fafe184a765dbb89e696260f32b6"
+  },
+  {
+    "file": "campo-grande_br.webp",
+    "bytes": 138368,
+    "sha256": "fa0811609d4f1a53dc9de3d1b6802435596df13515e2e197d76936f6e5ccb52f"
+  },
+  {
+    "file": "cuiaba_br.webp",
+    "bytes": 177672,
+    "sha256": "b5d18ac2d67b8ab52f2d6fb15591a666e5f8152730a9eabe7dd593e2b9950038"
+  },
+  {
+    "file": "aracaju_br.webp",
+    "bytes": 201580,
+    "sha256": "0a404a71f40ee1f7118951020556a5010fa4aa226da4d2e7c4e84319ca46e9a6"
+  },
+  {
+    "file": "neuquen_ar.webp",
+    "bytes": 185608,
+    "sha256": "e89a39b2a2c71296ae94b40eb0ad357622329d0117c3ac4cab059debfcfd2492"
+  },
+  {
+    "file": "iquique_cl.webp",
+    "bytes": 170782,
+    "sha256": "0a37deec974bb40365c64b7ca5f51921fe189a289f7bd2d281784ece10aad23d"
+  },
+  {
+    "file": "puerto-montt_cl.webp",
+    "bytes": 194584,
+    "sha256": "1cfff4111fee45c19d4998d7322f96f6b67e34782df4b81ef20d18c039efe5ee"
+  },
+  {
+    "file": "pasto_co.webp",
+    "bytes": 205082,
+    "sha256": "29c3dd95e737eca27cf65dae3e5658282f19698f69364a75ee3a71cd6f6a551f"
+  },
+  {
+    "file": "loja_ec.webp",
+    "bytes": 197940,
+    "sha256": "71635a8334e934414a40122aecbf117068da71f8bc84c755ac5a531cf5dc0e25"
+  },
+  {
+    "file": "potosi_bo.webp",
+    "bytes": 245066,
+    "sha256": "5c780517f0820a7ae60cde7c8d6823cefb246a596e94201c2a93259d50a6a509"
+  },
+  {
+    "file": "porto-velho_br.webp",
+    "bytes": 212882,
+    "sha256": "d32294593df80009544b752baad9d67304f0baa1fc48c3ef7318d17fac003c96"
+  },
+  {
+    "file": "encarnacion_py.webp",
+    "bytes": 158526,
+    "sha256": "5540cb47bc6c7372e758c5df48ad3d39433ced4dc57fa87f0e3ef18d1637fa02"
+  },
+  {
+    "file": "ibague_co.webp",
+    "bytes": 241720,
+    "sha256": "9c2394b06cae6194a314a642cd8c53f2e345f6e1a38d8a0e0ea7debc61d18df4"
+  },
+  {
+    "file": "huancayo_pe.webp",
+    "bytes": 263128,
+    "sha256": "80af0df461859110ae7b55b13520f3ffd8def24f892cfcb016a89607819d02b9"
+  },
+  {
+    "file": "san-cristobal_ve.webp",
+    "bytes": 237572,
+    "sha256": "a1337ff6cb6c12d6d4df1d5982c8413a24702f891a56b56ea23c4f085e8a61b1"
+  },
+  {
+    "file": "boa-vista_br.webp",
+    "bytes": 168412,
+    "sha256": "62ce19737c2b272dca93da31f0e28f8f280e4756056ecd567fa30a790a84bc7c"
+  },
+  {
+    "file": "palmas_br.webp",
+    "bytes": 158316,
+    "sha256": "03fbc31ef5214d48d4a73a3f6f8b8a6de75f206fcb859c0a87e537779d47e1cc"
+  },
+  {
+    "file": "rio-branco_br.webp",
+    "bytes": 235814,
+    "sha256": "6de9d94a0144e084e18b6395d3156f35277605726049ec20c4877b11354a8213"
+  },
+  {
+    "file": "macapa_br.webp",
+    "bytes": 180390,
+    "sha256": "29c68d33ede0ac38f68edb081299d505d552e0dee96572cc18e569af31e18514"
+  },
+  {
+    "file": "pereira_co.webp",
+    "bytes": 251588,
+    "sha256": "00ac8f2d06c0330d3acb76306cbb7e1281122443c5fd3652fdc5b5afb5d00b80"
+  },
+  {
+    "file": "villavicencio_co.webp",
+    "bytes": 206456,
+    "sha256": "518e0c12cff5dee7a640cc4515ad1fddcf405935389e20aa206f968f96b30e4c"
+  },
+  {
+    "file": "bahia-blanca_ar.webp",
+    "bytes": 159430,
+    "sha256": "bc44a4fc83b44072faa41fc10ce65454ec7340f11f944e4203ade7d9b5968088"
+  },
+  {
+    "file": "san-salvador-de-jujuy_ar.webp",
+    "bytes": 235782,
+    "sha256": "b2a8cca25ed03ff9db9ea86cbd4ae89b75ddb289fbb2af00fcdd28231a863d46"
+  },
+  {
+    "file": "oruro_bo.webp",
+    "bytes": 231776,
+    "sha256": "3a565a2031599b163c4319edfdcf12c5ce6246ca9e4b2f5acfd7efae0e144921"
+  },
+  {
+    "file": "tarija_bo.webp",
+    "bytes": 238366,
+    "sha256": "f539a20216c0b0dff250510b84d4217f520a7a10da90e86d59f8bb6073008218"
+  },
+  {
+    "file": "uberlandia_br.webp",
+    "bytes": 246584,
+    "sha256": "cd391e5fa011b0301db895c2108e82cda4f6d12dccc2d82370e1e044dc75bc05"
+  },
+  {
+    "file": "ribeirao-preto_br.webp",
+    "bytes": 217862,
+    "sha256": "eae3639ced2601c25747bfe60058d02ca3e304262110d0f928d1125f1f2574af"
+  },
+  {
+    "file": "arica_cl.webp",
+    "bytes": 208290,
+    "sha256": "aaa914d65d6935c6ce537be1d436fe2b4b22b326b13b83d857ccc6549e1fdbb3"
+  },
+  {
+    "file": "temuco_cl.webp",
+    "bytes": 258394,
+    "sha256": "f1a6376725512628885560e142c7f29fbe656b3959aab9092267076e5b27ba3f"
+  },
+  {
+    "file": "ambato_ec.webp",
+    "bytes": 282458,
+    "sha256": "746c464905a58d68597ad4f479975c27d10e39dde0064480930f3091cb156fff"
+  },
+  {
+    "file": "machala_ec.webp",
+    "bytes": 255126,
+    "sha256": "18425f1843430d1640fb0695c397a44d6e5a3e1e4d36932f7ca60c2235843d3c"
+  },
+  {
+    "file": "piura_pe.webp",
+    "bytes": 281082,
+    "sha256": "f9cc3bc32b050174557ebfc2a72929e6621d0aecb99014015312fa0df7a67fdf"
+  },
+  {
+    "file": "pucallpa_pe.webp",
+    "bytes": 218400,
+    "sha256": "cf13997c63429798ed8db7c5a1c4fa51fb84c2e4927680797b04bc4106c01617"
+  },
+  {
+    "file": "paysandu_uy.webp",
+    "bytes": 145014,
+    "sha256": "666c7995b8b62fc56be3de6c166164ac7f2d5e16c436275ab4dc13242c9978a1"
+  },
+  {
+    "file": "maturin_ve.webp",
+    "bytes": 195186,
+    "sha256": "5b9c577a4d00a80dc7adee540021256c6eaa65039604312415a9edf35f0303d6"
+  },
+  {
+    "file": "cumana_ve.webp",
+    "bytes": 187256,
+    "sha256": "6d015ffa0422b6fc7aeef83b6c506efde42930de97abb5442d82053e61a2b1d6"
+  },
+  {
+    "file": "londrina_br.webp",
+    "bytes": 177148,
+    "sha256": "66981088086ee55ccb4cbb042aab589c1bb838f9033d9e4c571fd15c7ace6b90"
+  },
+  {
+    "file": "san-juan_ar.webp",
+    "bytes": 188706,
+    "sha256": "fe4268d845ecf0817cce5d12c6ea06372ec53863dc2d1b36f088ba77d778f157"
+  },
+  {
+    "file": "joinville_br.webp",
+    "bytes": 220830,
+    "sha256": "c3b50b7a8341367ba14cd62de9d4245d3fa2225c5c3cdeccc2e1f160add5e2be"
+  },
+  {
+    "file": "sorocaba_br.webp",
+    "bytes": 219436,
+    "sha256": "9e3b7f7770cd43999b53007056dc0c52e4b0b8923cfb960dc57df0e1232ea837"
+  },
+  {
+    "file": "sao-jose-dos-campos_br.webp",
+    "bytes": 177288,
+    "sha256": "20cfa99640cbeae7807491a2fe7831362cf60552c7f89cca5e5783b5aae44966"
+  },
+  {
+    "file": "maracay_ve.webp",
+    "bytes": 161546,
+    "sha256": "5727aad89110b575317e1f2ad5a01a6855110391cde9b0a27f395882b0b77756"
+  },
+  {
+    "file": "barcelona_ve.webp",
+    "bytes": 226498,
+    "sha256": "cebcc622da4af137ef679c67128d305ddfd431fd5142e33389606028e45262b7"
+  },
+  {
+    "file": "santo-domingo_ec.webp",
+    "bytes": 186496,
+    "sha256": "bb4c2e89840524370d1224a358e7e1e839456ab18e0292ab0fde1fdfab16d62f"
+  },
+  {
+    "file": "manizales_co.webp",
+    "bytes": 219048,
+    "sha256": "34118a8e9b0c70a6d12533e5bab008ca51367d0a84563ed5e9da4f6922560a77"
+  },
+  {
+    "file": "neiva_co.webp",
+    "bytes": 190442,
+    "sha256": "b01e7926060fd748e64d693997edcee0a632bc45a26a10a7e4397328d885d8e3"
+  },
+  {
+    "file": "comodoro-rivadavia_ar.webp",
+    "bytes": 233892,
+    "sha256": "332567b666a3636a8550f26a42ef6bff2d970dc2a11075980f6f0386b896682a"
+  },
+  {
+    "file": "parana_ar.webp",
+    "bytes": 214264,
+    "sha256": "91cda00df91448c1e484d4bd0f329784c97bbe75787c954a940383f522521e50"
+  },
+  {
+    "file": "posadas_ar.webp",
+    "bytes": 167848,
+    "sha256": "26dd0036a68dcafbc152ba2d5f81c7870644b8ec9e0524dd9a22dcf5725b3b38"
+  },
+  {
+    "file": "la-serena_cl.webp",
+    "bytes": 245460,
+    "sha256": "09a166be4febdc99010464d0c874929e22146b6818f208b44544289d2812a79b"
+  },
+  {
+    "file": "valdivia_cl.webp",
+    "bytes": 194714,
+    "sha256": "9b5cbf34d4de96def05d3c2793c1e650c42603565fc3f3c0746454021b531533"
+  },
+  {
+    "file": "merida_ve.webp",
+    "bytes": 228448,
+    "sha256": "bce5a3f36b6949afe83804a44f09f0787ddbf7ab5feb8fd9a2491df924ede64d"
+  },
+  {
+    "file": "esmeraldas_ec.webp",
+    "bytes": 230734,
+    "sha256": "60dd177b554bf7531dbe4d12c95da6a617f18ae4d3a7a57233feb31bf335f65d"
+  },
+  {
+    "file": "sao-jose-do-rio-preto_br.webp",
+    "bytes": 150706,
+    "sha256": "8e802fdfc83cf59720887e3fbc82aac9d906b90aba418af16fd0ca4a22d2fcba"
+  },
+  {
+    "file": "osorno_cl.webp",
+    "bytes": 200442,
+    "sha256": "b2eabbfb9a8883b05237eed07eae34c876a290372c4ded9e4bff8db9c2bbd23e"
+  },
+  {
+    "file": "corumba_br.webp",
+    "bytes": 140378,
+    "sha256": "bad11aedb4fd67cb127532faef867b5efc3c45babf7cb9b56dcb398a89b5f4a6"
+  },
+  {
+    "file": "cairo_eg.webp",
+    "bytes": 144210,
+    "sha256": "d879fb97d7aaeade7213ca023932dc869fcc31acc990fb6248b65dcaacdb2ebd"
+  },
+  {
+    "file": "lagos_ng.webp",
+    "bytes": 181798,
+    "sha256": "606d970aedd8767ca36ce2754ebcf787cafd99136d08a107c66a0e26dbaab7d2"
+  },
+  {
+    "file": "cape-town_za.webp",
+    "bytes": 239796,
+    "sha256": "6832963a6fc9aa7198fab93aed66830f84f06209b90b1097ddb1d84bf38c97fa"
+  },
+  {
+    "file": "nairobi_ke.webp",
+    "bytes": 177636,
+    "sha256": "e6cd5794f6ed4a08a1810144fa4199aea8c053590aad014f3725ff71ade31c7b"
+  },
+  {
+    "file": "johannesburg_za.webp",
+    "bytes": 225024,
+    "sha256": "df552cf9183015354d31880ff4ac5a08547b59c245f72271e3ae22fa750fba81"
+  },
+  {
+    "file": "casablanca_ma.webp",
+    "bytes": 162620,
+    "sha256": "93f4671d3db9fa3ae6f6c2b36a075236d1d631ecc4a2139eac20e1b6e4f8e11a"
+  },
+  {
+    "file": "addis-ababa_et.webp",
+    "bytes": 224892,
+    "sha256": "dee74e94b10677610d847d3904f1fdfeead8d850efc68f640d13d4c39f941968"
+  },
+  {
+    "file": "alexandria_eg.webp",
+    "bytes": 147538,
+    "sha256": "ac80a60a1e895895318f4ac72c3a97b752ac7807d77b662b9f9a4e0994e275a7"
+  },
+  {
+    "file": "giza_eg.webp",
+    "bytes": 186740,
+    "sha256": "1468a05e144c1630479b782caeac9234c0a8520a7f35dcaf07741d8cc17b9795"
+  },
+  {
+    "file": "marrakech_ma.webp",
+    "bytes": 77554,
+    "sha256": "509d5255fd8156b3bbf8394aa33a829c828e88530b2b5426c765e3b8e6727d00"
+  },
+  {
+    "file": "accra_gh.webp",
+    "bytes": 85350,
+    "sha256": "c8ff8415640afae1dd8ce656e41daefa9877d78e499e83caf8dc01f8bb9db9e9"
+  },
+  {
+    "file": "dar-es-salaam_tz.webp",
+    "bytes": 159188,
+    "sha256": "b151cf217ba80ab3a012edee35a7282622f19beb4f0346accfdcca2eb1f3f310"
+  },
+  {
+    "file": "tunis_tn.webp",
+    "bytes": 166770,
+    "sha256": "3da9e595a15134ac2845d8e96d3c420b7a7d876bcff3ea7e394e963e0ce8d559"
+  },
+  {
+    "file": "dakar_sn.webp",
+    "bytes": 126088,
+    "sha256": "298117562fc2d54d6f4ae209970c67ca7e3a87787a4f2545a2b6c6a054a2318c"
+  },
+  {
+    "file": "abuja_ng.webp",
+    "bytes": 154244,
+    "sha256": "37354b1b872679278516ede74f3398b06463ea566353d92ed7aa1f9b07e87ec0"
+  },
+  {
+    "file": "pretoria_za.webp",
+    "bytes": 197902,
+    "sha256": "a8d2b53d8977a43149d0cd6b8715d2129a74c50bcd0040b025d38d3dd17e5e1d"
+  },
+  {
+    "file": "luxor_eg.webp",
+    "bytes": 173708,
+    "sha256": "bae7462e80113e404ec34f5d5153414bf1cad8e3b86014c4b4e549ee06ed9954"
+  },
+  {
+    "file": "zanzibar-city_tz.webp",
+    "bytes": 272162,
+    "sha256": "8835bb492986a6aa4573a4ce9bca673987768ae60daf74ab5856a54146d300d5"
+  },
+  {
+    "file": "kinshasa_cd.webp",
+    "bytes": 189064,
+    "sha256": "03e4ee19a402935f7879d8d61110ed13212b92be1178aa15e9084256134038ce"
+  },
+  {
+    "file": "algiers_dz.webp",
+    "bytes": 163256,
+    "sha256": "12f1d84f3b87d3997b5f5af275975f3d9356d71e7168c7dd842d5a150b3415a4"
+  },
+  {
+    "file": "khartoum_sd.webp",
+    "bytes": 151416,
+    "sha256": "f3cabdba4fbe5a206ed562853afcb5ceb512efd1759e2168ea6390c3afa23805"
+  },
+  {
+    "file": "abidjan_ci.webp",
+    "bytes": 142800,
+    "sha256": "f1c38fd3842b333c51657fc621e672c475372edc23630809748c1792f713694a"
+  },
+  {
+    "file": "luanda_ao.webp",
+    "bytes": 141896,
+    "sha256": "89d286706eb3603f130ca032bbb0e16badd6383f18b6544caecf8be4ff84d8bc"
+  },
+  {
+    "file": "ibadan_ng.webp",
+    "bytes": 254418,
+    "sha256": "788d859e1627be4e7fdd5b3a5a4909b68d9546ee7c635140d1750823b0bd64a8"
+  },
+  {
+    "file": "kano_ng.webp",
+    "bytes": 222486,
+    "sha256": "f7611aae757be0e2f2e63071f077544b2d5f6bc24924725013ebc217a91e7596"
+  },
+  {
+    "file": "harare_zw.webp",
+    "bytes": 195290,
+    "sha256": "2c1c6ecbf8ee2e90890e8b0e794eb2af6064cddeba61b63b03de92802e06b965"
+  },
+  {
+    "file": "douala_cm.webp",
+    "bytes": 150612,
+    "sha256": "622b9a81909b26b8f2d1be2bbaf7af452418c93450ae2329910b84d851fdac5a"
+  },
+  {
+    "file": "kampala_ug.webp",
+    "bytes": 201294,
+    "sha256": "409491406f20954737f66e528591baeab58b405cd19d6703772308560712772d"
+  },
+  {
+    "file": "tripoli_ly.webp",
+    "bytes": 182600,
+    "sha256": "fa73387dd56427a29acb872126191c34904637b5ef813e9f74453622990abaf5"
+  },
+  {
+    "file": "lusaka_zm.webp",
+    "bytes": 190902,
+    "sha256": "48f971ca757a3f4cda0d1ebb9325fa4cc15cf8961467362aa1e22af2fe1d9157"
+  },
+  {
+    "file": "rabat_ma.webp",
+    "bytes": 149250,
+    "sha256": "ae66d858547e78cda4d3c13d1d411de2cd15265838c76d7aff46c300946cf8f8"
+  },
+  {
+    "file": "maputo_mz.webp",
+    "bytes": 183100,
+    "sha256": "831cf1c3abebac720ad8999dcb3aa16a6631177e1b3663ac218d1daa1a72b69f"
+  },
+  {
+    "file": "mogadishu_so.webp",
+    "bytes": 118628,
+    "sha256": "a0bd9baee04abd0c256e54c2799d1890084d2110fe42369d586630f7af13dcba"
+  },
+  {
+    "file": "yaounde_cm.webp",
+    "bytes": 223344,
+    "sha256": "d825c3dbe1acbb1be28628deaea8d39e60eb1235987409b3a9071f7ae9a9c367"
+  },
+  {
+    "file": "kigali_rw.webp",
+    "bytes": 248194,
+    "sha256": "d3fe70d243a35eba119d438aa65bf549b6e88e6f5090248bba532f081cffa483"
+  },
+  {
+    "file": "ouagadougou_bf.webp",
+    "bytes": 133008,
+    "sha256": "8f2e338a1f9f102350c76816c68995fad9394c6a6fb9ee935023ebb246afe266"
+  },
+  {
+    "file": "bamako_ml.webp",
+    "bytes": 242358,
+    "sha256": "d44a34d654fa474a3b93cb010bd8949248fd9d6b9066e2c3656d665897d6689d"
+  },
+  {
+    "file": "dodoma_tz.webp",
+    "bytes": 204742,
+    "sha256": "2c9a7b8506fd7a5ccec1ee9538de94c0b18008bd53ff89591ece2ec096fd3b86"
+  },
+  {
+    "file": "antananarivo_mg.webp",
+    "bytes": 209392,
+    "sha256": "ce7dd5482a864f400dda024b39aab06eb50dbfd9d358c9dba94fdc175f890c56"
+  },
+  {
+    "file": "mombasa_ke.webp",
+    "bytes": 175690,
+    "sha256": "3c184d4b1a48136b897d4e78005ff80137b984adc50d4888d234232f9e171aa2"
+  },
+  {
+    "file": "conakry_gn.webp",
+    "bytes": 200306,
+    "sha256": "67d1c531d6de219e038a6a8b14468599b61a0fb0938f97998b8c2b57167ebe3e"
+  },
+  {
+    "file": "freetown_sl.webp",
+    "bytes": 239220,
+    "sha256": "1534d152abb1fdf373879ba9aace2848f249eb213a295dd1185c36bcac8b235d"
+  },
+  {
+    "file": "brazzaville_cg.webp",
+    "bytes": 126176,
+    "sha256": "f36fb6adfd87a0de8c943ba117aa39f04b7f29f217bab4d5b5688322f4c8830a"
+  },
+  {
+    "file": "ndjamena_td.webp",
+    "bytes": 136254,
+    "sha256": "8eff6f4010ad1e9293570fbd9eb49406e35f39cb1c6b43f23cb7f5ca0c2077df"
+  },
+  {
+    "file": "monrovia_lr.webp",
+    "bytes": 261470,
+    "sha256": "ac9102c8fcfcc935ac5d7ae56546f76d015e6911bc3837d767b467e1b299da46"
+  },
+  {
+    "file": "cotonou_bj.webp",
+    "bytes": 139234,
+    "sha256": "595c8375ec0a90290e3e4aa88d2b0c86a1e1c8a4ab0dfc8de0840cc2dce385cf"
+  },
+  {
+    "file": "niamey_ne.webp",
+    "bytes": 130716,
+    "sha256": "cc16ed9b7c966a6316efad68eb5827e6b0a54dbd93a459e1c0f72800dcf086ff"
+  },
+  {
+    "file": "lilongwe_mw.webp",
+    "bytes": 152962,
+    "sha256": "459ae6cde504a18408327154b3c66b62a93f320b3ff1d2a069e9224b148d0467"
+  },
+  {
+    "file": "lome_tg.webp",
+    "bytes": 176634,
+    "sha256": "2ac6fd479efc39fd56eb8da68eb63c80bef1480b81f72d2e5b246fefbbd4318c"
+  },
+  {
+    "file": "windhoek_na.webp",
+    "bytes": 165242,
+    "sha256": "13ff4e6644748f5b329afbb1a7efcded446c73924feca2874d5d79e4ee0764fd"
+  },
+  {
+    "file": "gaborone_bw.webp",
+    "bytes": 145134,
+    "sha256": "b78b8f46eeaa27eb04c521d61ccbdd0e412ff8abf2aff3b95b1c7f68bf838340"
+  },
+  {
+    "file": "libreville_ga.webp",
+    "bytes": 196534,
+    "sha256": "3e2a2e34a78cba2371aec42bd6c61702fc90a67c1523d6db47d46e7e542a7df8"
+  },
+  {
+    "file": "asmara_er.webp",
+    "bytes": 114164,
+    "sha256": "49ee45cfd02c87ebb6e8aa3c62ae109b0a9ba6d80ae56d67ddd54e13835ce22e"
+  },
+  {
+    "file": "blantyre_mw.webp",
+    "bytes": 226142,
+    "sha256": "96e44260d9dfaacb8c2a1a22faa70fdf10fd4aef17a14eaf5c9ef49ad9a7e6a7"
+  },
+  {
+    "file": "benghazi_ly.webp",
+    "bytes": 240992,
+    "sha256": "9c0575260a37562fa3e2a573e0694e071e3c4beb6ecdb9824eba130d60a272a1"
+  },
+  {
+    "file": "porto-novo_bj.webp",
+    "bytes": 158212,
+    "sha256": "3baa9d6114b727c45c5ec26dfb1facac5defc383020d7650b9ae763f46173ddf"
+  },
+  {
+    "file": "bangui_cf.webp",
+    "bytes": 161544,
+    "sha256": "6d30af7c27ec924ec5c72508bf7c0057c76c95f0e4263524f8663a379720bae0"
+  },
+  {
+    "file": "djibouti_dj.webp",
+    "bytes": 182484,
+    "sha256": "27d8cdddaa311ab98e78cf6ef400bc324faa1522598d58e106bb5504464908bd"
+  },
+  {
+    "file": "fes_ma.webp",
+    "bytes": 278560,
+    "sha256": "9af80fcc1cbcef7223c2161f37cf7deaf82784f13c17629c3175ced7259e3c6b"
+  },
+  {
+    "file": "bulawayo_zw.webp",
+    "bytes": 231250,
+    "sha256": "f88937eea98f6571123672d3c73f7d5f1a9199c7df27a1bbbf2b95276cc3cd4b"
+  },
+  {
+    "file": "oran_dz.webp",
+    "bytes": 196400,
+    "sha256": "e4d9fe65bdd31e2db9f5502a80848c4deaa229ace180c2793071f967725ed390"
+  },
+  {
+    "file": "port-harcourt_ng.webp",
+    "bytes": 187030,
+    "sha256": "2d2ca16aaeeb3b5f4ff7fab404b7d57744751592841e7103fc060d3e909d5f79"
+  },
+  {
+    "file": "kaduna_ng.webp",
+    "bytes": 159940,
+    "sha256": "2c41cedff4daa7bbd0ae0a256fdd8a99b6f3e6004eb2c7e916db79e52834c723"
+  },
+  {
+    "file": "nouakchott_mr.webp",
+    "bytes": 148468,
+    "sha256": "3b64013e30c0957b4a6679c8ad14ff44c3a9492244a6cc1eae67a8752220ab02"
+  },
+  {
+    "file": "pointe-noire_cg.webp",
+    "bytes": 230826,
+    "sha256": "41165ea62f1ef622d45917a88d54c59c58c2ee0484d885c19b81d5633b164871"
+  },
+  {
+    "file": "port-louis_mu.webp",
+    "bytes": 200098,
+    "sha256": "5c5b1204de28560a322d8ac64141d5f6387dc58d7f97f665a0d322136572d8b3"
+  },
+  {
+    "file": "bujumbura_bi.webp",
+    "bytes": 195786,
+    "sha256": "c376be237604841fe1decf26c5eddd320f4179a2724f5a23aeea23cf0f899ab0"
+  },
+  {
+    "file": "maseru_ls.webp",
+    "bytes": 194720,
+    "sha256": "811cfd0216cc2949364e4ae0dc697d47628df28d822c31ae912004ba367cdf1c"
+  },
+  {
+    "file": "dire-dawa_et.webp",
+    "bytes": 168364,
+    "sha256": "1329f174c9d7db3fbdae86ab884b1863841dd6469406c5983a9de29e3b1fdc1e"
+  },
+  {
+    "file": "mbabane_sz.webp",
+    "bytes": 208030,
+    "sha256": "b8f77c3c4bcb12542c67339fbe8bf28a2ba01e66b323a8be8f4c7ee5b80910b5"
+  },
+  {
+    "file": "bissau_gw.webp",
+    "bytes": 240436,
+    "sha256": "e095a2fbfa848947fd8d92c0d46136feaf3f4bd0bfb9b7e0fe1dc3014347e65d"
+  },
+  {
+    "file": "malabo_gq.webp",
+    "bytes": 215202,
+    "sha256": "d6b748cce8d800c0294f047856c1c6b75fa940c4fbf0e7ec6b1636401ff2709b"
+  },
+  {
+    "file": "praia_cv.webp",
+    "bytes": 242434,
+    "sha256": "cd63f8d605b1c46a13f34848e400927547fc9103c91b08ab2274f97769eadcc5"
+  },
+  {
+    "file": "port-sudan_sd.webp",
+    "bytes": 203356,
+    "sha256": "ee70c66db1179f864610e83f012076a7fea87996a4c2b9362a2be7c80c087415"
+  },
+  {
+    "file": "gitega_bi.webp",
+    "bytes": 204198,
+    "sha256": "706233f8fd521df40a32d1b679619a088a42a4f848a4f5ed79f08c8773418ebc"
+  },
+  {
+    "file": "moroni_km.webp",
+    "bytes": 195836,
+    "sha256": "1866e68ccbbcde9f1cc1582b2c2efba7c91f76bf3dd09152498464391dd2d543"
+  },
+  {
+    "file": "banjul_gm.webp",
+    "bytes": 130500,
+    "sha256": "b842a6cc77bf23ef5facfaa77d078bae9523cdb475c271a2c45b95fd8d886785"
+  },
+  {
+    "file": "victoria_sc.webp",
+    "bytes": 205604,
+    "sha256": "4beec32fd09f10609cf32d0ee6fae2d96a4f4264e2d129160dbdca836ddc5d89"
+  },
+  {
+    "file": "sao-tome_st.webp",
+    "bytes": 188766,
+    "sha256": "c244c97644135f55e3290ba2f76f6742af5bf746df4e7852f63fb97a20b53da6"
+  },
+  {
+    "file": "durban_za.webp",
+    "bytes": 171190,
+    "sha256": "53eff5fa12047fe6a41dce8289908572f1cf2635e35774536ec7cb36da6db2ea"
+  },
+  {
+    "file": "aswan_eg.webp",
+    "bytes": 159436,
+    "sha256": "b0d925b2c3cc961ea492f9595d6007207748c24e3eb92d2a306e0ba815f4bbb3"
+  },
+  {
+    "file": "sharm-el-sheikh_eg.webp",
+    "bytes": 164008,
+    "sha256": "098b4b186742dffa76ed459c7cd4288550c8bc174afb7a4cc18f3fad86e6ae0b"
+  },
+  {
+    "file": "lubumbashi_cd.webp",
+    "bytes": 175194,
+    "sha256": "ff36436e4453d820a0bda3d9f75812b7bbee530f2904d1dcd0e3fd14b7d166fb"
+  },
+  {
+    "file": "kumasi_gh.webp",
+    "bytes": 255168,
+    "sha256": "531156b7edf7d52901488b4c3a35f4716b8f2df71b6bcc1ea4c7ba1f91d065ca"
+  },
+  {
+    "file": "bloemfontein_za.webp",
+    "bytes": 192936,
+    "sha256": "c100d1f0837dff2f2a3c6b34c26a2f1f705921b1c659bed28d1c4fc37e3c1c25"
+  },
+  {
+    "file": "arusha_tz.webp",
+    "bytes": 138780,
+    "sha256": "50d27d25e5e7af7879db036c3c60190b8b6ab41f206507eff9803faa612315a5"
+  },
+  {
+    "file": "constantine_dz.webp",
+    "bytes": 182600,
+    "sha256": "71c59066770ad265d97631f914200fc1c9f6fb7b7f92036cb2629a52b85ac22f"
+  },
+  {
+    "file": "benin-city_ng.webp",
+    "bytes": 185384,
+    "sha256": "18dcf7658e5903dd64bafa2af967a7516bd0b85063c39fe5f5689220a32ef313"
+  },
+  {
+    "file": "mbuji-mayi_cd.webp",
+    "bytes": 193094,
+    "sha256": "f827502a3c1c7d4c324c4e1d585de5f4ec3db44e2105ec64958e76df5220b698"
+  },
+  {
+    "file": "port-elizabeth_za.webp",
+    "bytes": 168652,
+    "sha256": "da88e2f7a5ecf8e0d50cc49f1404e6e018e0e5f3d7c2bfb72f84e80d4487172d"
+  },
+  {
+    "file": "kisangani_cd.webp",
+    "bytes": 199814,
+    "sha256": "19c2bd504e486bdb730378ba1d6f0fe8b5d270f76f8242ed8132662aad1c5753"
+  },
+  {
+    "file": "mwanza_tz.webp",
+    "bytes": 113198,
+    "sha256": "94e6c0d0fc899ae5a55adbc48a18f10e2760df946b4fea81fe72d8a332504c9f"
+  },
+  {
+    "file": "zaria_ng.webp",
+    "bytes": 146844,
+    "sha256": "545a1218eec7d76e70dd61eafd0fdf09b758107a290df873653ed14d3ccb0aad"
+  },
+  {
+    "file": "beira_mz.webp",
+    "bytes": 151802,
+    "sha256": "6783ffbfb7c59ca8a5a42b24a807210b8df8b13555b5f9057e4a01754690f2f9"
+  },
+  {
+    "file": "ndola_zm.webp",
+    "bytes": 227096,
+    "sha256": "f55e6d8bf8b9dd271148b6dd977a164f880d6ebe26acba390064e419229945d7"
+  },
+  {
+    "file": "gondar_et.webp",
+    "bytes": 218816,
+    "sha256": "65c16164332671bcb478a0dbecd2ec60c45b748d9e23ef324157315ce7046e4f"
+  },
+  {
+    "file": "huambo_ao.webp",
+    "bytes": 209502,
+    "sha256": "db1303ce1864546f9c9aaa9586f35ef4a5b72d44b08f7d758653ae2cf8ab8004"
+  },
+  {
+    "file": "maiduguri_ng.webp",
+    "bytes": 171308,
+    "sha256": "af9bd86df56aac6c62ce89c6b37eeb75a1d2ed1570f5b87b7ff63ecfd1f6ef6e"
+  },
+  {
+    "file": "garoua_cm.webp",
+    "bytes": 193296,
+    "sha256": "d483646a12c7458b096392b523c2b20fa3108d36136b372252ecaa213c359f3b"
+  },
+  {
+    "file": "timbuktu_ml.webp",
+    "bytes": 108084,
+    "sha256": "b6285070307f85e75efd1fe5cc355c69b43db1d914645ae3b738fc8a16d6f76b"
+  },
+  {
+    "file": "kananga_cd.webp",
+    "bytes": 200684,
+    "sha256": "f9b12eefbb46a80c4b488c9ad5d77c884b1f024876202958b9ba327661d6c593"
+  },
+  {
+    "file": "bobodioulasso_bf.webp",
+    "bytes": 115468,
+    "sha256": "c5e9b61614e3268da0692a43c68a4dee4cc23890d7076dedd8984d3f69441b01"
+  },
+  {
+    "file": "bouake_ci.webp",
+    "bytes": 138928,
+    "sha256": "eeea379e13429cf6b4a4e3e65f5b5f8fb7b08e3c227a17fd823f1fc9a89d7247"
+  },
+  {
+    "file": "yamoussoukro_ci.webp",
+    "bytes": 172620,
+    "sha256": "49caf5d690f0794ca5e54e2855f37bee86e04771727bb3e5ba01b8e889fb2285"
+  },
+  {
+    "file": "matadi_cd.webp",
+    "bytes": 206692,
+    "sha256": "987f37a53eac8b48e37895c6c3c10e4bf81f0462627701a11d91b969b79be35e"
+  },
+  {
+    "file": "kitwe_zm.webp",
+    "bytes": 151774,
+    "sha256": "ec7b7066be4ae9f8f0563d5c1f3eb69a64e5e6d7f4c19d4554203ba73c336e8f"
+  },
+  {
+    "file": "sekondi-takoradi_gh.webp",
+    "bytes": 194958,
+    "sha256": "07bdd06b6bc518fd1f23050f6b612bc5a47e8f88e655c93591a1666e45812bad"
+  },
+  {
+    "file": "agadir_ma.webp",
+    "bytes": 164274,
+    "sha256": "f85c52a450fdce3e1c46e54712fb011efd92b47116cf498237685737eeb01a01"
+  },
+  {
+    "file": "tangier_ma.webp",
+    "bytes": 170930,
+    "sha256": "93a3abf5b64adbd917f12085de680ba0fadd590a6ef6185b0cbc957e2e70529e"
+  },
+  {
+    "file": "juba_ss.webp",
+    "bytes": 149040,
+    "sha256": "2c2a7a2ddb2ae7e8946e801fd52f5f33350c004032d44fafc6e50f9a6a31f414"
+  },
+  {
+    "file": "enugu_ng.webp",
+    "bytes": 209396,
+    "sha256": "bb1111411c67041e067593712a7ad7d0e3f542d71c2c8cf3b4b3ea07a372fde6"
+  },
+  {
+    "file": "aba_ng.webp",
+    "bytes": 262630,
+    "sha256": "71856dd0df04eac5335abbd99d3f071686f99a95b671518553c1003dafceb6fa"
+  },
+  {
+    "file": "annaba_dz.webp",
+    "bytes": 197544,
+    "sha256": "7ca63867d05a6a94f105b99125894c2549cfcf063bceb28be2b27cc75b8a3b89"
+  },
+  {
+    "file": "zinder_ne.webp",
+    "bytes": 126724,
+    "sha256": "e4f8ad7342dab1d0576d6c613f65d85f27348dab497be575d920e6ac6aa8d64b"
+  },
+  {
+    "file": "sfax_tn.webp",
+    "bytes": 153034,
+    "sha256": "843e0e8f23dbab67f64e4702d67f77c137f0144d0f805467bc4d3982bc0e8830"
+  },
+  {
+    "file": "kabwe_zm.webp",
+    "bytes": 207244,
+    "sha256": "133bd5227255d61c77277427b51648fb00be66858b07438e1f3b6bc85952fadc"
+  },
+  {
+    "file": "axum_et.webp",
+    "bytes": 176726,
+    "sha256": "65b955f8f7762dd731afa27ced2a61629b4b495f86f91b8ec44bf9b7c6a65ff9"
+  },
+  {
+    "file": "lobito_ao.webp",
+    "bytes": 158722,
+    "sha256": "028780d8bed1195e69fe2e9dc89dceac7eb8b4bbd8e9aaad14afc3c9aa0b8706"
+  },
+  {
+    "file": "bata_gq.webp",
+    "bytes": 149822,
+    "sha256": "01ee60c5646465759b93d0db1c15e17b84374ec6e44ed592d90f1f680050e428"
+  },
+  {
+    "file": "omdurman_sd.webp",
+    "bytes": 160234,
+    "sha256": "dd005ba5ec428b355a937b0bc0192be088b7dfc78ade3da613268e0eee93af16"
+  },
+  {
+    "file": "port-said_eg.webp",
+    "bytes": 142390,
+    "sha256": "54b70f83e7208b68f5ec84c0352fe37819d5e786fc6bf645a7ad72cf4aa031d4"
+  },
+  {
+    "file": "hargeisa_so.webp",
+    "bytes": 169934,
+    "sha256": "f2cbe8bb50ae112844227642717b0a5dba2bf96bd672dec5aec0efd6c908ce61"
+  },
+  {
+    "file": "kisumu_ke.webp",
+    "bytes": 187818,
+    "sha256": "066f0f09f7c2ff72b848b0fb36ba1044ebd0c3b8604bcc6b9daa89b55dd6ec79"
+  },
+  {
+    "file": "toamasina_mg.webp",
+    "bytes": 228170,
+    "sha256": "04efc0a3e247327e29b0ff0b95fe497d345da8f522c01ca4c07efeb359cea5e5"
+  },
+  {
+    "file": "suez_eg.webp",
+    "bytes": 146402,
+    "sha256": "2f275b8938358be6f61c514b13a7f46ed08dd89147cd721e5eb28d0557966359"
+  },
+  {
+    "file": "touba_sn.webp",
+    "bytes": 127636,
+    "sha256": "a1de57430cc35fba365a6ae8dc7acd00aea06907dd26d07554cc4a4365ebcbb9"
+  },
+  {
+    "file": "benguela_ao.webp",
+    "bytes": 104464,
+    "sha256": "9c6b8c96ca9f149ceafd086dd629ef08e579f1c0ce7b5d9bda5a9a611f10ecef"
+  },
+  {
+    "file": "misrata_ly.webp",
+    "bytes": 167130,
+    "sha256": "0a7a59e5ac6e6849b9d61d712aba44981b0fcf99c13c2b1ad076828df8d187ab"
+  },
+  {
+    "file": "east-london_za.webp",
+    "bytes": 159856,
+    "sha256": "d0e7783bc741fc6714f133d83e8faac53d8aeb71bd71124965f6b099d55b23d7"
+  },
+  {
+    "file": "nakuru_ke.webp",
+    "bytes": 240796,
+    "sha256": "a647413694b42a0602b6bb9795d55957c43b4ec3059fbe770567c8a1089e1573"
+  },
+  {
+    "file": "massawa_er.webp",
+    "bytes": 215806,
+    "sha256": "7ccc2769c69f1f270f8a7c11a02e96a6d4e35d6708d7844f7bdf36f5edb4f286"
+  },
+  {
+    "file": "mutare_zw.webp",
+    "bytes": 236468,
+    "sha256": "62ac37f980f1f76dba937a7a88945c28c6c79a54712598562bfa56f248903f2a"
+  },
+  {
+    "file": "tanga_tz.webp",
+    "bytes": 312108,
+    "sha256": "fc92a3a532275ffe2f1b9e20d51488e431d448b447ff9dd2c8d883e7ef96fccc"
+  },
+  {
+    "file": "gulu_ug.webp",
+    "bytes": 183346,
+    "sha256": "da23da3215de73fb4c9f72acb36d46fb7956df9bf8b32752976dd86dbcbbfad5"
+  },
+  {
+    "file": "mopti_ml.webp",
+    "bytes": 227640,
+    "sha256": "596dc62da4615d1e7ddd02418e63a2ec83316750ef013e04f98be34c5fe09790"
+  },
+  {
+    "file": "bamenda_cm.webp",
+    "bytes": 176756,
+    "sha256": "dd4584f62414c046bc4e190f504b1f7eb159832cef563bd6843562e74815b8a7"
+  },
+  {
+    "file": "butare_rw.webp",
+    "bytes": 218280,
+    "sha256": "46967138c04f1f8ce2ae5829b3509916fda0c1349287be9a3e5a6d9535537a91"
+  },
+  {
+    "file": "koudougou_bf.webp",
+    "bytes": 208660,
+    "sha256": "a8146cd9712c7804bfa42d14ae83dbfa43d9890ec1edd47a9e772be449dfbe4b"
+  },
+  {
+    "file": "livingstone_zm.webp",
+    "bytes": 175324,
+    "sha256": "fdebc3df1b8b4037feb67b8c3c5702ad80bba449772e94eb6ea7fca9a7d0c5bf"
+  },
+  {
+    "file": "goma_cd.webp",
+    "bytes": 193094,
+    "sha256": "216ba6ab8fdfbddd4805d1f54eee9a70dfd3c292acfe01699eacab3db654bace"
+  },
+  {
+    "file": "sousse_tn.webp",
+    "bytes": 200640,
+    "sha256": "1707d1fb332fa090cc9a5224bc02f52129075d83e8ac6999240d90eb758a51b4"
+  },
+  {
+    "file": "meknes_ma.webp",
+    "bytes": 215700,
+    "sha256": "a5e0d9c796aad4841357f370f74ea08da753d3caca44daf8ebbb4a29ac88a068"
+  },
+  {
+    "file": "jos_ng.webp",
+    "bytes": 184678,
+    "sha256": "9781759bddda694c4806f6eeaf6ebd9af923976d6510fe72992369c2160aba83"
+  },
+  {
+    "file": "tetouan_ma.webp",
+    "bytes": 173596,
+    "sha256": "0dd9eb37f0f5431dd998311b91df984c59ab877f26847d449dc8d9fd0a7818d7"
+  },
+  {
+    "file": "francistown_bw.webp",
+    "bytes": 250052,
+    "sha256": "b0cc419d734306ca42c0d1339166637540ab14986d133e64dc3ddc36a6783fdb"
+  },
+  {
+    "file": "antsiranana_mg.webp",
+    "bytes": 148006,
+    "sha256": "ed52e44c41fb7942e5de600fe8c867d3554ad20d49f0fdcd9cda48d019da0a61"
+  },
+  {
+    "file": "tabora_tz.webp",
+    "bytes": 203380,
+    "sha256": "b9aea26504180fdfee786436510419c5a36bf86a36dbba5f91d26530ae1615a4"
+  },
+  {
+    "file": "quelimane_mz.webp",
+    "bytes": 122634,
+    "sha256": "8882377b52e1eceabd796876b7ac9511c6e69d33de0feebdc0d1072fa51c7921"
+  },
+  {
+    "file": "tokyo_jp.webp",
+    "bytes": 171622,
+    "sha256": "3a74903e4283416b83e24372bfffbe97b92859d2c199db4b4f8bcd54445e8985"
+  },
+  {
+    "file": "beijing_cn.webp",
+    "bytes": 215698,
+    "sha256": "8baf1f55a1067724ca18632544390a814fdf821f676adc0d67067ad21f3534f5"
+  },
+  {
+    "file": "dubai_ae.webp",
+    "bytes": 144692,
+    "sha256": "4ae9f139292b2738e28d213b1c0526721b818a1fd1a508b6e7b953655f19d5dd"
+  },
+  {
+    "file": "hong-kong_hk.webp",
+    "bytes": 239696,
+    "sha256": "4ce114d4acb904f73564b9d4330554965926ae9b9558ca1cddae7db7edc7143b"
+  },
+  {
+    "file": "singapore_sg.webp",
+    "bytes": 245354,
+    "sha256": "d845d49684385c14b520d0e997c7cbda060ff318f4d1c5c9cafaf857a61f61b3"
+  },
+  {
+    "file": "istanbul_tr.webp",
+    "bytes": 186142,
+    "sha256": "8ab33b858792382f8551fbeaea68ddb0c7c4330d6e64673d0c6fdd7234ee6c39"
+  },
+  {
+    "file": "mumbai_in.webp",
+    "bytes": 200248,
+    "sha256": "d75f0e73c63b60e287342141738bde040d4daf244f8b221c5d15f7dd58536016"
+  },
+  {
+    "file": "seoul_kr.webp",
+    "bytes": 255302,
+    "sha256": "2f8f004825196e79809db81209ee178cb5ddfae832ed3f502a6f7d13cbedbaa8"
+  },
+  {
+    "file": "shanghai_cn.webp",
+    "bytes": 142436,
+    "sha256": "dcf786028be980266e93c2a64aba959335774b9be8e25d28cb4563c88a61d6ff"
+  },
+  {
+    "file": "bangkok_th.webp",
+    "bytes": 173820,
+    "sha256": "a8f0edfccbf4dc57477c493ba969d46a12f5856017120328470ae327297d4eef"
+  },
+  {
+    "file": "new-delhi_in.webp",
+    "bytes": 124684,
+    "sha256": "09daa3086c715c9a98cee9a56fbb3a1d300c2d10cdd379051581f4faf53ab0c1"
+  },
+  {
+    "file": "jerusalem_il.webp",
+    "bytes": 219242,
+    "sha256": "6263434ef49dd1a51f9915a188fb42e5583e4ee6d53b168d3bde2e00b83dc573"
+  },
+  {
+    "file": "kuala-lumpur_my.webp",
+    "bytes": 224968,
+    "sha256": "afd6ab5224b725848a3f56a1e484711dcf2360161820a46274ee9944daa9aa71"
+  },
+  {
+    "file": "mecca_sa.webp",
+    "bytes": 146082,
+    "sha256": "312a0da2e3c3b89defba9dee38048d393c2a6e68279602b4aec9f75b312217c6"
+  },
+  {
+    "file": "ho-chi-minh-city_vn.webp",
+    "bytes": 178610,
+    "sha256": "4f0aea7fe49011ef4a3d3927564b4f6c903ac105453771e99747926986df9624"
+  },
+  {
+    "file": "kyoto_jp.webp",
+    "bytes": 200804,
+    "sha256": "e3eab75b3ac0fce3bd9d68cc02bd8634012ee302f0696c8a21a617eaa730901e"
+  },
+  {
+    "file": "tel-aviv_il.webp",
+    "bytes": 127384,
+    "sha256": "4689bbba2440e4d2a25ad557db8fd716113ac3c3a8b55349fd49bddfd26166f0"
+  },
+  {
+    "file": "jakarta_id.webp",
+    "bytes": 194476,
+    "sha256": "390b184c5583966c904c1d264d1b86b8969598e4509337fa9612251016996caa"
+  },
+  {
+    "file": "dhaka_bd.webp",
+    "bytes": 167134,
+    "sha256": "5514848c25690f438b6e52fc88f23982ff2fb4a3bd241e42de0c536566f60347"
+  },
+  {
+    "file": "manila_ph.webp",
+    "bytes": 211106,
+    "sha256": "d4def9d64731811233a8cc7ec16db51123880c0a562a5a27d97fd6e4aafc1a07"
+  },
+  {
+    "file": "guangzhou_cn.webp",
+    "bytes": 147518,
+    "sha256": "ed02dde400155be2ff9af42a5683d5964ee1b9ad5b729d13cadf2871c32dd1a3"
+  },
+  {
+    "file": "shenzhen_cn.webp",
+    "bytes": 163938,
+    "sha256": "b5a5a53b0478c88d0fd59fdfbf6c21f00062698d0a9c5bb92c1b138692b322f4"
+  },
+  {
+    "file": "kolkata_in.webp",
+    "bytes": 206756,
+    "sha256": "78114d9eea3e7331b65b66acc0f60f2834663d24a94d252c192f4652b9b4a12e"
+  },
+  {
+    "file": "bangalore_in.webp",
+    "bytes": 177626,
+    "sha256": "313c827c142c1bb36465dc1b535c7786f21e1aa6c59220e72f909c6154fad02c"
+  },
+  {
+    "file": "tehran_ir.webp",
+    "bytes": 169910,
+    "sha256": "25ad7c6b50deb147654e7fbaf191a96feaedf52a731e18940554f8f4077cfe56"
+  },
+  {
+    "file": "baghdad_iq.webp",
+    "bytes": 204490,
+    "sha256": "4c6f07832e8a5ecc18eb5a9370efa106d2e3333ade6dc843af887b28df31bf05"
+  },
+  {
+    "file": "riyadh_sa.webp",
+    "bytes": 160708,
+    "sha256": "dbe402a2d631f964ce0c108659485a0cbd04467b7404197b8fe54e923e8a3c1e"
+  },
+  {
+    "file": "chongqing_cn.webp",
+    "bytes": 206504,
+    "sha256": "367159c820cba1dc1d5c704ddbd21e50b048ea7744f7d4dce9c9eaf291b38737"
+  },
+  {
+    "file": "osaka_jp.webp",
+    "bytes": 193550,
+    "sha256": "cbfb419eec59998a2425af47c922784b4c5dfa1494f767e1e7548ccfd8e011b8"
+  },
+  {
+    "file": "chennai_in.webp",
+    "bytes": 240462,
+    "sha256": "36b9b2cb29e390b7d6a6c63e022aa19c959c5ccf25e3302966b0e04a69d6deb6"
+  },
+  {
+    "file": "lahore_pk.webp",
+    "bytes": 169224,
+    "sha256": "f02d71bf06a2e3b9af99a8d9a83b38bcd9bad956aa03c6756c4e2a8fcb6ec7b8"
+  },
+  {
+    "file": "hanoi_vn.webp",
+    "bytes": 200172,
+    "sha256": "e37f276b9063c9ae6164c1b3d2dd9c379e5d76f22ab9489fb4af6a5014d67304"
+  },
+  {
+    "file": "yokohama_jp.webp",
+    "bytes": 167132,
+    "sha256": "9afcf1fbcbc30786aff565fcc0245b2e3a349e7ec832ed2eaaaea0316f6393ae"
+  },
+  {
+    "file": "tianjin_cn.webp",
+    "bytes": 182338,
+    "sha256": "9dd3bb5ff77b2ff60806f6c17b5ec593a878323e1ee1b471bb2b9136fa4b0db8"
+  },
+  {
+    "file": "hyderabad_in.webp",
+    "bytes": 185460,
+    "sha256": "a8cdc1207325927f5375ffdbc921441634db95492c17362e620ed2c61efd3a2e"
+  },
+  {
+    "file": "ankara_tr.webp",
+    "bytes": 171790,
+    "sha256": "3331552b96e569e3ea3ad0d9a04f016d74e8837643813099fa031185c91a924a"
+  },
+  {
+    "file": "islamabad_pk.webp",
+    "bytes": 171440,
+    "sha256": "e45af0e9bcaa92b20f6bbf6d08f8b6e4dffc5276b1e447c216c7d2a707c08338"
+  },
+  {
+    "file": "xian_cn.webp",
+    "bytes": 246096,
+    "sha256": "92c33024af592b78c3ddf95b2e0b183fffbb39ddb04639c9a3b7dd488d78c43c"
+  },
+  {
+    "file": "damascus_sy.webp",
+    "bytes": 198716,
+    "sha256": "f798350817ac94f2dbfc398954387bdae0c4674472d13574ed5bdb077fd56a10"
+  },
+  {
+    "file": "chengdu_cn.webp",
+    "bytes": 260442,
+    "sha256": "61f4acc3801acc72f69a2603f8793716971031322ee0af84d4150cf63549bb6d"
+  },
+  {
+    "file": "beirut_lb.webp",
+    "bytes": 225550,
+    "sha256": "a8d0eefd8ce233703a9cf4c6fa687803bac8a8c48c6fe2f44f4f51c109025485"
+  },
+  {
+    "file": "jaipur_in.webp",
+    "bytes": 239968,
+    "sha256": "fae721e30f36c62c8af6a45a328e5ee2c54b6efb609eb7d4579b9e96850243ad"
+  },
+  {
+    "file": "wuhan_cn.webp",
+    "bytes": 156106,
+    "sha256": "f1569a4c9331aea9bb878e689422ef8f453bb1b6f3cd48ca95db68060d21840d"
+  },
+  {
+    "file": "ahmedabad_in.webp",
+    "bytes": 133872,
+    "sha256": "309edcb82e8cd34fbb3eb878b2e07f176219eacc069847122fa6d0e10437c5dc"
+  },
+  {
+    "file": "nanjing_cn.webp",
+    "bytes": 222138,
+    "sha256": "db6c55cef94b40ac724b2be0c28ec33491a75da2b96350cb2be922cccfd7b0ae"
+  },
+  {
+    "file": "amman_jo.webp",
+    "bytes": 249714,
+    "sha256": "461c7fba998ec639f0c2538ed3762209ba9994e4ff9a040620da02ab2599671e"
+  },
+  {
+    "file": "kuwait-city_kw.webp",
+    "bytes": 122198,
+    "sha256": "ae4ee24f41b0ac3de27730fb73f22249ed35a7281536b3f504aa022248832ea4"
+  },
+  {
+    "file": "jeddah_sa.webp",
+    "bytes": 111816,
+    "sha256": "eab197e62e1fc9e6f8a477cdfba57f1e2f197604fba5bebe0ad196d6bd70d6ab"
+  },
+  {
+    "file": "phnom-penh_kh.webp",
+    "bytes": 199410,
+    "sha256": "3fc024567f47cf586a2d0a9f6d88b12de203d8c68124ccf9103b6516d1da65ae"
+  },
+  {
+    "file": "hangzhou_cn.webp",
+    "bytes": 120816,
+    "sha256": "0b2e97615d5962f2f3b05378a39005429bfe72c42ba8c42a0ad0f042803aabc8"
+  },
+  {
+    "file": "pune_in.webp",
+    "bytes": 226614,
+    "sha256": "58fe49ad7264f507367560a12c66ed2f2c280b0105de03a5998646e6fcdf2c79"
+  },
+  {
+    "file": "nagoya_jp.webp",
+    "bytes": 248082,
+    "sha256": "16db6041900bc4d473f7ec6f27e8103ed5904ef70b149d932aef71b914f60621"
+  },
+  {
+    "file": "yangon_mm.webp",
+    "bytes": 184402,
+    "sha256": "821e59e173b4f3137192f709bbe9733abecf4eb27033e70cf827a2c9af1ff2ce"
+  },
+  {
+    "file": "sapporo_jp.webp",
+    "bytes": 197316,
+    "sha256": "9dcf3237dfada26a094150ac22f145e0660c035bbd820cc889284bea6fec5100"
+  },
+  {
+    "file": "fukuoka_jp.webp",
+    "bytes": 132186,
+    "sha256": "fcfe28037e8e6abeb5d380353a045b5dbd5ece78286eb945dccc11cebf5cd8d9"
+  },
+  {
+    "file": "vientiane_la.webp",
+    "bytes": 191678,
+    "sha256": "53adf2ca3724dd70722544a2bac92b6f2daddc383f16dd65f244e785a5e6a114"
+  },
+  {
+    "file": "naypyidaw_mm.webp",
+    "bytes": 177130,
+    "sha256": "51fb85a5f3106ad7c0dd89af46f12f7ec1fb679b30d764c6ceec222e441a366d"
+  },
+  {
+    "file": "karachi_pk.webp",
+    "bytes": 173926,
+    "sha256": "a8b57b8dcd413aae99e0a0cda0ea262dc023317f3ba3605e2400a7c11e607da9"
+  },
+  {
+    "file": "pyongyang_kp.webp",
+    "bytes": 131376,
+    "sha256": "0f0f67d1dc7198a8da8416311616987c6b528b7d3ee9289c42d05caaf4c58730"
+  },
+  {
+    "file": "tashkent_uz.webp",
+    "bytes": 140590,
+    "sha256": "3640d0d34fd1f6de9d6837d52d6281e73ce025b0d5fde39b18bfa2de3a7a1318"
+  },
+  {
+    "file": "kabul_af.webp",
+    "bytes": 250038,
+    "sha256": "6af8f8c1d182bfa3737db7d765478951aadac5b8c9a5b4d65a449a3fa15b963e"
+  },
+  {
+    "file": "doha_qa.webp",
+    "bytes": 154860,
+    "sha256": "0b88d2597f2ca45a6b6ce6f3221ce0bb71dce667b1214a988704bc2fcdd1bb2a"
+  },
+  {
+    "file": "surabaya_id.webp",
+    "bytes": 147908,
+    "sha256": "ee89378aff89b0c49802d1a0c61ba20096415e15095118b94177beefb073a78e"
+  },
+  {
+    "file": "almaty_kz.webp",
+    "bytes": 192080,
+    "sha256": "468724cd897f38e7f3f59b0e956abe3bc1e46f960685f539073f7e8e516f4b3d"
+  },
+  {
+    "file": "kathmandu_np.webp",
+    "bytes": 197460,
+    "sha256": "d847b91bb8b625a8d1957ddea09db2358332df88d98d34aa6c481780c286961e"
+  },
+  {
+    "file": "busan_kr.webp",
+    "bytes": 218010,
+    "sha256": "71ce39d4259139d5bdb66ccf5a57decebe8bed58280dc557aae6a6416ce22320"
+  },
+  {
+    "file": "colombo_lk.webp",
+    "bytes": 111730,
+    "sha256": "72c785dbcc6210adbbf3e878b8cbb85390b96bfd6f5e2ae8c043d3f86651ad3c"
+  },
+  {
+    "file": "ulaanbaatar_mn.webp",
+    "bytes": 184504,
+    "sha256": "2786de06c0825a57601be13ea6106af896136c25b25e9f0d58f492a00dcd9234"
+  },
+  {
+    "file": "bandung_id.webp",
+    "bytes": 195096,
+    "sha256": "fae33bcad2422815be07fde6be7bec501ddf0e7cbce39a0f746c65453afb454f"
+  },
+  {
+    "file": "muscat_om.webp",
+    "bytes": 183978,
+    "sha256": "630653ac9466526fac04e47cc19207326a090e8fd6eea3a57d4a46df606d092c"
+  },
+  {
+    "file": "surat_in.webp",
+    "bytes": 249274,
+    "sha256": "d7d2d02e94bc63b9f2dc413080da2c187ab75e450eb128201d8a84158ccf17d3"
+  },
+  {
+    "file": "medan_id.webp",
+    "bytes": 181264,
+    "sha256": "9821d1117b2b37909288b8ee65cd32afec9e293b81ac732a9e4507e791f85271"
+  },
+  {
+    "file": "astana_kz.webp",
+    "bytes": 187390,
+    "sha256": "812d57ddd37bd8b29fc88f3c14044df6f59a4f22cbd76bcbbbc7a9470ba8d94a"
+  },
+  {
+    "file": "bishkek_kg.webp",
+    "bytes": 133708,
+    "sha256": "2952f13dd52737926ae1fed8e9f8fb96d2a4683262881453d3dbaaa80bad5616"
+  },
+  {
+    "file": "ashgabat_tm.webp",
+    "bytes": 191288,
+    "sha256": "cf0bd1ba74cb4b5de288e56fc488cc69eefd25291909e4dc4fac49d0b207fa19"
+  },
+  {
+    "file": "dushanbe_tj.webp",
+    "bytes": 198220,
+    "sha256": "3eebdd4c8c3b7a0bb2988bfab01104a52538b364cf0fe9acc008b3231709bb3a"
+  },
+  {
+    "file": "da-nang_vn.webp",
+    "bytes": 170334,
+    "sha256": "1b7b217c7d4cfac51746ebc76f436ad15c431010ab2439d93c3c2d14339a1b79"
+  },
+  {
+    "file": "manama_bh.webp",
+    "bytes": 131150,
+    "sha256": "6c7f2d2ad41c23a785c27f072fe6e870d1334245d8d3f2d7697c5534de2f8397"
+  },
+  {
+    "file": "abu-dhabi_ae.webp",
+    "bytes": 208584,
+    "sha256": "afa362e6d1fc98edbca9c65116fc8f83f8d9133e0eaf6351f03017b591f5a8a2"
+  },
+  {
+    "file": "baku_az.webp",
+    "bytes": 181220,
+    "sha256": "29df3d086d349663e4311e47cbc796006b6db1a0d74cbe6b7cbc64aab7a8fad1"
+  },
+  {
+    "file": "tbilisi_ge.webp",
+    "bytes": 265974,
+    "sha256": "215ac58356d2a9464d4f924478c718cd6c2baf735eea6c322ab7c4c352f57e3c"
+  },
+  {
+    "file": "yerevan_am.webp",
+    "bytes": 203234,
+    "sha256": "abf77023730b35c7877d64bf2ce6243d26655c3b46081765c3322a1fbe3a08c2"
+  },
+  {
+    "file": "qingdao_cn.webp",
+    "bytes": 174404,
+    "sha256": "13774f8242fb0fd27f8b667031ec6be5368f9689b33b829b94b1a35042844c33"
+  },
+  {
+    "file": "krasnoyarsk_ru.webp",
+    "bytes": 171652,
+    "sha256": "5b6c18c68156ecd1356e0a92444ae8efc5c5622a950631c1dee7605f30cc820c"
+  },
+  {
+    "file": "faisalabad_pk.webp",
+    "bytes": 217392,
+    "sha256": "f296dd91b8ecc781488e6209cb1fcddc470d99c55cf7ddc8b8b6eb2de1500461"
+  },
+  {
+    "file": "mandalay_mm.webp",
+    "bytes": 279422,
+    "sha256": "69991ec9d81a44bc3352b8a8ac863414478f53ce3ce7ac7c721d2649eceb2baf"
+  },
+  {
+    "file": "cebu-city_ph.webp",
+    "bytes": 178718,
+    "sha256": "de15acc49bf20cc0959b1e5a78076aa8ddc262efaf1edd7c8568b573d4365950"
+  },
+  {
+    "file": "irkutsk_ru.webp",
+    "bytes": 159734,
+    "sha256": "d1f8d6fb5eeccb4640e850d82e5f28be2e66dbda0edd19d05bc7ad456ffbc2f7"
+  },
+  {
+    "file": "rawalpindi_pk.webp",
+    "bytes": 282364,
+    "sha256": "d4c3ccdc2b7402e85bb25ed49b4f85cf2ce83bf7c1702b7167113f74d7dc410a"
+  },
+  {
+    "file": "dalian_cn.webp",
+    "bytes": 165810,
+    "sha256": "9686698b6357591ea4c891a398ad4972e59b9450555090712f3aa6b14bdcf74e"
+  },
+  {
+    "file": "sharjah_ae.webp",
+    "bytes": 104956,
+    "sha256": "ce54980f671d5dfbecd9b3b7cd1789b79c34e9bde94350115762c869a3299be0"
+  },
+  {
+    "file": "haikou_cn.webp",
+    "bytes": 160602,
+    "sha256": "708e350795293106ba091ad5bdf59eb12fa0fa6ff0806377a3574acbbfc25ab5"
+  },
+  {
+    "file": "ad-dammam_sa.webp",
+    "bytes": 196040,
+    "sha256": "892c16e515c60ebf813a1d4b2f84e550fd927526a963717fb9b65bd8160b2eb0"
+  },
+  {
+    "file": "surakarta_id.webp",
+    "bytes": 202602,
+    "sha256": "745065504488a1f03c006a1fa612f6717e0d37af17ad97b22258ad84dc455cb5"
+  },
+  {
+    "file": "agra_in.webp",
+    "bytes": 163218,
+    "sha256": "dede8be1d0cc299e525dc60020b7133eef7056d6124e38f52b9b90be43c2a17c"
+  },
+  {
+    "file": "hiroshima_jp.webp",
+    "bytes": 157446,
+    "sha256": "51c14e6ecad6a75b191a2cf7e65a181e134ea9027f60dabdc1d3f9095da2868e"
+  },
+  {
+    "file": "chiang-mai_th.webp",
+    "bytes": 168234,
+    "sha256": "b3fae8fd740a56e0d260a050cfec8b02ac62774aaf2a1dcf513d79fb7acfd208"
+  },
+  {
+    "file": "izmir_tr.webp",
+    "bytes": 122046,
+    "sha256": "29d3eb12a27d189739aef0c95178ad31070537e547e47b40245388d6f564c5d4"
+  },
+  {
+    "file": "kaohsiung_tw.webp",
+    "bytes": 184486,
+    "sha256": "1bf25b24776f0922781881b3861891e7c04fcc447fcfc0724bc60f94b588040e"
+  },
+  {
+    "file": "suzhou_cn.webp",
+    "bytes": 235014,
+    "sha256": "abbc2fa29cff5d90e548b3f98b075beed4b9547385c2975eb263c27e2dbb01c0"
+  },
+  {
+    "file": "harbin_cn.webp",
+    "bytes": 154924,
+    "sha256": "681bf4e3fe757626de6167503f0725b945bc4c6c5658b8b7af9e16046cd46df6"
+  },
+  {
+    "file": "lucknow_in.webp",
+    "bytes": 219662,
+    "sha256": "4e08356d1a5e7c22acf870de1f026e46849cfe379f401c6bcc9e553b4f244eae"
+  },
+  {
+    "file": "peshawar_pk.webp",
+    "bytes": 167618,
+    "sha256": "55c97305b37023822d0dfb3b351d070c3f6770051d987c51b40de2043d32bcaa"
+  },
+  {
+    "file": "kobe_jp.webp",
+    "bytes": 191786,
+    "sha256": "668af7aebac2806b9603e3d96a5c3c7d075d641425d86d29924076635b6b5b67"
+  },
+  {
+    "file": "makassar_id.webp",
+    "bytes": 125258,
+    "sha256": "07583a0450e8e4a3c8756e2ac7a1331b41e22df3ee0760dba7a1baf409a0f8aa"
+  },
+  {
+    "file": "kanpur_in.webp",
+    "bytes": 185940,
+    "sha256": "9071d3d00a89168dbd6923f06fead282a23b72ec9e93b65a3fc0756acfec23d4"
+  },
+  {
+    "file": "shenyang_cn.webp",
+    "bytes": 173066,
+    "sha256": "a3f1ed9289d4c9968ce813db194195897e412964da3f8e800aa0c8fe7ebab411"
+  },
+  {
+    "file": "davao-city_ph.webp",
+    "bytes": 223536,
+    "sha256": "1116213906fc004235ac3f1107a009aec3a6086e9486ec9f1cd1da9036e747b5"
+  },
+  {
+    "file": "nagpur_in.webp",
+    "bytes": 90108,
+    "sha256": "260d2c1596b045a6c465c0878dbe9d9e0ec6229cf471ce251892a1592b3db38b"
+  },
+  {
+    "file": "semarang_id.webp",
+    "bytes": 180202,
+    "sha256": "f9933b9d96d151e3ddf93e851ba380b680d96928fc7b88c43c948c51532369e8"
+  },
+  {
+    "file": "haiphong_vn.webp",
+    "bytes": 179920,
+    "sha256": "22277bb7b9e82641662217b822f742a0d1c2cbcae5bdfb59adf3fdcb233b06bc"
+  },
+  {
+    "file": "palembang_id.webp",
+    "bytes": 156422,
+    "sha256": "8174d35850a9748d089e08d0da3547828b3f6d66981b4ff77a0a7a0fab4345ee"
+  },
+  {
+    "file": "jinan_cn.webp",
+    "bytes": 283462,
+    "sha256": "4c363ca57cc5378e0dfc77951e052dd889882fbcda13131c888dafc3b12baf17"
+  },
+  {
+    "file": "quetta_pk.webp",
+    "bytes": 200900,
+    "sha256": "39ebbdb145b5be391b8c8082e641d432c8d3ea1b0068c18e04906ee9035f6a9a"
+  },
+  {
+    "file": "medina_sa.webp",
+    "bytes": 132028,
+    "sha256": "9eacef696cd79e2a3e87e22635a8e95dfa1c9d3aa0cd5061a2fc742305be91a7"
+  },
+  {
+    "file": "aleppo_sy.webp",
+    "bytes": 188998,
+    "sha256": "dc609b86fd007d50a142f1e8b8d0ef3f3207d70cb2b144b930b563f4e03ad49f"
+  },
+  {
+    "file": "isfahan_ir.webp",
+    "bytes": 130362,
+    "sha256": "84f727cbe5d7a4daf25a051ca987b904e956a3ea987ba2300d36754d951d1404"
+  },
+  {
+    "file": "lhasa_cn.webp",
+    "bytes": 206824,
+    "sha256": "82b2b798d9f6580b090922476fe9e607b303578f27828695cf16b5f7f45820c2"
+  },
+  {
+    "file": "pattaya_th.webp",
+    "bytes": 183088,
+    "sha256": "2249aec5d59cfc8d1df79511df521311345a7800ba1c5f60f2dabb018ed03a50"
+  },
+  {
+    "file": "sanaa_ye.webp",
+    "bytes": 228880,
+    "sha256": "7183ac39ac2c89cb5308b30a9d8e490f495dbf3f80ebe40890530818353cffbd"
+  },
+  {
+    "file": "basra_iq.webp",
+    "bytes": 268754,
+    "sha256": "631d1418116789712b8d3b1d436c40e6cbd359436afc3b07c4e7861a8e899623"
+  },
+  {
+    "file": "chittagong_bd.webp",
+    "bytes": 209864,
+    "sha256": "025598b0d7691890006674982fbf390dd7d6a954aefbd8f57b652bca28cd85b8"
+  },
+  {
+    "file": "urumqi_cn.webp",
+    "bytes": 180408,
+    "sha256": "a941ef8171d49a966dbe0b44672114dc93072a2966d260bce14d0d4d8a686278"
+  },
+  {
+    "file": "mosul_iq.webp",
+    "bytes": 166602,
+    "sha256": "0c3e3f620aeddac91e96cd3addc6b28e340ec10d1caf12495b45bd1c08fdf9ba"
+  },
+  {
+    "file": "bandar-seri-begawan_bn.webp",
+    "bytes": 184718,
+    "sha256": "9f4b9cb75c3e99719af5bbd94c1b04cd3b41a050a1a4d5e50541e8def2091185"
+  },
+  {
+    "file": "thimphu_bt.webp",
+    "bytes": 207708,
+    "sha256": "2dec1d34f975f122adf1aa6ed87cd50617c2f398ac3ee9b5bdd4d3ac9c37f34d"
+  },
+  {
+    "file": "aden_ye.webp",
+    "bytes": 206968,
+    "sha256": "a652811346537d4103f0c21ecbf1cf90dbbfd71ff26f014c5e672fb3a2631556"
+  },
+  {
+    "file": "shiraz_ir.webp",
+    "bytes": 365938,
+    "sha256": "a8aa161de5f3ed8bee1b83cdf9ee0418615df26c07ad52ee181fd44193ad4489"
+  },
+  {
+    "file": "kunming_cn.webp",
+    "bytes": 186350,
+    "sha256": "c2fb6aaf75a535cfbc6b6d1d179b007c73d731f8edbba3e24eed7dd22f7be924"
+  },
+  {
+    "file": "george-town_my.webp",
+    "bytes": 252248,
+    "sha256": "3bf38c5d65341f29a70fb56d87ce795142278c533d10bbaac3a222b4d4f7aa1c"
+  },
+  {
+    "file": "adana_tr.webp",
+    "bytes": 141060,
+    "sha256": "bb48cc84ead6751ed1cf7858fbd5bd7505bbf4cc5e3a55030879bd9229d421d0"
+  },
+  {
+    "file": "tabriz_ir.webp",
+    "bytes": 193364,
+    "sha256": "c8b82d4dc8557bbaaf7b56f25084a0c70326458b61e29825948be79f9d061206"
+  },
+  {
+    "file": "guiyang_cn.webp",
+    "bytes": 178846,
+    "sha256": "0ff28cb824fccf7f71da008f5f64256571f736b3659423b91243f1b67ea38672"
+  },
+  {
+    "file": "johor-bahru_my.webp",
+    "bytes": 201736,
+    "sha256": "846ceddae63b33d55f8eb603f4c76b3fbe031eebdef03d00455b9adee26b71c8"
+  },
+  {
+    "file": "varanasi_in.webp",
+    "bytes": 167690,
+    "sha256": "50fb2cc02684ae79624c32b9316bb41b86d0385204f60321b910a53cc9b4dbf0"
+  },
+  {
+    "file": "phuket_th.webp",
+    "bytes": 201030,
+    "sha256": "1eb78e55b7281280af9db459d558fa29af871d3f52ed4e3444951ba2d46e47cd"
+  },
+  {
+    "file": "quezon-city_ph.webp",
+    "bytes": 153556,
+    "sha256": "e72cd2f04cd7498fd7555bdc73708999be7661b32a8ca9992eb5593561a425ec"
+  },
+  {
+    "file": "bursa_tr.webp",
+    "bytes": 232718,
+    "sha256": "2d266e248c1ddfd4f36f1650326df103ab13cfed5a9ea73636972d26c3e12be9"
+  },
+  {
+    "file": "incheon_kr.webp",
+    "bytes": 155610,
+    "sha256": "219691aa9fe612294f3d62ec1471acf359e556961b7b465ef7d4f6d009fce20f"
+  },
+  {
+    "file": "changsha_cn.webp",
+    "bytes": 131646,
+    "sha256": "7af100b61b8132fa6bfd4b41ddad3e1f390775ed88a832b1bc322328970eace7"
+  },
+  {
+    "file": "yogyakarta_id.webp",
+    "bytes": 216208,
+    "sha256": "38334b34cfb8028b35c51eab6a6baceb3143847337a363842278b81f16ff5dac"
+  },
+  {
+    "file": "zhengzhou_cn.webp",
+    "bytes": 235298,
+    "sha256": "43f485b36b2707320f01d4491398cd8ec535ba72b023d5305d5be6367576faa1"
+  },
+  {
+    "file": "dongguan_cn.webp",
+    "bytes": 179162,
+    "sha256": "c11251b7167ac45d0541d312183f4e43c51b2b1042f6c54221ea205c6808a59f"
+  },
+  {
+    "file": "patna_in.webp",
+    "bytes": 158636,
+    "sha256": "7a232c6f5f63cf629ff8ae94cf7ced6befda75ef0f020a0decb771e468d3ea61"
+  },
+  {
+    "file": "indore_in.webp",
+    "bytes": 173962,
+    "sha256": "d157d8f30fde7533dede30fa13962133fea60082da395abbf80678a3c5afde31"
+  },
+  {
+    "file": "daegu_kr.webp",
+    "bytes": 289012,
+    "sha256": "6dda8a61e3e07133ffe79db8f6a0cc700e8648b9d00369a55feafb380fcea7fd"
+  },
+  {
+    "file": "multan_pk.webp",
+    "bytes": 148364,
+    "sha256": "e6069a067dacfa6d89bed4cc1451709eb733c0c8c648a0b6e64af395f6365b27"
+  },
+  {
+    "file": "foshan_cn.webp",
+    "bytes": 216464,
+    "sha256": "f75d57afd0f051e6d54db2b6525ef52707561d475511a7ea07dfd555a0ac1ff0"
+  },
+  {
+    "file": "bhopal_in.webp",
+    "bytes": 151482,
+    "sha256": "8451148afe775cede548ef95a9ba2a9ee25ddd2e5fa70c1f94bdff71c4bd71ea"
+  },
+  {
+    "file": "gaziantep_tr.webp",
+    "bytes": 229498,
+    "sha256": "7ddc9a33cf74beb2091d8060ab66cb5dbae57d075b6dace8444382c81fabe077"
+  },
+  {
+    "file": "padang_id.webp",
+    "bytes": 170906,
+    "sha256": "4b21477c87b0fcccbcda058139618f0c200160811df88890ffa44e2d149d6278"
+  },
+  {
+    "file": "can-tho_vn.webp",
+    "bytes": 186774,
+    "sha256": "fdfadd0ea8df11ae07b0b31354b1c8628cdbe8332b7972582a436f0d075ae3fa"
+  },
+  {
+    "file": "naha_jp.webp",
+    "bytes": 206680,
+    "sha256": "6368ce708eac1ec156c98b517bee7cf9a38dd21fe8b75ad753235819e30f10ee"
+  },
+  {
+    "file": "dhahran_sa.webp",
+    "bytes": 102948,
+    "sha256": "8664d30d52a4417a80ab72dd58252d90f910c2210915def7404e9b107bd36c50"
+  },
+  {
+    "file": "gaza-city_ps.webp",
+    "bytes": 210320,
+    "sha256": "06d189d70aa58f8eb66007c12c3dc7ff245bde2381c3169f60b7a19ec86e8385"
+  },
+  {
+    "file": "denpasar_id.webp",
+    "bytes": 147806,
+    "sha256": "306dc568aa69667dedf85c91be89cdaa79990d741c7e1f77960508a63dc1e025"
+  },
+  {
+    "file": "antalya_tr.webp",
+    "bytes": 233440,
+    "sha256": "4b7387b3a89993f2f2f97195d99399c4097b4729a71fa1cac3c04528286d6994"
+  },
+  {
+    "file": "erbil_iq.webp",
+    "bytes": 215260,
+    "sha256": "e9dcb2fa120ee8d9be6f2c80a3049bd644aa8c8a906495061b712fd482b171d2"
+  },
+  {
+    "file": "haifa_il.webp",
+    "bytes": 221446,
+    "sha256": "f526799174627e172d5ce6b3014090483f15918ac884df402a1872f42dc8d569"
+  },
+  {
+    "file": "hue_vn.webp",
+    "bytes": 227908,
+    "sha256": "ac1d6efe8336a4ca0fbc5b21d07ccc5c0a479cffa66e1666e2bfd8547ec8ca5f"
+  },
+  {
+    "file": "xiamen_cn.webp",
+    "bytes": 173186,
+    "sha256": "307188f9ab109223fafe214c4f37dfc3e001c749f343b4c0375bcc0ae9867413"
+  },
+  {
+    "file": "kochi_in.webp",
+    "bytes": 213806,
+    "sha256": "04a1e2b14f0f3046770f6099d51166541b616404cbc261a18761e4e659b53ea0"
+  },
+  {
+    "file": "hefei_cn.webp",
+    "bytes": 219080,
+    "sha256": "905c39d9b901d40a7bb222a7d105607bd5b3e136e0eee1fbe1d40b6a159b9a5b"
+  },
+  {
+    "file": "visakhapatnam_in.webp",
+    "bytes": 196726,
+    "sha256": "855237646b511155e3ab67414558f44f53552775ed3e6759de9b59f5fb2aca1b"
+  },
+  {
+    "file": "sendai_jp.webp",
+    "bytes": 297008,
+    "sha256": "02ea33f637214776227457ea1d9e1af72c899cc331afba8a4e6cdcfcba997270"
+  },
+  {
+    "file": "daejeon_kr.webp",
+    "bytes": 147438,
+    "sha256": "723b11731c6d052955c434fb280cecf3f633fa47bf5974ec591e38f3beb0c874"
+  },
+  {
+    "file": "shijiazhuang_cn.webp",
+    "bytes": 262662,
+    "sha256": "b3e268e2a90abd2a624117f680e13d7c939cb035de258e5a0e73b25d267a8f7e"
+  },
+  {
+    "file": "hyderabad_pk.webp",
+    "bytes": 176136,
+    "sha256": "ac3cdca928693766f0f7f8025fc9bbc3ced43ba338c9885214cd53ae55e6de61"
+  },
+  {
+    "file": "taiyuan_cn.webp",
+    "bytes": 207682,
+    "sha256": "e37465d1b01b6ef732ebd83755db14f4cdb92cf70da5d3a78b8cdde22d0454bc"
+  },
+  {
+    "file": "zamboanga-city_ph.webp",
+    "bytes": 165314,
+    "sha256": "b46146d3225dbf0954ccff4dd77568d34da8a0d262afc2efcf97fca639b54dba"
+  },
+  {
+    "file": "ludhiana_in.webp",
+    "bytes": 167510,
+    "sha256": "cf81730f8de9e2dc6ca9ffe4e98ac9f47a0ecad37d7e8bbd40937fdb9c65658d"
+  },
+  {
+    "file": "nonthaburi_th.webp",
+    "bytes": 271214,
+    "sha256": "5a7c0c9306df593f18cf205610d16e128c7cc773a8b66a5d62a5ef1bf1984c47"
+  },
+  {
+    "file": "manado_id.webp",
+    "bytes": 121158,
+    "sha256": "095866010f97dab4dcfe2700e38e408446a99c060f65884b2fc1e362bbba3e90"
+  },
+  {
+    "file": "amritsar_in.webp",
+    "bytes": 170748,
+    "sha256": "ea2cc9d54077eb6878c071216862bc4e93ebf4f68313223f8dc71963d9fc5c4a"
+  },
+  {
+    "file": "mashhad_ir.webp",
+    "bytes": 192368,
+    "sha256": "79b2d4f9f83c98e25a000763ddf89bb99bbe27e1c9e7afb0a4d0f8f2672bd1a8"
+  },
+  {
+    "file": "konya_tr.webp",
+    "bytes": 183246,
+    "sha256": "93cd6376bfd98d41b391cc79c972b6ad0f1eab51d63f43047291d3982b4e051b"
+  },
+  {
+    "file": "changchun_cn.webp",
+    "bytes": 230134,
+    "sha256": "2771f83c7b65e24ddccffd314ffa449224c50d56390b090276c402f0c75966dd"
+  },
+  {
+    "file": "fuzhou_cn.webp",
+    "bytes": 229120,
+    "sha256": "c0c8cdadf34335237cc9b6d6e237bc335775e7469dba2cb442430eabc9579fb8"
+  },
+  {
+    "file": "lanzhou_cn.webp",
+    "bytes": 188168,
+    "sha256": "2f362e90c32c9f3322745083fc00f7c9c94a666217758993f1a67e6705dfec4c"
+  },
+  {
+    "file": "taichung_tw.webp",
+    "bytes": 244540,
+    "sha256": "266d9774ee13f2eb780eecf9561e8faa7d1d717ee93bb88c095cb04652455ca6"
+  },
+  {
+    "file": "kawasaki_jp.webp",
+    "bytes": 194048,
+    "sha256": "3cc338f109bb39d541204026ef5c197f4b7399de2fd85bf181d05f7d7f67c06a"
+  },
+  {
+    "file": "thane_in.webp",
+    "bytes": 173306,
+    "sha256": "3c541991998e3990ec773f044bf2743544e3c7df69d59b8a71d2cb340d3d8740"
+  },
+  {
+    "file": "nanning_cn.webp",
+    "bytes": 248174,
+    "sha256": "be2c3583f17cb88417bbb352aa3de6c3b9804d44ed3fb5db5ddd4816e2bb4e38"
+  },
+  {
+    "file": "gwangju_kr.webp",
+    "bytes": 246372,
+    "sha256": "6dda2464c98d934b4d7af88120fa00d88a9f66afc401045f1d7b2efc09ff957b"
+  },
+  {
+    "file": "saitama_jp.webp",
+    "bytes": 230604,
+    "sha256": "6a49a10ee5b87d715b74551019ea4865c0a686697b95dc2ffd1969510cb3fa8c"
+  },
+  {
+    "file": "gujranwala_pk.webp",
+    "bytes": 255134,
+    "sha256": "1aefdeb3c75550b4c6b9c1b3a2c334ce13f322ee57398583a63a7720df67b0f1"
+  },
+  {
+    "file": "pekanbaru_id.webp",
+    "bytes": 216218,
+    "sha256": "1dc8d662be78d5006a6127ce830cf3031a909c315fe09e0365156f63610ea6ff"
+  },
+  {
+    "file": "ghaziabad_in.webp",
+    "bytes": 193170,
+    "sha256": "e7eb169495f8183e99e0127112123852569a626d6035b19d59ebefdb6a5af568"
+  },
+  {
+    "file": "caloocan_ph.webp",
+    "bytes": 158754,
+    "sha256": "4fcabc2c259b04c911c40da7d0cf7419d11b2fd6802b0b93cc6a7b3e282c371b"
+  },
+  {
+    "file": "nakhon-ratchasima_th.webp",
+    "bytes": 191890,
+    "sha256": "7164e5c9ddfbce08a786385dbd441a84c9b9bc99f8a2a24afe4f1814ff669e5c"
+  },
+  {
+    "file": "bien-hoa_vn.webp",
+    "bytes": 161010,
+    "sha256": "059640a057db7bf9b46b6f08b788a1ce2514e8462b0de01d39398861acc58ba1"
+  },
+  {
+    "file": "taif_sa.webp",
+    "bytes": 212492,
+    "sha256": "d8fc1cef55e0a14efce939d6f40b1c05cf3eee8452c72dd2aba8e79ed4f951db"
+  },
+  {
+    "file": "samarkand_uz.webp",
+    "bytes": 167872,
+    "sha256": "d8048d456a66854f8b8cd060822cea980739dd6b28520ada5af861cb16c41fb4"
+  },
+  {
+    "file": "bukhara_uz.webp",
+    "bytes": 146756,
+    "sha256": "69777e3bb672b935d8ff57dd9f417aa13cba036039ea5cc16fb189c3ce99c45a"
+  },
+  {
+    "file": "ningbo_cn.webp",
+    "bytes": 252408,
+    "sha256": "69179049d2bd1f6210f60caada793de4309bedcc2a29829e91e62667bace47f7"
+  },
+  {
+    "file": "bekasi_id.webp",
+    "bytes": 169652,
+    "sha256": "86b2257dbb8a0cc9ed3edd1eeeef074ed4d294d727ccb71a4f6b4fb297d4c4ae"
+  },
+  {
+    "file": "ahvaz_ir.webp",
+    "bytes": 175758,
+    "sha256": "ae4827d5e4c6eed2afaadc5359289e9c0aaceabedfe4c69efdd996c7fec7d4a2"
+  },
+  {
+    "file": "qom_ir.webp",
+    "bytes": 194380,
+    "sha256": "36707cf107ea60d2fb42459a4c56a5b7c9d2d4b9b17ce456851f861aa03d5495"
+  },
+  {
+    "file": "wenzhou_cn.webp",
+    "bytes": 148904,
+    "sha256": "8d4885c52afbd6ad00f9f352498966f7ab4d6022da3f0e9cdc3803e0536c4c9b"
+  },
+  {
+    "file": "vadodara_in.webp",
+    "bytes": 172164,
+    "sha256": "327ecdfb60c509d2536f2eb5bdd3c04ce18e6ec20d6aa225b4ad524d5c49f986"
+  },
+  {
+    "file": "kayseri_tr.webp",
+    "bytes": 200368,
+    "sha256": "c235e61dce23f983df4ed1f254bfa1ac8fa8a6cc286d5f31969247261eb894ef"
+  },
+  {
+    "file": "nashik_in.webp",
+    "bytes": 160324,
+    "sha256": "a98679443c09bab300bb056b5452ba914f75d78a45df613f5ad611fafc2ea85a"
+  },
+  {
+    "file": "khiva_uz.webp",
+    "bytes": 134320,
+    "sha256": "6d4c00241cdf4ab52e5d3b5c5b041de0a3dc894819f1e4a07fb8aea5b718adc3"
+  },
+  {
+    "file": "goyang_kr.webp",
+    "bytes": 207668,
+    "sha256": "420b32cde872828468d1636daf5d55610f5bbac86f14bc30951f14d592b94d87"
+  },
+  {
+    "file": "shantou_cn.webp",
+    "bytes": 203034,
+    "sha256": "cf78b9245120c7cdb9c24997ae57bcc900359135283fb3ff3e7365bfe732aecb"
+  },
+  {
+    "file": "ipoh_my.webp",
+    "bytes": 170460,
+    "sha256": "2cb800edb9c5615d38573f9bc7df072529d24b56108d4921c750b51d187fe71c"
+  },
+  {
+    "file": "zibo_cn.webp",
+    "bytes": 205564,
+    "sha256": "c7e15a2319da4593c5966e1740998b8b8f9278f7a1ff522052f599fd9c10de33"
+  },
+  {
+    "file": "meerut_in.webp",
+    "bytes": 229088,
+    "sha256": "1f0fc9893d755b806b07e3366282ca21b1b46777c6d18a06bbe436088d4b2a36"
+  },
+  {
+    "file": "kunshan_cn.webp",
+    "bytes": 211496,
+    "sha256": "ebae0601632862859c9baeea2eb2cb7c5aeede574849d3e81bc2c6f93f79b5dd"
+  },
+  {
+    "file": "udon-thani_th.webp",
+    "bytes": 200436,
+    "sha256": "485aebbf9d2ce449ebfef5ef64e8970f0d21b10d0c83235a9a682b55f617ca5f"
+  },
+  {
+    "file": "tangerang_id.webp",
+    "bytes": 209156,
+    "sha256": "7c587dd273c5bc79aebe91b5af8fec6ca4aab6dc172244334e19da65e01f5f1d"
+  },
+  {
+    "file": "suwon_kr.webp",
+    "bytes": 211718,
+    "sha256": "cdf701635a98859da257f0afc0ed82f173811358729069216c303ae0531b43ef"
+  },
+  {
+    "file": "sydney_au.webp",
+    "bytes": 165384,
+    "sha256": "471e329eaab1adbd3b857f0b4c2933fec49e398c2645add064a2683ee7465c91"
+  },
+  {
+    "file": "melbourne_au.webp",
+    "bytes": 142194,
+    "sha256": "e0ff70867d043b0701d9f3f69a51943d6490d0afc67df710da9d3370418a8409"
+  },
+  {
+    "file": "auckland_nz.webp",
+    "bytes": 155658,
+    "sha256": "56582add5c479ea045b6f20a0581f15af40193856612a0e6fa6fba485da2c109"
+  },
+  {
+    "file": "brisbane_au.webp",
+    "bytes": 217424,
+    "sha256": "a39fc0bc9cb17fd934b688ea4a3e68b6fbaa8fe996e154dff55745750df8b5af"
+  },
+  {
+    "file": "perth_au.webp",
+    "bytes": 214942,
+    "sha256": "d363162b373cb87df64444f49582a74e16a25e008620cd1e9577c89f035a9175"
+  },
+  {
+    "file": "gold-coast_au.webp",
+    "bytes": 128820,
+    "sha256": "ae0bc3e5ac9822b1a40acc0204017707b7c713f350df30dbc2a6e9b463ee5dac"
+  },
+  {
+    "file": "queenstown_nz.webp",
+    "bytes": 257544,
+    "sha256": "445cce92d06466a78d71ddef4c7fae056b99c95a52351bd39f58a6162110aa29"
+  },
+  {
+    "file": "cairns_au.webp",
+    "bytes": 174140,
+    "sha256": "b265b870621ad950826fe4b79f7217468dc9ede49834f5a518522a4423793300"
+  },
+  {
+    "file": "papeete_pf.webp",
+    "bytes": 308092,
+    "sha256": "d6ce20b43e304678127cacbf45be74771b0cd5aaca03a9271fb3da7c20e7a845"
+  },
+  {
+    "file": "canberra_au.webp",
+    "bytes": 195382,
+    "sha256": "6869b429b09737bf2c62428f1af4d672ae06d8979f7bd08fbf9ac365e39e5c3c"
+  },
+  {
+    "file": "wellington_nz.webp",
+    "bytes": 216990,
+    "sha256": "dfff6bac33c429df9a58da2601d2acb258a8e44825ff4b45db90f764e6b37c32"
+  },
+  {
+    "file": "adelaide_au.webp",
+    "bytes": 189530,
+    "sha256": "635b9113b0e6bf15885c30fbea37b020cc246f02fe97e9c869560843acd06af2"
+  },
+  {
+    "file": "christchurch_nz.webp",
+    "bytes": 271996,
+    "sha256": "7c6c65167336a8624f994160c4fab2a77857217cba3ec82d08ffdc929390c4e3"
+  },
+  {
+    "file": "suva_fj.webp",
+    "bytes": 293600,
+    "sha256": "75eeec496232adb8951b5129ef1c2b801ff538decbd5d42cabe87c37c6381817"
+  },
+  {
+    "file": "port-moresby_pg.webp",
+    "bytes": 190372,
+    "sha256": "fc042c26f78625a79081a0933155ae5812e0a783c4d478f17576d4dcae951102"
+  },
+  {
+    "file": "hobart_au.webp",
+    "bytes": 216568,
+    "sha256": "cefd30d86b9f2726d326758e43c1101b242f9548db1815841a65706fc631e2a3"
+  },
+  {
+    "file": "darwin_au.webp",
+    "bytes": 191750,
+    "sha256": "76c689d9f771981d84a9bd0bada3af40333e1399c7c516684f2197bad2766a4a"
+  },
+  {
+    "file": "noumea_nc.webp",
+    "bytes": 184648,
+    "sha256": "66ee81844c535935b9237b990b42e0928008a46ed99aa4fa6866f6158d638136"
+  },
+  {
+    "file": "newcastle_au.webp",
+    "bytes": 101900,
+    "sha256": "d31c8e05dfa9696d06c6a58d9d13895afedf2e1d9e73f069324e78eddc0e17d0"
+  },
+  {
+    "file": "wollongong_au.webp",
+    "bytes": 193462,
+    "sha256": "c548e605fa23916783a146d3e61aa14a79aca99fa2fa059a14967e7d1dc6941e"
+  },
+  {
+    "file": "geelong_au.webp",
+    "bytes": 154298,
+    "sha256": "ea23ed7fb39b9ca3192e453997c9d167b413fd60c58a08bbb68b84cb672a1df8"
+  },
+  {
+    "file": "dunedin_nz.webp",
+    "bytes": 245866,
+    "sha256": "252d8cc508b489f319b15fbffff53f2241d8804e754fcb0d8632357acb82532f"
+  },
+  {
+    "file": "hamilton_nz.webp",
+    "bytes": 150486,
+    "sha256": "d519a5ca1467bb9cfc9f8b66111a292856c1c610714ef47bd6fa2845dc37ff88"
+  },
+  {
+    "file": "hagatna_gu.webp",
+    "bytes": 242062,
+    "sha256": "2d1130cf5d21e65eb9fb070f781d279ccc8b34c45cd54ba2d1872f75aeea27d6"
+  },
+  {
+    "file": "pago-pago_as.webp",
+    "bytes": 194588,
+    "sha256": "ca84baaba0fad9629f7f3b28256a74c679d8414776c037630d722f83ffcf69a7"
+  },
+  {
+    "file": "apia_ws.webp",
+    "bytes": 209146,
+    "sha256": "f7e6e5cd7e1c6d685b3ea94d440f82ca58fc07cc7f5b70628ca7a60e22a4e7cd"
+  },
+  {
+    "file": "nukualofa_to.webp",
+    "bytes": 149946,
+    "sha256": "31eff925103309e0027a1d9919fe473db1d4d7f8e7d063b3cdf577c94c261dc7"
+  },
+  {
+    "file": "port-vila_vu.webp",
+    "bytes": 310272,
+    "sha256": "5466195568121b76817ae5e8c5235b06e9ead20660bc56cd9657b9f1d58ad1fc"
+  },
+  {
+    "file": "honiara_sb.webp",
+    "bytes": 216202,
+    "sha256": "9b0b5ca2d6f97bd263bef6f41606a55995c4e4dd409d43055d9fff80d10ce6d6"
+  },
+  {
+    "file": "majuro_mh.webp",
+    "bytes": 178646,
+    "sha256": "d26f4bba67cfdc70f4468ca400b21d7a6de0ff65ae7cf5cbcfbe343b7422d697"
+  },
+  {
+    "file": "palikir_fm.webp",
+    "bytes": 242970,
+    "sha256": "7283d2d086b4bd280b3747f7bfa2bd7ff67f9744f4b4474c4a3df1d2ac0a42a4"
+  },
+  {
+    "file": "south-tarawa_ki.webp",
+    "bytes": 185356,
+    "sha256": "e24464a30cdca8dda7e9ac75abcc7f69c553255837b9077f86ba94684f1adc38"
+  },
+  {
+    "file": "funafuti_tv.webp",
+    "bytes": 170216,
+    "sha256": "2e9cdfaafd7a0e50d8c60554673e5670b9e51f6f6ca58201d2297bea2a4ea859"
+  },
+  {
+    "file": "koror_pw.webp",
+    "bytes": 234174,
+    "sha256": "23518635acc6c9706f57984d818369d6f5fb774752e3e05e324ea0cffcc97993"
+  },
+  {
+    "file": "alofi_nu.webp",
+    "bytes": 233902,
+    "sha256": "e8ee5b2bb72e42a85eabbb79ebdce0ccf802705c08cd63399af97f2c5aa5d60f"
+  },
+  {
+    "file": "avarua_ck.webp",
+    "bytes": 159986,
+    "sha256": "83c519f78db21c9ca03a87752969599ede5929aaf441142db0af6b1aee096001"
+  },
+  {
+    "file": "sunshine-coast_au.webp",
+    "bytes": 171556,
+    "sha256": "1dc38c52bda59fc3a487e64c5c6edaee46ea50bf18b4845a11682e71383d8645"
+  },
+  {
+    "file": "alice-springs_au.webp",
+    "bytes": 218594,
+    "sha256": "cdfb3a3218f51b012e9cea21f6a3103e8216c8128b33c4b3962b8f708d9892a3"
+  },
+  {
+    "file": "rotorua_nz.webp",
+    "bytes": 189810,
+    "sha256": "19bd9adafc9bc91b3ef10beeb0c7f4954d7712886e010c571cd2cf148e7f2b77"
+  },
+  {
+    "file": "townsville_au.webp",
+    "bytes": 228498,
+    "sha256": "c216f5ed3023026faf86f9cc4b48dae1e8979720deebbb811378cdcb5a430e7f"
+  },
+  {
+    "file": "adamstown_pn.webp",
+    "bytes": 217376,
+    "sha256": "4949128d11ac864a75145008be04b25f7cbc04583c0e2075507df0954c4bc7f8"
+  },
+  {
+    "file": "broome_au.webp",
+    "bytes": 120604,
+    "sha256": "2eb2782bfce34676a5f9528c4d5a3fec1f4b9ccd2f987238e967aca2af62a5c7"
+  },
+  {
+    "file": "napier_nz.webp",
+    "bytes": 189118,
+    "sha256": "d700cb7f3f238a1244ba253e8192459f58172e5236da8c95ad055271e9ce5fc7"
+  },
+  {
+    "file": "mata-utu_wf.webp",
+    "bytes": 177542,
+    "sha256": "21e96c47a64034cd13c98a59eed937d803711d3375a105aacf1f48a7163f3fd7"
+  },
+  {
+    "file": "invercargill_nz.webp",
+    "bytes": 191116,
+    "sha256": "37d5b78eb101a50f1c35cf264a5470f3473223223215d0a35d1b6feeb08df546"
+  },
+  {
+    "file": "toowoomba_au.webp",
+    "bytes": 299128,
+    "sha256": "643b1de4aae0a36fa4f653de1ef587d7b7ae526a66f7f30769a77a6d8d827017"
+  },
+  {
+    "file": "flying-fish-cove_cx.webp",
+    "bytes": 216486,
+    "sha256": "4b71cbe4c9915a5e01b478eedf54c4ab3532d5d119311ed99368a1762feb1877"
+  },
+  {
+    "file": "west-island_cc.webp",
+    "bytes": 162908,
+    "sha256": "9a72b01f95ccfacb6f005eff3572d392a2d51ee9b8cc086063a52e7306284d28"
+  }
+]
